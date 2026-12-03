@@ -76,6 +76,7 @@ export default function Qualifikationen() {
       <Breadcrumb items={[{ name: "Qualifikationen & Bewertungen", href: PATH }]} />
 
       <PageHero
+        keyword="Qualifikationen des Kfz-Sachverständigen"
         kicker="Qualifikationen & Bewertungen"
         title="Geprüft, erfahren,"
         titleAccent="empfohlen."

@@ -114,6 +114,7 @@ export default function KurzgutachtenBerlin() {
       />
 
       <PageHero
+        keyword="Kurzgutachten Berlin"
         kicker="Kurzgutachten"
         title="Kleiner Schaden,"
         titleAccent="kleines Gutachten."

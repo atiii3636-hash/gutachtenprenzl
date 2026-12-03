@@ -137,6 +137,7 @@ export default function WertgutachtenNeu() {
       />
 
       <PageHero
+        keyword="Wertgutachten Auto Berlin"
         kicker="Wertgutachten"
         title="Was Ihr Fahrzeug"
         titleAccent="wirklich wert ist."

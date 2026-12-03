@@ -18,9 +18,9 @@ const PATH = "/unfallgutachten-berlin";
 const UPDATED = "2026-11-21";
 
 export const metadata = pageMetadata({
-  title: "Unabhängiger Kfz-Gutachter Berlin | Unfallgutachten nach unverschuldetem Unfall",
+  title: "Unfallgutachten Berlin nach unverschuldetem Unfall",
   description:
-    "Unverschuldeter Unfall in Berlin? Gutachten Prenzl erstellt ein unabhängiges Schadengutachten und unterstützt Sie bei der Dokumentation Ihres Fahrzeugschadens. Jetzt Kontakt aufnehmen.",
+    "Unverschuldeter Unfall in Berlin? Unabhängiges Unfallgutachten, meist in 24 Std. Die Kosten trägt in der Regel die gegnerische Versicherung.",
   path: PATH,
 });
 

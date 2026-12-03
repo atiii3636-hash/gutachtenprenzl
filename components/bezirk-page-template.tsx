@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, MessageCircle, Check, Clock, Shield, Star, AlertTriangle, ChevronRight, MapPin, Euro, Car, Gauge, FileText } from "lucide-react";
+import { Phone, MessageCircle, Check, Shield, AlertTriangle, ChevronRight, MapPin, Car, Gauge, FileText } from "lucide-react";
 import StandortKarte from "@/components/standort-karte";
 import NavbarNeu from "@/components/navbar-neu";
 import FooterNeu from "@/components/footer-neu";
@@ -9,7 +9,7 @@ import FaqListe from "@/components/neu/faq-liste";
 import type { BezirkContent } from "@/lib/bezirk-content";
 import { faelle } from "@/lib/faelle";
 import { bezirkContent } from "@/lib/bezirk-content";
-import { WHATSAPP_URL, REVIEW_COUNT, PHONE_DISPLAY } from "@/lib/contact";
+import { WHATSAPP_URL, PHONE_DISPLAY } from "@/lib/contact";
 import DamageFormSection from "@/components/damage-form-section";
 import { serviceLd, SCHONEWEIDE_ID } from "@/lib/seo";
 
@@ -37,12 +37,11 @@ export default function BezirkPageTemplate({ content }: Props) {
   const bueroAdresse = standort?.adresse ?? "Prenzlauer Allee 88, 10405 Berlin";
   const hauptkeyword = `Kfz Gutachter ${ort}`;
 
-  // Der Praxisfall steht nur auf Seiten, für die ein echter Fall hinterlegt ist.
-  // Damit die Kapitelnummern trotzdem lückenlos durchlaufen, werden die
-  // Abschnitte danach um eins verschoben statt fest verdrahtet.
-  // Argument ist die Nummer MIT Praxisfall. Fehlt der Fall, rutscht alles um
-  // eins hoch. nr(3) wird nur innerhalb des Praxisfall-Blocks aufgerufen.
-  const nr = (n: number) => String(praxisfall ? n : n - 1).padStart(2, "0");
+  // Kapitelnummern laufen in der Reihenfolge, in der die Abschnitte
+  // tatsächlich gerendert werden. Fehlt ein optionaler Abschnitt (z. B. der
+  // Praxisfall), entsteht so keine Lücke.
+  let kapitelZaehler = 0;
+  const nr = () => String(++kapitelZaehler).padStart(2, "0");
 
   // Fälle aus dem Fallarchiv, die zu diesem Bezirk gehören (SEO A10: Fall und
   // Bezirksseite verlinken sich gegenseitig, der Rückweg steht auf der Fallseite).
@@ -88,50 +87,15 @@ export default function BezirkPageTemplate({ content }: Props) {
     ],
   });
 
-  const zahler = [
-    {
-      num: "01",
-      titel: "Unverschuldeter Unfall: die Gegenseite zahlt",
-      text: "Hat jemand anderes den Unfall verursacht, trägt dessen Haftpflichtversicherung die Gutachterkosten. Sie dürfen Ihren Gutachter frei wählen und müssen nichts vorstrecken.",
-    },
-    {
-      num: "02",
-      titel: "Teilschuld: anteilig",
-      text: "Bei geteilter Schuld werden die Kosten in derselben Quote aufgeteilt wie der Schaden. Ein eigenes Gutachten ist die Grundlage, um über die Quote überhaupt zu verhandeln.",
-    },
-    {
-      num: "03",
-      titel: "Selbstverschuldet oder Kasko",
-      text: "Selbst verursacht? Dann läuft es über Ihre Kasko, die meist einen eigenen Gutachter schickt. Ein unabhängiges Gutachten lohnt sich, wenn Sie mit deren Einschätzung nicht einverstanden sind.",
-    },
-    {
-      num: "04",
-      titel: "Bagatellschaden: unter etwa 750 Euro",
-      text: "Unter etwa 750 Euro muss die Versicherung die Gutachterkosten nicht zwingend übernehmen. Ob Ihr Schaden darunter fällt, klären wir vorab am Telefon.",
-    },
-  ];
-
+  // Kurz gehalten: Der Ablauf ist auf allen Bezirksseiten gleich und steht
+  // ausführlich auf /unfallgutachten-berlin. Eigener Text je Bezirk steht weiter oben.
   const schritte = [
-    {
-      t: "Sie rufen an",
-      d: "Schildern Sie kurz, was passiert ist. Wir sagen Ihnen sofort, ob sich ein Gutachten lohnt und wer es bezahlt. Das Gespräch kostet nichts und verpflichtet zu nichts.",
-    },
+    { t: "Sie rufen an", d: "Wir sagen Ihnen am Telefon, ob sich ein Gutachten lohnt." },
     {
       t: `Wir kommen zu Ihnen nach ${nameShort}`,
-      d: `Aus unserem Büro an der ${bueroKurz} sind wir in rund ${distanceMin} Minuten bei Ihnen, egal ob in ${subdistricts.slice(0, 3).join(", ")} oder einem anderen Ortsteil. Zu Hause, in der Werkstatt oder direkt am Unfallort.`,
+      d: `Vom Büro ${bueroKurz} aus rund ${distanceMin} Minuten, z. B. nach ${subdistricts.slice(0, 3).join(", ")}.`,
     },
-    {
-      t: "Wir nehmen den Schaden auf",
-      d: "Fotoserie, Vermessung, bei Bedarf demontieren wir Verkleidungen, um verdeckte Schäden zu finden. Genau die werden bei einer reinen Sichtprüfung gerne übersehen.",
-    },
-    {
-      t: "Sie bekommen das Gutachten",
-      d: "In der Regel am nächsten Werktag, digital und auf Wunsch gedruckt. Darin stehen Reparaturkosten, Wiederbeschaffungswert, Wertminderung und Nutzungsausfall.",
-    },
-    {
-      t: "Wir sprechen mit der Versicherung",
-      d: "Auf Wunsch übernehmen wir die Kommunikation mit der gegnerischen Versicherung, damit Sie sich darum nicht kümmern müssen.",
-    },
+    { t: "Gutachten am nächsten Werktag", d: "Digital, auf Wunsch auch gedruckt." },
   ];
 
   return (
@@ -267,56 +231,106 @@ export default function BezirkPageTemplate({ content }: Props) {
           </div>
         </section>
 
-        {/* ============ 01 · VORTEILE ============ */}
-        <section className="px-5 py-20 md:py-24">
-          <div className="max-w-5xl mx-auto">
-            <Kapitel num="01" label="Ihre Vorteile" />
-            <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-14" data-reveal>
-              Ihr {hauptkeyword} im Überblick
+        {/* ============ DER BEZIRK (eigener Text zuerst) ============ */}
+        <section className="px-5 py-20 md:py-24 border-t border-white/10">
+          <div className="max-w-3xl mx-auto">
+            <Kapitel num={nr()} label="Der Bezirk" />
+            <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
+              {hauptkeyword}: der Bezirk aus Gutachtersicht
             </h2>
 
-            <div className="grid sm:grid-cols-2 gap-4">
-              {[
-                { icon: Check, title: "Bei Fremdverschulden zahlt die Gegenseite", text: "Bei einem unverschuldeten Haftpflichtschaden übernimmt die gegnerische Versicherung die erforderlichen Gutachterkosten in aller Regel. Ausnahmen klären wir vorab am Telefon." },
-                { icon: Clock, title: "Gutachten in 24 Stunden", text: `Wir kommen direkt nach ${name}, nach Hause, in die Werkstatt oder zum Unfallort.` },
-                { icon: Shield, title: "TÜV Rheinland zertifiziert", text: "Unabhängig geprüfte Qualifikation. Von Versicherungen im Regelfall anerkannt." },
-                { icon: Star, title: "5,0 Sterne auf Google", text: `Über ${REVIEW_COUNT} echte Bewertungen von Berliner Kunden. Transparent und unabhängig.` },
-              ].map(({ icon: Icon, title, text }, i) => (
-                <div
-                  key={title}
-                  className="flex gap-4 bg-white/[0.05] border border-white/12 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
-                  data-reveal
-                  style={{ transitionDelay: `${(i % 2) * 80}ms` }}
-                >
-                  <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center flex-shrink-0">
-                    <Icon size={18} className="text-[#E11D2F]" />
-                  </div>
-                  <div>
-                    <h3 className="font-display font-bold text-[16px] mb-2">{title}</h3>
-                    <p className="text-white/75 text-[15px] leading-relaxed">{text}</p>
-                  </div>
-                </div>
+            <div data-reveal>
+              {localText.map((para, i) => (
+                <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
+              ))}
+              {verweise?.map((v) => (
+                <p key={v.href} className="text-white/80 text-[15.5px] leading-relaxed mb-4">
+                  {v.text}{" "}
+                  <Link href={v.href} className="text-white underline underline-offset-4 hover:text-white/90">
+                    {v.linkLabel}
+                  </Link>
+                  {v.nach}
+                </p>
               ))}
             </div>
 
-            <div className="grid grid-cols-3 gap-3 mt-8" data-reveal>
-              {[
-                { src: "/Lackmessung.JPG", alt: "Lackschichtdickenmessung an einer Fahrzeugtür mit dem Messgerät" },
-                { src: "/foto10.jpg", alt: "Fahrzeug mit geöffneter Motorhaube und Frontschaden in der Werkstatt" },
-                { src: "/foto5.jpg", alt: "Messkoffer von Gutachten Prenzl neben einem Fahrzeugrad" },
-              ].map((b) => (
-                <div key={b.src} className="relative aspect-[4/5] sm:aspect-[4/3] rounded-xl overflow-hidden border border-white/12">
-                  <Image src={b.src} alt={b.alt} fill sizes="(max-width: 768px) 33vw, 330px" quality={70} className="object-cover" />
-                </div>
-              ))}
+            <div className="mt-10 pt-8 border-t border-white/8" data-reveal>
+              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/60 mb-4 flex items-center gap-2">
+                <MapPin size={12} className="text-[#E11D2F]" />
+                Auch in diesen Ortsteilen vor Ort
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {subdistricts.map((sub) => (
+                  <span
+                    key={sub}
+                    className="text-[14.5px] font-medium text-white/85 bg-white/[0.05] border border-white/10 px-3 py-1.5 rounded-lg"
+                  >
+                    {sub}
+                  </span>
+                ))}
+              </div>
             </div>
+
+            {/* Vertiefung: nur auf den Bezirken gepflegt, auf denen wir um die Top 3 spielen. */}
+            {deepDive && deepDive.length > 0 && (
+              <div className="mt-14 pt-10 border-t border-white/8 space-y-12">
+                {deepDiveH2 && (
+                  <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15]" data-reveal>
+                    {deepDiveH2}
+                  </h2>
+                )}
+                {deepDive.map((block) => (
+                  <div key={block.h} data-reveal>
+                    <h3 className="font-display font-black tracking-tight text-[clamp(19px,2.6vw,26px)] leading-[1.2] mb-4">
+                      {block.h}
+                    </h3>
+                    {block.p.map((para, i) => (
+                      <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {/* Zusätzliche Abschnitte je Bezirk (z. B. Ortsteile, Wedding/Gesundbrunnen) */}
+            {abschnitte?.map((a) => (
+              <div key={a.h2} className="mt-14 pt-10 border-t border-white/8" data-reveal>
+                <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15] mb-5">
+                  {a.h2}
+                </h2>
+                {a.p?.map((para, i) => (
+                  <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
+                ))}
+                {a.items && (
+                  <div className="space-y-7 mt-6">
+                    {a.items.map((it) => (
+                      <div key={it.h}>
+                        <h3 className="font-display font-bold text-[19px] leading-snug mb-2">{it.h}</h3>
+                        <p className="text-white/80 text-[15.5px] leading-relaxed">
+                          {it.p}
+                          {it.link && (
+                            <>
+                              {" "}{it.linkVor}
+                              <Link href={it.link.href} className="text-white underline underline-offset-4 hover:text-white/90">
+                                {it.link.label}
+                              </Link>
+                              .
+                            </>
+                          )}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         </section>
 
-        {/* ============ 02 · UNFALLSCHWERPUNKTE ============ */}
+        {/* ============ UNFALLSCHWERPUNKTE ============ */}
         <section className="px-5 py-20 md:py-24 border-t border-white/10">
           <div className="max-w-5xl mx-auto">
-            <Kapitel num="02" label="Vor Ort" />
+            <Kapitel num={nr()} label="Vor Ort" />
             <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
               Unfallschwerpunkte in {name}
             </h2>
@@ -343,7 +357,7 @@ export default function BezirkPageTemplate({ content }: Props) {
           </div>
         </section>
 
-        {/* ============ 03 · PRAXISFALL ============
+        {/* ============ PRAXISFALL ============
             Erscheint nur, wenn in lib/bezirk-content.ts ein echter Fall
             hinterlegt ist. Ohne Fall bleibt der Abschnitt weg — der Ablauf
             weiter unten erklärt den Vorgang ohnehin. Lieber eine Seite ohne
@@ -351,7 +365,7 @@ export default function BezirkPageTemplate({ content }: Props) {
         {praxisfall && (
           <section className="px-5 py-20 md:py-24 border-t border-white/10">
             <div className="max-w-3xl mx-auto">
-              <Kapitel num={nr(3)} label="Aus der Praxis" />
+              <Kapitel num={nr()} label="Aus der Praxis" />
               <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
                 Ein Fall aus {nameShort}
               </h2>
@@ -448,102 +462,6 @@ export default function BezirkPageTemplate({ content }: Props) {
           </section>
         )}
 
-        {/* ============ 04 · ÜBER DEN BEZIRK ============ */}
-        <section className="px-5 py-20 md:py-24 border-t border-white/10">
-          <div className="max-w-3xl mx-auto">
-            <Kapitel num={nr(4)} label="Der Bezirk" />
-            <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
-              {hauptkeyword}: der Bezirk aus Gutachtersicht
-            </h2>
-
-            <div data-reveal>
-              {localText.map((para, i) => (
-                <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
-              ))}
-              {verweise?.map((v) => (
-                <p key={v.href} className="text-white/80 text-[15.5px] leading-relaxed mb-4">
-                  {v.text}{" "}
-                  <Link href={v.href} className="text-white underline underline-offset-4 hover:text-white/90">
-                    {v.linkLabel}
-                  </Link>
-                  {v.nach}
-                </p>
-              ))}
-            </div>
-
-            <div className="mt-10 pt-8 border-t border-white/8" data-reveal>
-              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/60 mb-4 flex items-center gap-2">
-                <MapPin size={12} className="text-[#E11D2F]" />
-                Auch in diesen Ortsteilen vor Ort
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {subdistricts.map((sub) => (
-                  <span
-                    key={sub}
-                    className="text-[14.5px] font-medium text-white/85 bg-white/[0.05] border border-white/10 px-3 py-1.5 rounded-lg"
-                  >
-                    {sub}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            {/* Vertiefung: nur auf den Bezirken gepflegt, auf denen wir um die Top 3 spielen. */}
-            {deepDive && deepDive.length > 0 && (
-              <div className="mt-14 pt-10 border-t border-white/8 space-y-12">
-                {deepDiveH2 && (
-                  <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15]" data-reveal>
-                    {deepDiveH2}
-                  </h2>
-                )}
-                {deepDive.map((block) => (
-                  <div key={block.h} data-reveal>
-                    <h3 className="font-display font-black tracking-tight text-[clamp(19px,2.6vw,26px)] leading-[1.2] mb-4">
-                      {block.h}
-                    </h3>
-                    {block.p.map((para, i) => (
-                      <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
-                    ))}
-                  </div>
-                ))}
-              </div>
-            )}
-
-            {/* Zusätzliche Abschnitte je Bezirk (z. B. Ortsteile, Wedding/Gesundbrunnen) */}
-            {abschnitte?.map((a) => (
-              <div key={a.h2} className="mt-14 pt-10 border-t border-white/8" data-reveal>
-                <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15] mb-5">
-                  {a.h2}
-                </h2>
-                {a.p?.map((para, i) => (
-                  <p key={i} className="text-white/80 text-[15.5px] leading-relaxed mb-4">{para}</p>
-                ))}
-                {a.items && (
-                  <div className="space-y-7 mt-6">
-                    {a.items.map((it) => (
-                      <div key={it.h}>
-                        <h3 className="font-display font-bold text-[19px] leading-snug mb-2">{it.h}</h3>
-                        <p className="text-white/80 text-[15.5px] leading-relaxed">
-                          {it.p}
-                          {it.link && (
-                            <>
-                              {" "}{it.linkVor}
-                              <Link href={it.link.href} className="text-white underline underline-offset-4 hover:text-white/90">
-                                {it.link.label}
-                              </Link>
-                              .
-                            </>
-                          )}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-
         {/* Fälle aus dem Fallarchiv zu diesem Bezirk */}
         {bezirkFaelle.length > 0 && (
           <section className="px-5 py-14 border-t border-white/10">
@@ -568,26 +486,19 @@ export default function BezirkPageTemplate({ content }: Props) {
           </section>
         )}
 
-        {/* ============ 05 · ABLAUF ============ */}
+        {/* ============ ABLAUF (kurz) ============ */}
         <section className="px-5 py-20 md:py-24 border-t border-white/10">
           <div className="max-w-4xl mx-auto">
-            <Kapitel num={nr(5)} label="Ablauf" />
+            <Kapitel num={nr()} label="Ablauf" />
             <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
               So läuft es ab in {nameShort}
             </h2>
-            <div className="relative aspect-[16/9] max-w-2xl mx-auto mb-8 rounded-2xl overflow-hidden border border-white/12" data-reveal>
-              <Image
-                src={standort ? "/inhaber2.jpg" : "/foto6.jpg"}
-                alt={standort ? "Kfz-Sachverständiger von Gutachten Prenzl fotografiert einen Fahrzeugschaden" : "Büro von Gutachten Prenzl an der Prenzlauer Allee in Berlin"}
-                fill
-                sizes="(max-width: 768px) 100vw, 672px"
-                quality={70}
-                className="object-cover object-center"
-              />
-            </div>
-            <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
-              Von Ihrem Anruf bis zum fertigen Gutachten vergehen in der Regel keine 24 Stunden.
-              Sie müssen dafür nichts vorbereiten und nichts vorstrecken.
+            <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-10 leading-relaxed" data-reveal>
+              Alle Schritte im Detail:{" "}
+              <Link href="/unfallgutachten-berlin" className="text-white underline underline-offset-4 hover:text-white/90">
+                Unfallgutachten in Berlin
+              </Link>
+              .
             </p>
 
             <div className="relative">
@@ -612,85 +523,36 @@ export default function BezirkPageTemplate({ content }: Props) {
           </div>
         </section>
 
-        {/* ============ 06 · WER ZAHLT ============ */}
-        <section className="px-5 py-20 md:py-24 border-t border-white/10">
-          <div className="max-w-4xl mx-auto">
-            <Kapitel num={nr(6)} label="Kostenfrage" />
-            <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-14" data-reveal>
-              Wer zahlt Ihr Gutachten?
+        {/* ============ KOSTEN ============
+            Früher vier Karten mit Text, der auf allen 22 Bezirksseiten gleich war.
+            Die Details stehen auf den verlinkten Seiten. */}
+        <section className="px-5 py-14 border-t border-white/10">
+          <div className="max-w-3xl mx-auto text-center" data-reveal>
+            <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15] mb-4">
+              Wer zahlt das Gutachten?
             </h2>
-
-            <div className="grid sm:grid-cols-2 gap-4">
-              {zahler.map(({ num, titel, text }, i) => (
-                <div
-                  key={num}
-                  className="bg-white/[0.05] border border-white/12 rounded-xl p-6 md:p-7 hover:border-[#E11D2F]/30 transition-colors"
-                  data-reveal
-                  style={{ transitionDelay: `${(i % 2) * 80}ms` }}
-                >
-                  <span className="block font-display font-black text-[#E11D2F]/40 text-[24px] mb-3">{num}</span>
-                  <h3 className="font-display font-bold text-[17px] mb-3 leading-snug">{titel}</h3>
-                  <p className="text-white/75 text-[15px] leading-relaxed">{text}</p>
-                </div>
-              ))}
-            </div>
-
-            <p className="text-center text-white/70 text-[15px] leading-relaxed mt-8" data-reveal>
-              Die vollständige{" "}
-              <Link href="/kosten-kfz-gutachten-berlin" className="text-[#E11D2F] hover:underline">
-                Honorartabelle 2026
-              </Link>{" "}
-              mit allen Ausnahmen finden Sie hier. Wo genau die{" "}
-              <Link href="/bagatellschaden-grenze" className="text-[#E11D2F] hover:underline">
-                Bagatellschaden-Grenze
-              </Link>{" "}
-              liegt und wann ein{" "}
-              <Link href="/kostenvoranschlag-oder-gutachten" className="text-[#E11D2F] hover:underline">
-                Kostenvoranschlag statt Gutachten
-              </Link>{" "}
-              reicht, steht dort ebenfalls.
+            <p className="text-white/75 text-[15.5px] leading-relaxed">
+              Bei unverschuldetem Unfall die gegnerische Versicherung. Teilschuld, Kasko und die{" "}
+              <Link href="/bagatellschaden-grenze" className="text-white underline underline-offset-4">Bagatellgrenze</Link>{" "}
+              erklären wir auf der Seite{" "}
+              <Link href="/kosten-kfz-gutachten-berlin" className="text-white underline underline-offset-4">Kosten Kfz-Gutachten Berlin</Link>.
             </p>
           </div>
         </section>
 
-        {/* Weiterführende Seiten: Themen, nach denen in der Search Console tatsächlich gesucht wird */}
+        {/* Weiterführende Seiten: bewusst wenige, damit die Bezirksseiten nicht zur Linkliste werden */}
         <section className="px-5 py-14 border-t border-white/10">
           <div className="max-w-4xl mx-auto space-y-10">
             {[
               {
-                titel: "Mehr zu Kosten und Ansprüchen",
-                links: [
-                  { href: "/kosten-kfz-gutachten-berlin", label: "Was kostet ein Gutachten?", icon: Euro },
-                  { href: "/nutzungsausfall-tabelle-berlin", label: "Nutzungsausfall Tabelle 2026", icon: Gauge },
-                  { href: "/fiktive-abrechnung", label: "Fiktive Abrechnung: Geld statt Reparatur", icon: Euro },
-                  { href: "/versicherung-kuerzt-gutachten", label: "Versicherung kürzt das Gutachten", icon: AlertTriangle },
-                  { href: "/eigener-gutachter-oder-versicherungsgutachter", label: "Eigener Gutachter oder Versicherung?", icon: Shield },
-                  { href: "/mietwagen-nach-unfall", label: "Mietwagen nach Unfall", icon: Car },
-                  { href: "/wertminderung", label: "Wertminderung nach Unfall", icon: Gauge },
-                  { href: "/130-prozent-regelung", label: "130-Prozent-Regelung", icon: FileText },
-                ],
-              },
-              {
-                titel: "Welches Gutachten brauchen Sie?",
+                titel: "Häufig gesucht",
                 links: [
                   { href: "/unfallgutachten-berlin", label: "Unfallgutachten Berlin", icon: FileText },
-                  { href: "/schadengutachten", label: "Schadengutachten", icon: FileText },
                   { href: "/totalschaden-gutachten-berlin", label: "Totalschaden Gutachten", icon: Car },
-                  { href: "/beweissicherungsgutachten-berlin", label: "Beweissicherung", icon: Shield },
-                  { href: "/kaskogutachten-berlin", label: "Kaskogutachten", icon: FileText },
-                  { href: "/wertgutachten", label: "Wertgutachten Auto", icon: Gauge },
-                  { href: "/kostenvoranschlag-oder-gutachten", label: "Kostenvoranschlag oder Gutachten?", icon: FileText },
-                  { href: "/vorschaden-altschaden-gutachten", label: "Vorschaden und Altschaden", icon: FileText },
-                ],
-              },
-              {
-                titel: "Auch für Ihr Fahrzeug",
-                links: [
-                  { href: "/lkw-gutachten-berlin", label: "LKW Sachverständiger", icon: Car },
-                  { href: "/wohnmobil-gutachten-berlin", label: "Wohnmobil und Wohnwagen", icon: Car },
-                  { href: "/motorradgutachten-berlin", label: "Motorrad Sachverständiger", icon: Car },
-                  { href: "/leasinggutachten-berlin", label: "Leasinggutachten", icon: FileText },
-                  { href: "/blog/zuverlaessigen-kfz-gutachter-finden", label: "Zuverlässigen Gutachter finden", icon: Check },
+                  { href: "/nutzungsausfall-tabelle-berlin", label: "Nutzungsausfall Tabelle 2026", icon: Gauge },
+                  { href: "/versicherung-kuerzt-gutachten", label: "Versicherung kürzt das Gutachten", icon: AlertTriangle },
+                  { href: "/eigener-gutachter-oder-versicherungsgutachter", label: "Eigener Gutachter oder Versicherung?", icon: Shield },
+                  { href: "/faelle", label: "Fälle aus unserer Arbeit", icon: Check },
                 ],
               },
             ].map(({ titel, links }) => (
@@ -719,10 +581,10 @@ export default function BezirkPageTemplate({ content }: Props) {
 
         <StandortKarte bezirk={nameShort} minuten={distanceMin} variant="dark" />
 
-        {/* ============ 07 · FAQ ============ */}
+        {/* ============ FAQ ============ */}
         <section className="px-5 py-20 md:py-24 border-t border-white/10">
           <div className="max-w-3xl mx-auto">
-            <Kapitel num={nr(7)} label="FAQ" />
+            <Kapitel num={nr()} label="FAQ" />
             <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
               Häufige Fragen aus {nameShort}
             </h2>

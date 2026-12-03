@@ -47,6 +47,7 @@ export default function LeistungPageTemplate({ content }: { content: LeistungCon
         kicker={content.kicker}
         title={content.title}
         titleAccent={content.titleAccent}
+        keyword={content.name}
         lead={content.lead}
         image={content.image}
         ctaLabel="Jetzt anrufen"

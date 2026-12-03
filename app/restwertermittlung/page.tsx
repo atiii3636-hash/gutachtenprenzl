@@ -119,6 +119,7 @@ export default function RestwertermittlungNeu() {
       />
 
       <PageHero
+        keyword="Restwertermittlung beim Totalschaden"
         kicker="Restwertermittlung"
         title="Beim Totalschaden"
         titleAccent="zählt jeder Euro."

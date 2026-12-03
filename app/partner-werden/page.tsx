@@ -103,6 +103,7 @@ export default function PartnerWerdenNeu() {
       <Breadcrumb items={[{ name: "Partner werden", href: "/partner-werden" }]} />
 
       <PageHero
+        keyword="Kfz-Gutachter für Werkstätten und Kanzleien"
         kicker="Kooperationspartner"
         title="Ein Gutachter,"
         titleAccent="auf den Verlass ist."

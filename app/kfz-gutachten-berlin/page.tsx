@@ -174,6 +174,7 @@ export default function KfzGutachtenBerlin() {
       <Breadcrumb items={[{ name: "Kfz-Gutachten Berlin", href: PATH }]} />
 
       <PageHero
+        keyword="Kfz-Gutachten Berlin"
         kicker="Kfz-Gutachten Berlin"
         title="Das Dokument, das über"
         titleAccent="Ihre Auszahlung entscheidet."

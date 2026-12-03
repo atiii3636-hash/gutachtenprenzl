@@ -123,6 +123,7 @@ export default function StandorteNeu() {
       <Breadcrumb items={[{ name: "Standorte", href: "/standorte" }]} />
 
       <PageHero
+        keyword="Kfz-Gutachter in allen Berliner Bezirken"
         kicker="Standorte & Einsatzgebiet"
         title="Ein Büro."
         titleAccent="Ganz Berlin."

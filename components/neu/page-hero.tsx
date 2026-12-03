@@ -16,6 +16,12 @@ type Props = {
   imageAlt?: string;
   /** Beschriftung des Haupt-Buttons. Standard: die Telefonnummer. */
   ctaLabel?: string;
+  /**
+   * Suchbegriff als H1 (z. B. "Schadengutachten Berlin"). Ist er gesetzt, wird
+   * er die H1 und der Slogan (title/titleAccent) steht als Unterzeile darunter.
+   * Vorher war auf vielen Seiten der Slogan die H1, ohne Suchbegriff.
+   */
+  keyword?: string;
 };
 
 export default function PageHero({
@@ -26,7 +32,19 @@ export default function PageHero({
   image,
   imageAlt = "",
   ctaLabel,
+  keyword,
 }: Props) {
+  const slogan = (
+    <>
+      {title}
+      {titleAccent && (
+        <>
+          {" "}
+          <span className="text-[#E11D2F]">{titleAccent}</span>
+        </>
+      )}
+    </>
+  );
   return (
     <section className="relative px-5 pt-10 pb-16 md:pt-14 md:pb-20 overflow-hidden">
       {image && (
@@ -60,18 +78,29 @@ export default function PageHero({
           </span>
         </div>
 
-        <h1
-          className="font-display font-black tracking-tight leading-[1.06] text-[clamp(30px,6vw,52px)] mb-5 animate-fade-up"
-          style={{ animationDelay: "70ms" }}
-        >
-          {title}
-          {titleAccent && (
-            <>
-              {" "}
-              <span className="text-[#E11D2F]">{titleAccent}</span>
-            </>
-          )}
-        </h1>
+        {keyword ? (
+          <>
+            <h1
+              className="font-display font-black tracking-tight leading-[1.06] text-[clamp(30px,6vw,52px)] mb-3 animate-fade-up"
+              style={{ animationDelay: "70ms" }}
+            >
+              {keyword}
+            </h1>
+            <p
+              className="font-display font-extrabold tracking-tight leading-[1.15] text-[clamp(20px,3.4vw,30px)] text-white/85 mb-5 animate-fade-up"
+              style={{ animationDelay: "100ms" }}
+            >
+              {slogan}
+            </p>
+          </>
+        ) : (
+          <h1
+            className="font-display font-black tracking-tight leading-[1.06] text-[clamp(30px,6vw,52px)] mb-5 animate-fade-up"
+            style={{ animationDelay: "70ms" }}
+          >
+            {slogan}
+          </h1>
+        )}
 
         <p
           className="text-white/55 text-[16px] md:text-[17px] leading-relaxed max-w-xl mx-auto mb-8 animate-fade-up"

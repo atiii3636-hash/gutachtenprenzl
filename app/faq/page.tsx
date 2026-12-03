@@ -43,6 +43,7 @@ export default function FaqSeite() {
       <Breadcrumb items={[{ name: "Häufige Fragen", href: PATH }]} />
 
       <PageHero
+        keyword="Fragen zum Kfz-Gutachten nach Unfall"
         kicker="Häufige Fragen"
         title="Alles, was Sie nach"
         titleAccent="einem Unfall wissen müssen."

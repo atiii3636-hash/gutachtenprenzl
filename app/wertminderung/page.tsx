@@ -114,6 +114,7 @@ export default function WertminderungNeu() {
       />
 
       <PageHero
+        keyword="Wertminderung nach Unfall"
         kicker="Wertminderung"
         title="Repariert ist nicht"
         titleAccent="wie neu."

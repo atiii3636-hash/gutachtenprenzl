@@ -265,6 +265,7 @@ export default function LeistungenNeu() {
       <Breadcrumb items={[{ name: "Leistungen", href: "/leistungen" }]} />
 
       <PageHero
+        keyword="Leistungen: Kfz-Gutachten in Berlin"
         kicker="Leistungen"
         title="Gutachten, die"
         titleAccent="standhalten."

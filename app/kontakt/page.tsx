@@ -87,6 +87,7 @@ export default function KontaktNeu() {
       <Breadcrumb items={[{ name: "Kontakt", href: "/kontakt" }]} />
 
       <PageHero
+        keyword="Kontakt: Kfz-Gutachter Berlin"
         kicker="Kontakt"
         title="Direkt zu Ihrem"
         titleAccent="Sachverständigen."

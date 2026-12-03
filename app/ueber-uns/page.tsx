@@ -86,6 +86,7 @@ export default function UeberUnsNeu() {
       <Breadcrumb items={[{ name: "Über uns", href: "/ueber-uns" }]} />
 
       <PageHero
+        keyword="Über Gutachten Prenzl"
         kicker="Über uns"
         title="Der Mensch hinter"
         titleAccent="dem Gutachten."

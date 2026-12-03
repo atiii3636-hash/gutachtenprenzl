@@ -125,6 +125,7 @@ export default function SchadengutachtenNeu() {
       />
 
       <PageHero
+        keyword="Schadengutachten Berlin"
         kicker="Schadengutachten"
         title="Jeder Posten belegt."
         titleAccent="Jeder Euro gesichert."

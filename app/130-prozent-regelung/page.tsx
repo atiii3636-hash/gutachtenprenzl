@@ -144,6 +144,7 @@ export default function DreissigProzentRegel() {
       />
 
       <PageHero
+        keyword="130-Prozent-Regelung"
         kicker="Ratgeber · Totalschaden"
         title="Reparatur teurer als das Auto?"
         titleAccent="Bis 130 Prozent geht sie trotzdem."

@@ -125,6 +125,7 @@ export default function FiktiveAbrechnung() {
       />
 
       <PageHero
+        keyword="Fiktive Abrechnung nach Unfall"
         kicker="Ratgeber · Abrechnung"
         title="Geld statt Reparatur."
         titleAccent="Ihr gutes Recht."

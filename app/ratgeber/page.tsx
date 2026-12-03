@@ -194,6 +194,7 @@ export default function RatgeberNeu() {
       <Breadcrumb items={[{ name: "Ratgeber", href: "/ratgeber" }]} />
 
       <PageHero
+        keyword="Ratgeber Unfall und Kfz-Gutachten"
         kicker="Ratgeber"
         title="Wissen, das Ihnen"
         titleAccent="bares Geld spart."
