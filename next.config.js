@@ -87,6 +87,13 @@ const nextConfig = {
         destination: '/parkschaden-gutachten-berlin',
         permanent: true,
       },
+      // Alter Vergleichsartikel, liefert seit dem Umbau 404 und hatte noch
+      // Impressionen in der GSC (Auswertung 03.12.2026).
+      {
+        source: '/eigener-gutachter-versicherungsvergleich',
+        destination: '/eigener-gutachter-oder-versicherungsgutachter',
+        permanent: true,
+      },
       {
         source: '/kfz-gutachten-nach-unfall',
         destination: '/unfallgutachten-berlin',

@@ -498,6 +498,12 @@ export default function BezirkPageTemplate({ content }: Props) {
               <Link href="/unfallgutachten-berlin" className="text-white underline underline-offset-4 hover:text-white/90">
                 Unfallgutachten in Berlin
               </Link>
+              . Alle Leistungen für ganz Berlin finden Sie bei Ihrem{" "}
+              {/* Link mit Suchbegriff zur Startseite (GSC 03.12.2026): Google zeigte für
+                  "kfz gutachter berlin" zuletzt Bezirksseiten statt der Startseite. */}
+              <Link href="/" className="text-white underline underline-offset-4 hover:text-white/90">
+                Kfz-Gutachter Berlin
+              </Link>
               .
             </p>
 
