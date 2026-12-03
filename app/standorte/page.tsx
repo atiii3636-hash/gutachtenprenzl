@@ -99,7 +99,7 @@ const placeLd = {
   "@context": "https://schema.org",
   "@type": "Place",
   "@id": `${SITE_URL}${PATH}#place`,
-  name: "Gutachten Prenzl – Sachverständigenbüro Prenzlauer Berg",
+  name: "Kfz Gutachten Prenzl",
   url: `${SITE_URL}${PATH}`,
   address: {
     "@type": "PostalAddress",

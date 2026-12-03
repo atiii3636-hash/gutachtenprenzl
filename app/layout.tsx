@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "de_DE",
     url: siteUrl,
-    siteName: "Gutachten Prenzl – Kfz Sachverständiger Berlin",
+    siteName: "Kfz Gutachten Prenzl",
     title: "Unfallgutachten Berlin – in 24 Std., bei Fremdverschulden meist 0 €",
     description:
       "Unfall gehabt? Gutachten in 24h, bei Fremdverschulden trägt meist die Gegenseite die Kosten. Sachverständiger TÜV-zertifiziert, alle Berliner Bezirke.",
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Gutachten Prenzl – Kfz Sachverständiger Berlin",
+        alt: "Kfz Gutachten Prenzl – Kfz Sachverständiger Berlin",
       },
     ],
   },
@@ -101,7 +101,7 @@ const jsonLd = {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
       name: "Atakan Arslan",
-      alternateName: "Atakan Arslan – Gutachten Prenzl",
+      alternateName: "Atakan Arslan – Kfz Gutachten Prenzl",
       jobTitle: "TÜV Rheinland zertifizierter Kfz Sachverständiger",
       description:
         "TÜV Rheinland zertifizierter Kfz Sachverständiger in Berlin. Spezialisiert auf Unfallgutachten, Schadensregulierung und Fahrzeugbewertung. Tätig in allen Berliner Bezirken.",
@@ -155,12 +155,8 @@ const jsonLd = {
       "@id": siteUrl,
       // Muss exakt dem Google-Business-Profile-Namen entsprechen, damit Google
       // Website und Maps-Eintrag derselben Entität zuordnet.
-      name: "Kfz Gutachten Prenzl - Sachverständigenbüro",
-      alternateName: [
-        "Gutachten Prenzl",
-        "Gutachten Prenzl – Kfz Sachverständiger Berlin",
-        "GP Kfz Sachverständiger",
-      ],
+      name: "Kfz Gutachten Prenzl",
+      alternateName: "Gutachten Prenzl",
       description:
         "TÜV-zertifizierter Kfz Sachverständiger in Berlin. Unfallgutachten in 24 Stunden, in der Regel kostenlos bei unverschuldetem Unfall. Alle Berliner Bezirke.",
       url: siteUrl,
@@ -253,7 +249,7 @@ const jsonLd = {
     {
       "@type": ["LocalBusiness", "ProfessionalService"],
       "@id": `${siteUrl}/#standort-schoeneweide`,
-      name: "Gutachten Prenzl – Kfz-Sachverständigenbüro Schöneweide",
+      name: "Kfz Gutachten Prenzl",
       url: `${siteUrl}/kfz-sachverstaendiger-berlin-schoeneweide`,
       telephone: "+4915560003661",
       email: "info@gutachtenprenzl.de",

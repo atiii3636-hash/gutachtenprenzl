@@ -46,7 +46,7 @@ export default function NavbarNeu() {
         <Link href="/" className="flex items-center flex-shrink-0">
           <Image
             src="/logos/logo-full.png"
-            alt="Gutachten Prenzl – Kfz Sachverständiger"
+            alt="Kfz Gutachten Prenzl – Kfz Sachverständiger"
             width={473}
             height={118}
             className="h-11 w-auto object-contain"

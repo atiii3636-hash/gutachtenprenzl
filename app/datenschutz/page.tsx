@@ -7,7 +7,7 @@ import CookieSettingsLink from "@/components/cookie-settings-link";
 
 export const metadata: Metadata = {
   title: "Datenschutzerklärung",
-  description: "Datenschutzerklärung von Gutachten Prenzl – Kfz Sachverständiger Berlin.",
+  description: "Datenschutzerklärung von Kfz Gutachten Prenzl, Kfz-Sachverständiger in Berlin.",
   alternates: { canonical: "https://gutachtenprenzl.de/datenschutz" },
 };
 

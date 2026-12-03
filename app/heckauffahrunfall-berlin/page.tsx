@@ -77,7 +77,7 @@ const jsonLd = {
     },
     {
       "@type": "LocalBusiness",
-      name: "Gutachten Prenzl – Kfz Sachverständiger Berlin",
+      name: "Kfz Gutachten Prenzl",
       url: "https://gutachtenprenzl.de",
       telephone: "+4915560003661",
       address: {

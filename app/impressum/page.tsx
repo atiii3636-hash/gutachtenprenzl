@@ -7,7 +7,7 @@ import FooterNeu from "@/components/footer-neu";
 export const metadata: Metadata = {
   title: "Impressum",
   description:
-    "Impressum von Gutachten Prenzl, Kfz-Sachverständigenbüro in Berlin Prenzlauer Berg. Anbieterkennzeichnung nach § 5 DDG mit Anschrift und Kontaktdaten.",
+    "Impressum von Kfz Gutachten Prenzl, Kfz-Sachverständigenbüro in Berlin Prenzlauer Berg. Anbieterkennzeichnung nach § 5 DDG mit Anschrift und Kontaktdaten.",
   alternates: { canonical: "https://gutachtenprenzl.de/impressum" },
 };
 
@@ -39,7 +39,7 @@ export default function ImpressumPage() {
           <h2 className="font-display font-black text-xl text-[#080D14] uppercase mb-3">Anbieter</h2>
           <div className="p-4 bg-gray-50 rounded-xl text-[14px] space-y-1">
             <p className="font-bold text-[#080D14]">Atakan Arslan</p>
-            <p className="text-gray-500">handelnd unter der Bezeichnung „Gutachten Prenzl"</p>
+            <p className="text-gray-500">handelnd unter der Bezeichnung „Kfz Gutachten Prenzl"</p>
             <p>Kfz Sachverständiger</p>
             <p>Prenzlauer Allee 88</p>
             <p>10405 Berlin</p>
