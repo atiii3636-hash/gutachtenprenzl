@@ -278,7 +278,7 @@ export default function RestwertermittlungNeu() {
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
             {[
-              { href: "/schadengutachten", label: "Schadengutachten", sub: "Nach einem Unfall" },
+              { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Nach einem Unfall" },
               { href: "/wertgutachten", label: "Wertgutachten", sub: "Marktwert feststellen" },
               { href: "/wertminderung", label: "Wertminderung", sub: "Verlust nach Reparatur" },
             ].map((l) => (

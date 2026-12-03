@@ -39,7 +39,7 @@ const arten = [
   {
     icon: AlertTriangle,
     name: "Schadengutachten",
-    href: "/schadengutachten",
+    href: "/unfallgutachten-berlin",
     wann: "Nach einem Unfall mit sichtbarem Schaden über etwa 1.000 €",
     inhalt: "Vollständige Schadenaufnahme mit Reparaturweg, Wertminderung, Nutzungsausfall und Restwert",
   },
@@ -74,7 +74,7 @@ const arten = [
   {
     icon: Clock,
     name: "Reparaturbestätigung",
-    href: "/schadengutachten",
+    href: "/unfallgutachten-berlin",
     wann: "Nach fiktiver Abrechnung, wenn Sie selbst reparieren lassen",
     inhalt: "Bestätigung der fachgerechten Instandsetzung — Voraussetzung für Nutzungsausfall",
   },

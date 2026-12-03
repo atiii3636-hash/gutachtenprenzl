@@ -52,7 +52,7 @@ const themen = [
 ];
 
 const leistungen = [
-  { href: "/schadengutachten", label: "Schadengutachten" },
+  { href: "/unfallgutachten-berlin", label: "Unfallgutachten" },
   { href: "/wertgutachten", label: "Wertgutachten" },
   { href: "/wertminderung", label: "Wertminderung" },
   { href: "/restwertermittlung", label: "Restwertermittlung" },

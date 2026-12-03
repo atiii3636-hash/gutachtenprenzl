@@ -51,6 +51,8 @@ const nextConfig = {
       // damit Browser das Ziel nicht cachen, falls Google den Bewertungslink einmal ändert.
       // Seite zusammengelegt: Inhalt lebt auf der Startseite und /ueber-uns.
       { source: '/kfz-sachverstaendiger-berlin', destination: '/', permanent: true },
+      // Hauptseite fürs Unfallgutachten ist /unfallgutachten-berlin (Sichtbarkeits-Check 12/2026)
+      { source: '/schadengutachten', destination: '/unfallgutachten-berlin', permanent: true },
       {
         source: '/bewerten',
         destination: 'https://g.page/r/CefSgT78ivVGEAE/review',

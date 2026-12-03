@@ -65,7 +65,7 @@ export const VIDEOS: Video[] = [
       "Sobald Sensorik im Anstoßbereich sitzt, reicht Instandsetzen nicht mehr — geprüft, ausgelesen und meist ersetzt. Als freier Sachverständiger arbeite ich für den Geschädigten, nicht für die Versicherung.",
     sekunden: 40,
     datum: "2026-09-26",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
   {
     id: "c0XzSKpmQdc",
@@ -83,7 +83,7 @@ export const VIDEOS: Video[] = [
       "Stoßfänger, Grill und Scheinwerferbereich einzeln aufgenommen. Erst nach der Aufnahme mit Kontrastpulver zeigt sich, ob auch Träger und Halter betroffen sind.",
     sekunden: 22,
     datum: "2026-09-26",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
   {
     id: "cIPGYvxLw3M",
@@ -155,7 +155,7 @@ export const VIDEOS: Video[] = [
       "Heckschaden: Der Anstoß ist im Lack kaum zu erkennen, unter Pulver läuft er quer über die Stoßstange bis zur Leuchte. Halter, Träger und Sensorik werden regelmäßig mitbeschädigt.",
     sekunden: 12,
     datum: "2026-09-26",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
   {
     id: "mBj9QxzREBM",
@@ -182,7 +182,7 @@ export const VIDEOS: Video[] = [
       "Die Front sah fast unbeschädigt aus. Nach dem Auftragen des Kontrastpulvers wird der Verlauf der Beschädigung sichtbar — und damit, dass es nicht bei einer Politur bleibt.",
     sekunden: 19,
     datum: "2026-09-25",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
   {
     id: "GmlrLf6pveY",
@@ -245,7 +245,7 @@ export const VIDEOS: Video[] = [
       "Ein Anstoß, der auf den ersten Blick nach Politur aussieht. Unter Kontrastpulver zeigt sich die Ausdehnung — und damit, dass Instandsetzen nicht ausreicht.",
     sekunden: 17,
     datum: "2026-09-25",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
   {
     id: "6TQX9csx5mw",
@@ -299,7 +299,7 @@ export const VIDEOS: Video[] = [
       "Kontrastpulver ist kein Trick, sondern Standard in der Schadendokumentation — es macht Verformungen im Lack sichtbar, die sonst nur unter bestimmten Lichtwinkeln auffallen.",
     sekunden: 14,
     datum: "2026-09-25",
-    seiten: ["schadengutachten"],
+    seiten: ["unfallgutachten-berlin"],
   },
 ];
 

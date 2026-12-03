@@ -9,6 +9,7 @@ import FooterNeu from "@/components/footer-neu";
 import JsonLd from "@/components/neu/json-ld";
 import StandortKarte from "@/components/standort-karte";
 import UnfallLeadForm from "@/components/unfall-lead-form";
+import VideoBlock from "@/components/video-block";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_URL, REVIEW_COUNT, REVIEW_RATING } from "@/lib/contact";
 import { REVIEWS } from "@/lib/reviews";
 import { bezirkContent } from "@/lib/bezirk-content";
@@ -80,7 +81,7 @@ const hinweise = [
 const faq = [
   {
     q: "Wann brauche ich einen unabhängigen Gutachter?",
-    a: "Vor allem dann, wenn ein anderer den Unfall verursacht hat und der Schaden über eine Kleinigkeit hinausgeht. Als grober Richtwert gelten etwa 750 bis 1.000 Euro. Darunter kann ein Kostenvoranschlag reichen. Wie hoch der Schaden wirklich ist, sieht man von außen aber oft nicht, gerade bei Sensoren hinter dem Stoßfänger. Im Zweifel klären wir das kurz am Telefon.",
+    a: "Vor allem dann, wenn ein anderer den Unfall verursacht hat und der Schaden über eine Kleinigkeit hinausgeht. Als grober Richtwert gelten rund 750 Euro. Darunter kann ein Kostenvoranschlag reichen. Wie hoch der Schaden wirklich ist, sieht man von außen aber oft nicht, gerade bei Sensoren hinter dem Stoßfänger. Im Zweifel klären wir das kurz am Telefon.",
   },
   {
     q: "Wer bezahlt das Gutachten?",
@@ -207,8 +208,8 @@ export default function UnfallgutachtenBerlin() {
               <span className="text-[#E11D2F]">Unfallgutachten</span> in Berlin
             </p>
             <h1 className="font-display font-black tracking-tight leading-[1.05] text-[clamp(38px,7vw,72px)] mb-6 animate-fade-up">
-              Unverschuldeter Unfall?{" "}
-              <span className="block text-[#E11D2F]">Sichern Sie Ihre Ansprüche.</span>
+              Unfallgutachten in Berlin{" "}
+              <span className="block text-[#E11D2F]">nach unverschuldetem Unfall.</span>
             </h1>
             <p className="text-white/80 text-[16.5px] md:text-[18px] leading-relaxed max-w-2xl mx-auto mb-8 animate-fade-up" style={{ animationDelay: "80ms" }}>
               Ihr unabhängiger Kfz-Sachverständiger in Berlin. Wir dokumentieren Ihren Unfallschaden professionell
@@ -510,6 +511,8 @@ export default function UnfallgutachtenBerlin() {
             </div>
           </div>
         </section>
+
+        <VideoBlock slug="unfallgutachten-berlin" />
 
         <StandortKarte variant="dark" />
       </main>

@@ -348,7 +348,7 @@ export default function WertgutachtenNeu() {
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
             {[
-              { href: "/schadengutachten", label: "Schadengutachten", sub: "Nach einem Unfall" },
+              { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Nach einem Unfall" },
               { href: "/wertminderung", label: "Wertminderung", sub: "Verlust nach Reparatur" },
               { href: "/restwertermittlung", label: "Restwertermittlung", sub: "Wert nach Totalschaden" },
             ].map((l) => (

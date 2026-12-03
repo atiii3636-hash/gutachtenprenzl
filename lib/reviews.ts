@@ -78,12 +78,6 @@ export const REVIEWS: Review[] = [
     text: "Der Gutachter meines Vertrauens 😊\nIch bin mehr als zufrieden mit dem gesamten Ablauf. Alles hat von Anfang bis Ende reibungslos funktioniert und ich habe mich jederzeit gut aufgehoben gefühlt. Der Gutachter war sehr kompetent, freundlich und hat sich die Zeit genommen, alles verständlich zu erklären. Die Abwicklung verlief schnell und unkompliziert.\n\nIch würde jederzeit wieder ohne Bedenken zu ihm gehen und kann ihn mit bestem Gewissen weiterempfehlen. Vielen Dank für den hervorragenden Service 😊",
   },
   {
-    name: "Tarik Aslan",
-    monat: "April 2026",
-    sterne: 5,
-    text: "Super Erfahrung! Ich habe sehr kurzfristig einen Termin bekommen und wurde von Anfang an freundlich und ehrlich beraten. Man merkt sofort, dass hier jemand mit viel Erfahrung und Fachwissen arbeitet.\nDas Gutachten wurde schnell erstellt und alles wurde verständlich erklärt, auch für jemanden, der sich nicht so gut mit Autos auskennt. Besonders positiv fand ich, dass alles transparent ablief und man sich wirklich Zeit für mich genommen hat.\nKann ich ohne Zweifel weiterempfehlen, würde jederzeit wieder hingehen!",
-  },
-  {
     name: "Joël Maxim",
     monat: "Juli 2026",
     sterne: 5,

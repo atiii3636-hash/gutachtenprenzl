@@ -287,7 +287,7 @@ export default function KurzgutachtenBerlin() {
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
             {[
-              { href: "/schadengutachten", label: "Schadengutachten", sub: "Der volle Umfang" },
+              { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Der volle Umfang" },
               { href: "/kosten-kfz-gutachten-berlin", label: "Was kostet ein Gutachten?", sub: "Und wer es zahlt" },
               { href: "/wertgutachten", label: "Wertgutachten", sub: "Marktwert feststellen" },
             ].map((l) => (

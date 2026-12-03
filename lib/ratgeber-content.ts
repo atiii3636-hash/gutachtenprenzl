@@ -477,7 +477,7 @@ export const ratgeberContent: RatgeberContent[] = [
     stand: "2026-09-18",
     standLabel: "18. September 2026",
     direktantwort:
-      "Als Bagatellschaden gilt ein Schaden unterhalb von etwa 750 bis 1.000 €. In diesem Bereich muss die gegnerische Versicherung die Kosten eines Vollgutachtens in der Regel nicht übernehmen. Weil sich der tatsächliche Schadenumfang von außen kaum abschätzen lässt, ist eine kurze Einschätzung vor der Entscheidung sinnvoll — ein Kurzgutachten schließt die Lücke.",
+      "Als Bagatellschaden gilt ein Schaden unterhalb von rund 750 €. In diesem Bereich muss die gegnerische Versicherung die Kosten eines Vollgutachtens in der Regel nicht übernehmen. Weil sich der tatsächliche Schadenumfang von außen kaum abschätzen lässt, ist eine kurze Einschätzung vor der Entscheidung sinnvoll — ein Kurzgutachten schließt die Lücke.",
     abschnitte: [
       {
         h2: "Wo die Grenze liegt",
@@ -520,7 +520,7 @@ export const ratgeberContent: RatgeberContent[] = [
     faqs: [
       {
         q: "Ab welchem Betrag lohnt sich ein Gutachten?",
-        a: "Als Orientierung gilt eine Grenze von etwa 750 bis 1.000 €. Darüber sollten Sie in jedem Fall ein Gutachten erstellen lassen, weil die Versicherung die Kosten trägt und Sie sonst Wertminderung und Nutzungsausfall verschenken.",
+        a: "Als Orientierung gilt eine Grenze von rund 750 €. Darüber sollten Sie in jedem Fall ein Gutachten erstellen lassen, weil die Versicherung die Kosten trägt und Sie sonst Wertminderung und Nutzungsausfall verschenken.",
       },
       {
         q: "Wer zahlt das Gutachten bei einem Bagatellschaden?",

@@ -548,7 +548,7 @@ export const leistungContent: LeistungContent[] = [
       },
     ],
     verwandt: [
-      { href: "/schadengutachten", label: "Schadengutachten", sub: "Nach einem Unfall" },
+      { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Nach einem Unfall" },
       { href: "/totalschaden-gutachten-berlin", label: "Totalschaden", sub: "Wenn Reparatur sich nicht lohnt" },
       { href: "/restwertermittlung", label: "Restwertermittlung", sub: "Wiederbeschaffungs- & Restwert" },
       { href: "/wiederbeschaffungswert-berechnen", label: "Wiederbeschaffungswert", sub: "Wenn Kasko zu wenig zahlt" },

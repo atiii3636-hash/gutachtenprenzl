@@ -64,7 +64,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // diese kommen zusätzlich dazu.
   const neueSeiten = [
     "/leistungen",
-    "/schadengutachten",
     "/wertgutachten",
     "/wertminderung",
     "/restwertermittlung",

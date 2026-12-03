@@ -146,7 +146,7 @@ export default function FlottenPartnerNeu() {
       <Breadcrumb items={[{ name: "Flotten & Gewerbe", href: "/flotten-partner" }]} />
 
       <PageHero
-        keyword="Kfz-Gutachter für Flotten und Gewerbe"
+        keyword="Kfz-Gutachter für Flotten und Gewerbe in Berlin"
         kicker="Für Flottenbetreiber"
         title="Kurze Standzeiten."
         titleAccent="Saubere Gutachten."

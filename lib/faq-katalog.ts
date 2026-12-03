@@ -59,7 +59,7 @@ export const faqKatalog: FaqBlock[] = [
       },
       {
         q: "Gibt es versteckte Nebenkosten?",
-        a: "Nein. Anfahrt, Lichtbilder, Schreibkosten und der Versand an Versicherung und Anwalt sind im Honorar enthalten. Sie bekommen vor der Beauftragung eine klare Ansage, womit zu rechnen ist.",
+        a: "Nein. Die Anfahrt innerhalb Berlins ist im Honorar enthalten. Lichtbilder, Schreibkosten und eine Pauschale für Porto und Telefon kommen wie bei jedem Sachverständigen dazu, die üblichen Sätze stehen auf unserer Kostenseite. Bei einem unverschuldeten Unfall trägt das alles die gegnerische Versicherung. Zahlen Sie selbst, sagen wir Ihnen vor der Beauftragung, womit Sie rechnen müssen.",
       },
       {
         q: "Was kostet eine Reparaturbestätigung?",
@@ -76,7 +76,7 @@ export const faqKatalog: FaqBlock[] = [
     id: "ablauf",
     titel: "Ablauf, Termin und Dauer",
     intro:
-      "Vom Anruf bis zum fertigen Gutachten vergehen bei uns in der Regel 24 Stunden. So läuft es ab.",
+      "Einen Termin bekommen Sie meist am selben oder nächsten Werktag, das fertige Gutachten in der Regel 24 Stunden nach der Besichtigung. So läuft es ab.",
     fragen: [
       vonStartseite("Wie schnell bekomme ich einen Termin beim Kfz Sachverständiger in Berlin?"),
       vonStartseite("Erstellen Sie Unfallgutachten auch am Wochenende oder abends?"),
@@ -198,7 +198,7 @@ export const faqKatalog: FaqBlock[] = [
       vonStartseite("Was kostet ein Parkschaden-Gutachten in Berlin?"),
       {
         q: "Ab welcher Schadenhöhe lohnt sich ein Gutachten?",
-        a: "Als Faustregel gilt eine Grenze von etwa 750 bis 1.000 €. Darunter spricht man von einem Bagatellschaden, dort trägt die Versicherung die Gutachterkosten in der Regel nicht. Der Haken: Wie hoch der Schaden wirklich ist, sieht man ihm von außen selten an — hinter einer Delle im Stoßfänger steckt oft ein beschädigter Sensor. Im Zweifel schauen wir kurz drauf und sagen Ihnen ehrlich, ob sich ein Gutachten lohnt.",
+        a: "Als Faustregel gilt eine Grenze von rund 750 €. Darunter spricht man von einem Bagatellschaden, dort trägt die Versicherung die Gutachterkosten in der Regel nicht. Der Haken: Wie hoch der Schaden wirklich ist, sieht man ihm von außen selten an — hinter einer Delle im Stoßfänger steckt oft ein beschädigter Sensor. Im Zweifel schauen wir kurz drauf und sagen Ihnen ehrlich, ob sich ein Gutachten lohnt.",
       },
       {
         q: "Was ist ein Kurzgutachten?",

@@ -32,8 +32,8 @@ export const metadata: Metadata = pageMetadata({
 const detailseiten = [
   {
     num: "01",
-    href: "/schadengutachten",
-    title: "Schadengutachten",
+    href: "/unfallgutachten-berlin",
+    title: "Unfallgutachten",
     text: "Nach einem Unfall: Reparaturkosten, Wertminderung und Nutzungsausfall vollständig erfasst. Bei fremdem Verschulden für Sie in der Regel kostenfrei.",
   },
   {
@@ -122,7 +122,7 @@ const saeulen = [
       "Direkte Abrechnung mit der gegnerischen Versicherung",
       "Gerichtsverwertbar",
     ],
-    href: "/schadengutachten",
+    href: "/unfallgutachten-berlin",
     faqs: [
       {
         q: "Wer trägt die Kosten für das Gutachten?",

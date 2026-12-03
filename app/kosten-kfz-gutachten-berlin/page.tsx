@@ -53,6 +53,15 @@ const honorar = [
   { schaden: "über 15.000 €", honorar: "nach Aufwand", hinweis: "individuelle Vereinbarung" },
 ];
 
+
+/* Bruttowerte für Selbstzahler (Privatkunden): Nettowerte × 1,19, auf volle Euro gerundet. */
+function brutto(netto: string): string {
+  if (!/\d/.test(netto)) return "—";
+  return netto.replace(/\d{1,3}(?:\.\d{3})*/g, (z) =>
+    Math.round(Number(z.replace(/\./g, "")) * 1.19).toLocaleString("de-DE"),
+  );
+}
+
 const nebenkosten = [
   { pos: "Lichtbilder (1. Satz)", preis: "ca. 2,00 € je Foto" },
   { pos: "Lichtbilder (2. Satz)", preis: "ca. 0,50 € je Foto" },
@@ -268,7 +277,7 @@ export default function KostenKfzGutachtenBerlin() {
           <p className="text-white/50 text-[14px] leading-relaxed mb-8">
             Das Grundhonorar eines Kfz-Sachverständigen richtet sich nach der ermittelten Schadenhöhe, nicht nach dem
             Zeitaufwand. Die folgenden Werte sind Orientierungswerte in Anlehnung an die BVSK-Honorarbefragung
-            (Korridor HB&nbsp;V), netto und ohne Nebenkosten.
+            (Korridor HB&nbsp;V), ohne Nebenkosten. Für Privatkunden gilt der Bruttopreis inklusive 19&nbsp;% Umsatzsteuer.
           </p>
 
           <div className="overflow-x-auto rounded-2xl border border-white/8">
@@ -280,6 +289,7 @@ export default function KostenKfzGutachtenBerlin() {
                 <tr className="bg-white/[0.06]">
                   <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Schadenhöhe</th>
                   <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Grundhonorar netto</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Brutto inkl. 19 % USt.</th>
                   <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Hinweis</th>
                 </tr>
               </thead>
@@ -288,6 +298,7 @@ export default function KostenKfzGutachtenBerlin() {
                   <tr key={schaden} className="border-t border-white/6">
                     <th scope="row" className="px-4 py-3 font-semibold text-white/85 whitespace-nowrap">{schaden}</th>
                     <td className="px-4 py-3 text-[#22c55e] font-semibold whitespace-nowrap">{h}</td>
+                    <td className="px-4 py-3 text-white/70 font-semibold whitespace-nowrap">{brutto(h)}</td>
                     <td className="px-4 py-3 text-white/40">{hinweis || "—"}</td>
                   </tr>
                 ))}
