@@ -44,7 +44,10 @@ export const faqKatalog: FaqBlock[] = [
       "Die häufigste Frage nach einem Unfall ist die nach dem Geld. Kurz vorweg: Trifft Sie keine Schuld, zahlen Sie für das Gutachten nichts.",
     fragen: [
       vonStartseite("Was kostet ein Kfz-Gutachten in Berlin?"),
-      vonStartseite("Wer trägt die Kosten für ein Kfz-Gutachten, ich oder die Versicherung?"),
+      {
+        q: "Wer trägt die Kosten für ein Kfz-Gutachten, ich oder die Versicherung?",
+        a: "Bei Fremdverschulden trägt die Haftpflichtversicherung des Unfallverursachers alle Kosten: Gutachten, Anwaltskosten und Reparatur. Sie müssen nichts vorstrecken. Wir rechnen direkt mit der Versicherung ab und kümmern uns um die gesamte Kommunikation.",
+      },
       {
         q: "Was kostet ein Gutachten, wenn ich den Unfall selbst verursacht habe?",
         a: "Dann tragen Sie das Honorar selbst, oder es läuft über Ihre Vollkaskoversicherung. Das Honorar richtet sich nach der Schadenhöhe: bei rund 1.000 € Schaden etwa 250–350 €, bei 5.000 € etwa 560–700 €, bei 15.000 € etwa 1.020–1.250 €. Die genauen Sätze und was jeweils enthalten ist, finden Sie auf unserer Kostenseite.",
@@ -78,18 +81,18 @@ export const faqKatalog: FaqBlock[] = [
     intro:
       "Einen Termin bekommen Sie meist am selben oder nächsten Werktag, das fertige Gutachten in der Regel 24 Stunden nach der Besichtigung. So läuft es ab.",
     fragen: [
-      vonStartseite("Wie schnell bekomme ich einen Termin beim Kfz Sachverständiger in Berlin?"),
-      vonStartseite("Erstellen Sie Unfallgutachten auch am Wochenende oder abends?"),
+      {
+        q: "Wie schnell bekomme ich einen Termin beim Kfz Sachverständiger in Berlin?",
+        a: "In der Regel am selben oder nächsten Werktag. Als mobiler Kfz Gutachter kommen wir direkt zu Ihnen: nach Hause, in die Werkstatt oder zum Unfallort in ganz Berlin. Das fertige Gutachten erhalten Sie innerhalb von 24 Stunden nach der Besichtigung.",
+      },
+      vonStartseite("Erreiche ich Sie auch abends oder am Wochenende?"),
       vonStartseite("Welche Unterlagen brauche ich für ein Kfz-Gutachten?"),
-      vonStartseite("Gibt es einen mobilen Kfz Gutachter in meiner Nähe in Berlin?"),
+      vonStartseite("Kommen Sie auch in meine Nähe, wenn ich nicht in Pankow wohne?"),
       {
         q: "Muss ich mein Auto in eine Werkstatt bringen?",
         a: "Nein. Wir kommen zu Ihnen — nach Hause, an den Arbeitsplatz, in die Werkstatt Ihrer Wahl oder direkt an den Unfallort. Für die Besichtigung brauchen wir nur Tageslicht oder eine ausreichend beleuchtete Fläche und Platz rund um das Fahrzeug.",
       },
-      {
-        q: "Wie lange dauert die Erstellung des Gutachtens?",
-        a: "In der Regel liegt das fertige Gutachten innerhalb von 24 Stunden nach der Besichtigung vor. Bei sehr großen Schäden oder wenn Ersatzteilpreise erst angefragt werden müssen, kann es einen Tag länger dauern. Sie erfahren den Termin direkt bei der Besichtigung.",
-      },
+      vonStartseite("Wie lange dauert ein Kfz-Gutachten?"),
       {
         q: "Wie lange habe ich nach dem Unfall Zeit, ein Gutachten zu beauftragen?",
         a: "Eine feste Frist gibt es nicht, Schadenersatzansprüche verjähren erst nach drei Jahren. Praktisch gilt aber: je früher, desto besser. Mit jedem Tag wird es schwerer, den Zustand unmittelbar nach dem Unfall zu belegen, und die Versicherung fragt irgendwann, warum so lange gewartet wurde.",
@@ -111,8 +114,11 @@ export const faqKatalog: FaqBlock[] = [
     intro:
       "Hier entscheidet sich, ob Sie den vollen Schadenersatz bekommen oder nur einen Teil. Die meisten Geschädigten kennen diese Rechte nicht.",
     fragen: [
-      vonStartseite("Brauche ich nach einem Unfall in Berlin einen eigenen Gutachter?"),
-      vonStartseite("Wie finde ich einen unabhängigen Kfz Gutachter in Berlin?"),
+      vonStartseite("Kann ich meinen Gutachter nach dem Unfall selbst aussuchen?"),
+      {
+        q: "Wie finde ich einen unabhängigen Kfz Gutachter in Berlin?",
+        a: "Ein unabhängiger Kfz Gutachter arbeitet für Sie, nicht für die Versicherung. Achten Sie auf eine anerkannte Zertifizierung (z. B. TÜV Rheinland) und lokale Erfahrung in Berlin. Wir sind TÜV Rheinland zertifiziert (ID 0217466029) und in allen Berliner Bezirken aktiv, von Mitte bis Spandau, von Pankow bis Tempelhof.",
+      },
       {
         q: "Muss ich den Gutachter nehmen, den die Versicherung schickt?",
         a: "Nein. Bei einem unverschuldeten Unfall dürfen Sie den Sachverständigen frei wählen. Die gegnerische Versicherung darf Ihnen keinen vorschreiben, und sie darf die Regulierung nicht davon abhängig machen. Ein von der Versicherung beauftragter Gutachter arbeitet im Auftrag der Gegenseite, nicht in Ihrem.",
@@ -154,8 +160,11 @@ export const faqKatalog: FaqBlock[] = [
     intro:
       "Ein Gutachten ist mehr als eine Reparaturkostenschätzung. Diese Positionen entscheiden über die Höhe Ihrer Entschädigung.",
     fragen: [
-      vonStartseite("Was macht ein Kfz Sachverständiger genau?"),
-      vonStartseite("Was ist der Unterschied zwischen Schadensgutachten und Wertgutachten?"),
+      {
+        q: "Was macht ein Kfz Sachverständiger genau?",
+        a: "Ein Kfz Sachverständiger in Berlin bewertet den Schaden an Ihrem Fahrzeug unabhängig und objektiv. Er dokumentiert den Unfallschaden, berechnet die Reparaturkosten, den Wiederbeschaffungswert und den Minderwert. Als TÜV Rheinland zertifizierter Gutachter erstellen wir belastbare Gutachten, die deutsche Versicherungen im Regelfall anerkennen.",
+      },
+      vonStartseite("Was ist der Unterschied zwischen Schadengutachten und Wertgutachten?"),
       vonStartseite("Wie läuft die Bewertung bei einem Totalschaden ab?"),
       {
         q: "Was ist der Unterschied zwischen Kostenvoranschlag und Gutachten?",
@@ -194,8 +203,11 @@ export const faqKatalog: FaqBlock[] = [
     intro:
       "Nicht jeder Schaden ist ein Standardfall. Für diese Situationen gelten eigene Regeln.",
     fragen: [
-      vonStartseite("Wann ist ein Gutachten nach einem Unfall Pflicht?"),
-      vonStartseite("Was kostet ein Parkschaden-Gutachten in Berlin?"),
+      {
+        q: "Wann ist ein Gutachten nach einem Unfall Pflicht?",
+        a: "Ab einem Schadenwert von ca. 750 € empfiehlt sich ein unabhängiges Gutachten. Bei unverschuldetem Unfall haben Sie grundsätzlich immer das Recht auf einen eigenen Kfz Gutachter, unabhängig von der Versicherung des Unfallgegners. Verlassen Sie sich nicht auf den Gutachter der gegnerischen Versicherung.",
+      },
+      vonStartseite("Was kostet ein Gutachten nach einem Parkschaden oder bei Fahrerflucht?"),
       {
         q: "Ab welcher Schadenhöhe lohnt sich ein Gutachten?",
         a: "Als Faustregel gilt eine Grenze von rund 750 €. Darunter spricht man von einem Bagatellschaden, dort trägt die Versicherung die Gutachterkosten in der Regel nicht. Der Haken: Wie hoch der Schaden wirklich ist, sieht man ihm von außen selten an — hinter einer Delle im Stoßfänger steckt oft ein beschädigter Sensor. Im Zweifel schauen wir kurz drauf und sagen Ihnen ehrlich, ob sich ein Gutachten lohnt.",
@@ -228,9 +240,15 @@ export const faqKatalog: FaqBlock[] = [
     titel: "Über Gutachten Prenzl",
     intro: "Wer wir sind, wie wir arbeiten und wo Sie uns erreichen.",
     fragen: [
-      vonStartseite("Was ist ein amtlich anerkannter Sachverständiger und brauche ich das?"),
-      vonStartseite("Wo finde ich einen Kfz Gutachter in Prenzlauer Berg?"),
-      vonStartseite("Sind Sie auch der Kfz Sachverständiger für Pankow und Weißensee?"),
+      {
+        q: "Was ist ein amtlich anerkannter Sachverständiger und brauche ich das?",
+        a: "Eine „amtliche Anerkennung“ im engeren Sinn ist die öffentliche Bestellung und Vereidigung durch die IHK. Das ist eine andere Qualifikation als eine private Zertifizierung wie TÜV oder DEKRA. Unsere TÜV Rheinland Zertifizierung (ID 0217466029, gültig bis 18.12.2028) ist eine unabhängig geprüfte Qualifikation nach dem Standard von TÜV Rheinland. Deutsche Versicherungen akzeptieren Gutachten TÜV-zertifizierter Sachverständiger im Regelfall, eine gesetzliche Pflicht dazu besteht aber nicht.",
+      },
+      vonStartseite("Wo finde ich einen Kfz-Gutachter in Prenzlauer Berg?"),
+      {
+        q: "Sind Sie auch der Kfz Sachverständiger für Pankow und Weißensee?",
+        a: "Ja. Der Bezirk Pankow ist unser Heimatbezirk, dazu gehören Prenzlauer Berg, Weißensee, Niederschönhausen, Karow, Blankenburg und Heinersdorf. Weil unser Büro mitten im Bezirk liegt, sind wir dort meist schneller vor Ort als Gutachter aus anderen Stadtteilen. Wir arbeiten aber in ganz Berlin und im angrenzenden Brandenburg.",
+      },
       {
         q: "Arbeiten Sie unabhängig von Versicherungen?",
         a: "Ja. Wir haben keine Rahmenverträge mit Versicherern, keine Bindung an Werkstätten und keine Provisionsvereinbarungen. Unser Auftraggeber sind ausschließlich Sie. Das ist kein Versprechen, sondern die Voraussetzung dafür, dass ein Gutachten überhaupt etwas wert ist.",
