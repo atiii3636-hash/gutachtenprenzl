@@ -8,6 +8,7 @@ import {
   SCHONEWEIDE_STRASSE,
   SCHONEWEIDE_ORT,
   SCHONEWEIDE_MAP_URL,
+  SOCIAL_LINKS,
 } from "@/lib/contact";
 
 const bezirke = [
@@ -161,6 +162,21 @@ export default function FooterNeu() {
                   <span>{SCHONEWEIDE_STRASSE}<br />
                   <span className="text-[13px] text-white/25">{SCHONEWEIDE_ORT} · Büro Schöneweide</span></span>
                 </a>
+              </li>
+              <li className="pt-1">
+                <span className="flex flex-wrap gap-x-3 gap-y-1 text-[15px]">
+                  {SOCIAL_LINKS.map((s) => (
+                    <a
+                      key={s.name}
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-white/45 hover:text-white transition-colors"
+                    >
+                      {s.name}
+                    </a>
+                  ))}
+                </span>
               </li>
             </ul>
           </div>

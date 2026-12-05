@@ -147,6 +147,7 @@ const jsonLd = {
       sameAs: [
         "https://www.instagram.com/gutachtenprenzl/",
         "https://www.tiktok.com/@gutachtenprenzl",
+        "https://www.youtube.com/@gutachtenprenzl",
         "https://www.google.com/maps/place/?q=place_id:ChIJ6WBvNC7A_yQR59KBPvyK9UY",
       ],
     },
@@ -222,6 +223,7 @@ const jsonLd = {
         "https://www.google.com/maps/place/?q=place_id:ChIJ6WBvNC7A_yQR59KBPvyK9UY",
         "https://www.instagram.com/gutachtenprenzl/",
         "https://www.tiktok.com/@gutachtenprenzl",
+        "https://www.youtube.com/@gutachtenprenzl",
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
