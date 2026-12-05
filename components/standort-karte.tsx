@@ -1,3 +1,5 @@
+import ConsentMap from "@/components/consent-map";
+
 // Standortkarte für Leistungs- und Bezirksseiten.
 // Lokaler Standortbeleg für Google und praktischer Hinweis für Kunden, die doch
 // vorbeikommen wollen. lazy geladen, damit sie den LCP nicht belastet.
@@ -43,18 +45,14 @@ export default function StandortKarte({ bezirk, minuten, variant = "dark" }: Pro
             dark ? "border-white/10" : "border-gray-200"
           }`}
         >
-          <iframe
+          <ConsentMap
             title={
               bezirk
                 ? `Anfahrt von Gutachten Prenzl nach ${bezirk}`
                 : "Standort Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
             }
             src="https://www.google.com/maps?q=Prenzlauer%20Allee%2088,%2010405%20Berlin&output=embed"
-            width="100%"
-            height="300"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            style={{ border: 0 }}
+            className="h-[300px] w-full"
           />
         </div>
       </div>

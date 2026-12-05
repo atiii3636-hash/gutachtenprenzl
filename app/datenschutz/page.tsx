@@ -114,7 +114,7 @@ export default function DatenschutzPage() {
 
           <h3 className="font-bold text-[#080D14] mt-5 mb-2">Google Maps</h3>
           <p className="text-[14px]">
-            Auf der Startseite und der Kontaktseite können Sie einen Kartenausschnitt von Google Maps (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) anzeigen. Die Karte wird erst nach Ihrem Klick auf „Karte laden“ eingebunden. Dabei wird Ihre IP-Adresse an Google übertragen, und Google kann Cookies setzen. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Ihr Klick). Mehr in der{" "}
+            Auf mehreren Seiten (z. B. Startseite, Kontakt, Standorte, Bezirks- und Leistungsseiten) können Sie einen Kartenausschnitt von Google Maps (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) anzeigen. Die Karte wird erst nach Ihrem Klick auf „Karte laden“ eingebunden. Dabei wird Ihre IP-Adresse an Google übertragen, und Google kann Cookies setzen. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Ihr Klick). Mehr in der{" "}
             <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-[#E11D2F] hover:underline">Datenschutzerklärung von Google</a>.
           </p>
 
