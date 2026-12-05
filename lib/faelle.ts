@@ -61,10 +61,10 @@ export interface Fall extends Praxisfall {
 export const faelle: Fall[] = [
   {
     slug: "seitenschaden-audi-a7-prenzlauer-berg",
-    seoTitel: "Seitenschaden am Audi A7 in Prenzlauer Berg – Gutachten-Fall",
-    titel: "246.000 Kilometer und trotzdem ein Reparaturschaden",
+    seoTitel: "Audi A7 mit 246.000 km: Reparatur statt Totalschaden",
+    titel: "246.000 Kilometer, und trotzdem kein Totalschaden",
     teaser:
-      "Audi A7 Sportback, links beim Spurwechsel getroffen: 7.905,19 Euro Reparaturkosten netto bei 12.200 Euro Fahrzeugwert. Warum der Wagen trotzdem repariert werden kann.",
+      "Audi A7 in Prenzlauer Berg, links beim Spurwechsel erwischt. 7.905,19 Euro Reparaturkosten bei 12.200 Euro Fahrzeugwert: warum hier repariert wird.",
     veroeffentlicht: "2026-12-05",
     quelle: "GA-2612-002",
     bezirkSlug: "kfz-sachverstaendiger-berlin-prenzlauer-berg",
@@ -82,9 +82,9 @@ export const faelle: Fall[] = [
       "Fahrzeug auf der Bodenrichtanlage, Achsvermessung — erforderlich",
     ],
     schadenbild: [
-      "Von außen sieht man Kratzer und eine Beule über die linke Seite, von der vorderen Tür bis zum hinteren Radlauf. Typisch nach einem Spurwechsel, bei dem der andere Wagen in die eigene Spur gerät. Auf den ersten Blick wirkt das wie eine Sache für Lack und Ausbeulen.",
-      "Die hintere Tür ist aber so deformiert, dass sie samt Türgriff und Dichtung erneuert werden muss. Wichtiger ist der Schweller darunter: Das hintere Teilstück des Unterholms ist beschädigt und wird ausgetauscht, das ist ein Karosserieteil und keine Kunststoffverkleidung. Weil auch das Hinterrad im Schadenbereich lag, kommt der Wagen vor der Reparatur auf die Bodenrichtanlage, dazu eine Achsvermessung. Die Hinterreifen werden achsweise ersetzt, dafür gibt es einen Abzug neu für alt von 154 Euro.",
-      "Bei 246.000 Kilometern und Baujahr 2011 rechnet man schnell mit einem Totalschaden. Die Reparatur liegt aber bei 77 Prozent des Wiederbeschaffungswerts von 12.200 Euro und damit klar darunter. Ein Vorschaden an der Front aus 2024 war fachgerecht repariert, das bestätigten Fahrzeughistorie und eine mängelfreie Hauptuntersuchung. Er fließt in den Fahrzeugwert ein, macht aus dem Fall aber keinen Totalschaden. Einen merkantilen Minderwert gibt es hier nicht.",
+      "Bei einem Auto mit 246.000 Kilometern denken viele sofort: Das lohnt sich nicht mehr. Hier hatte ein anderer Wagen war an der Ecke Schönfließer und Bornholmer Straße beim Spurwechsel in seine Spur gezogen und hatte die komplette linke Seite gestreift.",
+      "Von weitem sieht man fast nichts, das schwarze Blech schluckt viel. Aus der Nähe ist die hintere Tür eingedrückt und muss mit Griff und Dichtung neu. Die vordere Tür lässt sich ausbeulen. Was viele übersehen: Unten am Schweller ist das hintere Teilstück vom Unterholm beschädigt. Das ist Blech der Karosserie, keine Plastikleiste, und wird ersetzt. Weil auch das Hinterrad was abbekommen hat, kommt der Wagen auf die Richtbank und zur Achsvermessung. Die Hinterreifen werden paarweise getauscht, dafür ziehe ich 154 Euro neu für alt ab.",
+      "Unterm Strich: 7.905,19 Euro netto Reparatur gegen 12.200 Euro Wiederbeschaffungswert. Das sind 77 Prozent, also ein klarer Reparaturschaden. Einen Vorschaden vorn aus 2024 habe ich mir genau angesehen. Er war ordentlich repariert, die Fahrzeughistorie und die letzte Hauptuntersuchung ohne Mängel haben das bestätigt. Er drückt den Fahrzeugwert etwas, mehr nicht. Eine Wertminderung gibt es bei diesem Alter und dieser Laufleistung nicht.",
     ],
     ergebnis: [
       { label: "Reparaturkosten netto", wert: "7.905,19 €" },
@@ -99,18 +99,19 @@ export const faelle: Fall[] = [
       { label: "Nutzungsausfall pro Tag (Gruppe J)", wert: "59,00 €" },
     ],
     fazit:
-      "Hohe Laufleistung heißt nicht automatisch Totalschaden. Entscheidend ist, wie viel die Reparatur im Verhältnis zum Fahrzeugwert kostet.",
+      "Viele Kilometer heißen nicht automatisch Totalschaden. Es zählt nur, was die Reparatur im Verhältnis zum Fahrzeugwert kostet. Wer bei einem älteren Auto vorschnell auf Totalschaden abrechnet, verschenkt oft Geld.",
     bilder: [
+      { src: "/faelle/seitenschaden-audi-a7-prenzlauer-berg-0.jpg", alt: "Schwarzer Audi A7 Sportback von hinten links nach Seitenschaden in Prenzlauer Berg, Kennzeichen abgedeckt" },
       { src: "/faelle/seitenschaden-audi-a7-prenzlauer-berg-1.jpg", alt: "Eingedrückte und zerkratzte hintere Tür links am Audi A7 Sportback" },
       { src: "/faelle/seitenschaden-audi-a7-prenzlauer-berg-2.jpg", alt: "Kratzer und Verformung an Türkante und Seitenwand hinten links über dem Radlauf, Audi A7" },
     ],
   },
   {
     slug: "seitenschaden-bmw-118i-wilmersdorf",
-    seoTitel: "Seitenschaden am BMW 118i in Wilmersdorf – Gutachten-Fall",
-    titel: "Zwei Türen, die sich nicht mehr richten lassen",
+    seoTitel: "BMW 118i Seitenschaden in Wilmersdorf: zwei neue Türen",
+    titel: "Zwei Türen, bei denen Ausbeulen nicht mehr reicht",
     teaser:
-      "BMW 118i, rechte Seite von einem Abbieger getroffen: 8.786,05 Euro Reparaturkosten netto. Warum beide Türen ersetzt werden und nicht ausgebeult.",
+      "BMW 118i in Wilmersdorf, die rechte Seite von einem Abbieger gestreift. 8.786,05 Euro Reparaturkosten netto, und mehr als zwei Drittel davon sind Arbeit und Lack.",
     veroeffentlicht: "2026-12-05",
     quelle: "GA-2611-024",
     bezirkSlug: "kfz-sachverstaendiger-berlin-charlottenburg",
@@ -130,9 +131,9 @@ export const faelle: Fall[] = [
       "Fehlerspeicher auslesen vor der Reparatur",
     ],
     schadenbild: [
-      "Der Unfallgegner wollte aus der rechten Spur nach links abbiegen und hat dabei die ganze rechte Seite des BMW gestreift. Auf den Fotos sieht man lange Kratzspuren über beide Türen, die Seitenwand und den Schweller. Viele hoffen in so einem Fall auf Ausbeulen und Lackieren.",
-      "Beide Türen sind aber stark verformt, die hintere ist zusätzlich verzogen und hat an der Kante Material verloren. Das Gutachten sieht deshalb für beide Türen Ersatz statt Ausbeulen vor, samt Scharnieren und Schließbügeln. Die Felge hinten rechts ist beschädigt, der Reifen daneben wird aus Sicherheitsgründen gleich mit getauscht. Weil das Hinterrad im Schadenbereich lag, gehört eine Achsvermessung dazu, vor der Reparatur zusätzlich eine Vermessung der Karosserie.",
-      "Von den 8.786,05 Euro netto entfallen nur 2.321,03 Euro auf Ersatzteile. Arbeitslohn mit 3.230,37 Euro und Lackierung mit 2.979,77 Euro machen zusammen mehr als zwei Drittel aus. Der Wagen hatte schon vor dem Kauf einen fachgerecht reparierten Schaden an derselben Seitenwand. Das wurde beim Fahrzeugwert berücksichtigt, ebenso bei der Wertminderung, die mit 179 Euro gering ausfällt.",
+      "Auf der Brandenburgischen Straße wollte der Unfallgegner aus der rechten Spur nach links abbiegen und hat dabei den BMW auf ganzer Länge mitgenommen. Auf dem Foto sieht man es gut: Kratzer von der Vordertür bis zum Hinterrad, dazu Dellen in beiden Türen.",
+      "Bei so einem Bild hofft man auf Ausbeulen und Lackieren. Das reicht hier nicht. Beide Türen sind stark verformt, die hintere ist zusätzlich verzogen und hat an der Kante Material verloren. Beide kommen neu, mit Scharnieren und Schließbügeln. Die Felge hinten rechts ist hin, und den Reifen daneben tauscht man aus Sicherheitsgründen gleich mit. Weil das Hinterrad im Schadenbereich lag, gehört eine Achsvermessung dazu, vorher wird die Karosserie vermessen.",
+      "Interessant ist die Verteilung der 8.786,05 Euro: Teile kosten nur 2.321,03 Euro. Arbeitslohn mit 3.230,37 Euro und Lack mit 2.979,77 Euro machen den Großteil aus. Das Auto hatte schon vor dem Kauf einen reparierten Schaden an derselben Seitenwand, der Kaufvertrag vom BMW-Händler lag vor. Das habe ich beim Fahrzeugwert und bei der Wertminderung berücksichtigt. Die fällt mit 179 Euro deshalb klein aus.",
     ],
     ergebnis: [
       { label: "Reparaturkosten netto", wert: "8.786,05 €" },
@@ -145,19 +146,19 @@ export const faelle: Fall[] = [
       { label: "Nutzungsausfall pro Tag (Gruppe E)", wert: "43,00 €" },
     ],
     fazit:
-      "Kratzer über zwei Türen sind selten nur Lackarbeit. Ob eine Tür noch zu retten ist, entscheiden Verzug und Kanten, nicht der erste Eindruck.",
+      "Lange Kratzer über zwei Türen sind selten nur Lackarbeit. Ob eine Tür noch zu retten ist, sieht man an Verzug und Kanten, und das sollte ein unabhängiger Gutachter prüfen, bevor die Versicherung den Schaden kleinrechnet.",
     bilder: [
-      { src: "/faelle/seitenschaden-bmw-118i-wilmersdorf-1.jpg", alt: "Verformte und zerkratzte Türen rechts am BMW 118i nach seitlicher Kollision" },
+      { src: "/faelle/seitenschaden-bmw-118i-wilmersdorf-0.jpg", alt: "Grauer BMW 118i von rechts mit eingedrückten und zerkratzten Türen nach Unfall in Wilmersdorf" },
+      { src: "/faelle/seitenschaden-bmw-118i-wilmersdorf-1.jpg", alt: "Verformte und zerkratzte Türen rechts am BMW 118i, Nahaufnahme" },
       { src: "/faelle/seitenschaden-bmw-118i-wilmersdorf-2.jpg", alt: "Kratzer an Seitenwand, Radlauf und Schwellerverkleidung hinten rechts, BMW 1er" },
-      { src: "/faelle/seitenschaden-bmw-118i-wilmersdorf-3.jpg", alt: "Beschädigte Türkante mit Materialabtrag an der hinteren rechten Tür, Prüfung mit Dellensegel" },
     ],
   },
   {
     slug: "auffahrunfall-hyundai-i10-spandau",
-    seoTitel: "Auffahrunfall am Hyundai i10 in Spandau – Gutachten-Fall",
-    titel: "Ein kleiner Wagen, ein Riss im Stoßfänger und 612 Euro Wertminderung",
+    seoTitel: "Auffahrunfall Hyundai i10 in Spandau: 612 € Wertminderung",
+    titel: "Nur ein Riss im Stoßfänger? Dahinter sah es anders aus",
     teaser:
-      "Hyundai i10, beim Abbiegen von hinten angefahren: 4.857,34 Euro Reparaturkosten netto. Hinter dem Stoßfänger war mehr kaputt, als man sah.",
+      "Hyundai i10 in Spandau, beim Abbiegen von hinten angefahren. 4.857,34 Euro Reparaturkosten netto und 612 Euro Wertminderung für einen fast neuen Kleinwagen.",
     veroeffentlicht: "2026-12-05",
     quelle: "GA-2612-001",
     bezirkSlug: "kfz-sachverstaendiger-berlin-spandau",
@@ -177,9 +178,9 @@ export const faelle: Fall[] = [
       "Fehlerspeicher auslesen vor der Reparatur",
     ],
     schadenbild: [
-      "Der Wagen hielt beim Rechtsabbiegen für einen Radfahrer, der Hintermann fuhr auf. Zu sehen war vor allem ein Riss quer durch die hintere Stoßfängerverkleidung. Viele würden hier mit einem neuen Stoßfänger rechnen und fertig.",
-      "Dahinter sah es anders aus. Die Verstärkung hinter dem Stoßfänger und ihre Halter sind hinüber, der Einparksensor in der Mitte lag direkt im Anstoß. Das Heckabschlussblech, also das Blech zwischen Kofferraumboden und Stoßfänger, ist stark eingedrückt und muss instand gesetzt werden. Auch das Heckklappenschloss samt Schließöse wird ersetzt, und vor der Reparatur kommt der Wagen auf die Richtbank zur Karosserievermessung.",
-      "Die Lackschichtmessung ergab überall Werte zwischen 72 und 87 Mikrometern, also Originallack ohne Nachlackierung. Für einen Wagen ohne Nachlackierungen mit 19.000 Kilometern ist der Unfall beim Weiterverkauf ein Makel: Das Gutachten setzt 612 Euro merkantilen Minderwert an. Ein älterer Kratzer am Stoßfänger wäre bei der Reparatur mit beseitigt worden, dafür werden 150 Euro Wertverbesserung abgezogen. Teuerster Posten ist übrigens die Lackierung mit 1.953,00 Euro, mehr als die Ersatzteile mit 1.769,24 Euro.",
+      "Klassischer Fall: Der i10 biegt in der Wasserwerkstraße rechts ab, hält für einen Radfahrer, und der Hintermann fährt drauf. Auf dem ersten Foto sieht der Wagen fast heil aus. Man sieht nur einen Riss quer durch die hintere Stoßfängerverkleidung. Die meisten denken da an einen neuen Stoßfänger und fertig.",
+      "Ich habe trotzdem genauer hingeschaut. Die Verstärkung hinter dem Stoßfänger ist samt Haltern kaputt, der Parksensor in der Mitte saß genau im Anstoß. Das Heckabschlussblech, also das Blech zwischen Kofferraumboden und Stoßfänger, ist deutlich eingedrückt. Das sieht man erst, wenn man die Klappe aufmacht und von innen schaut. Dazu kommt das Heckklappenschloss mit Schließöse. Vor der Reparatur muss der Wagen auf die Richtbank, damit nichts Verzogenes übersehen wird.",
+      "Die Lackmessung lag rundum zwischen 72 und 87 Mikrometern, also überall Originallack. Für einen Wagen mit gerade 19.000 Kilometern ist so ein Unfall beim späteren Verkauf ein echter Nachteil. Deshalb stehen 612 Euro Wertminderung im Gutachten. Ein alter Kratzer am Stoßfänger wäre bei der Reparatur gleich mit verschwunden, dafür habe ich 150 Euro abgezogen. Teuerster Posten ist übrigens nicht ein Ersatzteil, sondern der Lack mit 1.953,00 Euro.",
     ],
     ergebnis: [
       { label: "Reparaturkosten netto", wert: "4.857,34 €" },
@@ -193,12 +194,12 @@ export const faelle: Fall[] = [
       { label: "Nutzungsausfall pro Tag (Gruppe B)", wert: "27,00 €" },
     ],
     fazit:
-      "Auch bei einem Kleinwagen lohnt der Blick hinter den Stoßfänger. Und wer einen fast neuen Wagen fährt, sollte die Wertminderung nicht verschenken.",
+      "Nach einem Auffahrunfall lohnt der Blick hinter den Stoßfänger, auch beim Kleinwagen. Und wer ein fast neues Auto fährt, sollte die Wertminderung nicht verschenken. Bei einem Kostenvoranschlag taucht sie gar nicht erst auf.",
     bilder: [
+      { src: "/faelle/auffahrunfall-hyundai-i10-spandau-0.jpg", alt: "Blauer Hyundai i10 von hinten rechts nach Auffahrunfall in Spandau, Kennzeichen abgedeckt" },
       { src: "/faelle/auffahrunfall-hyundai-i10-spandau-1.jpg", alt: "Riss in der hinteren Stoßfängerverkleidung unterhalb der Heckklappe, Hyundai i10" },
-      { src: "/faelle/auffahrunfall-hyundai-i10-spandau-2.jpg", alt: "Einparksensor in der hinteren Stoßfängerverkleidung im Anstoßbereich, Hyundai i10" },
-      { src: "/faelle/auffahrunfall-hyundai-i10-spandau-3.jpg", alt: "Verformte Oberkante der Stoßfängerverkleidung und Heckklappenschloss, Hyundai i10" },
       { src: "/faelle/auffahrunfall-hyundai-i10-spandau-4.jpg", alt: "Eingedrücktes Heckabschlussblech von innen bei geöffnetem Kofferraum, Hyundai i10" },
+      { src: "/faelle/auffahrunfall-hyundai-i10-spandau-2.jpg", alt: "Einparksensor in der hinteren Stoßfängerverkleidung im Anstoßbereich, Hyundai i10" },
     ],
   },
   {
