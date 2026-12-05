@@ -374,7 +374,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
           >
-            In fünf Schritten zu Ihrem Geld.
+            Nach dem Unfall: in fünf Schritten zu Ihrem Geld.
           </h2>
           <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Vom ersten Anruf bis zur Auszahlung durch die Versicherung. Sie müssen sich um nichts kümmern.
@@ -461,7 +461,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
           >
-            Kein anonymes Großbüro.
+            Ihr Kfz-Gutachter in Berlin, kein anonymes Großbüro.
           </h2>
           <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Zwei eigene Büros, an der Prenzlauer Allee und in Schöneweide, und ein Sachverständiger, der
@@ -507,7 +507,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
           >
-            Sechs Leistungen. Ein Ziel:
+            Unfallgutachten, Parkschaden, Totalschaden:
             <br className="hidden md:block" />
             <span className="text-[#E11D2F]"> Ihr voller Anspruch.</span>
           </h2>
@@ -587,7 +587,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-14"
             data-reveal
           >
-            Drei Sätze. Eine Haltung.
+            Warum Sie einen eigenen, unabhängigen Gutachter brauchen.
           </h2>
           <div className="grid md:grid-cols-3 gap-4">
             {haltung.map(({ num, wort, satz, text }, i) => (
@@ -617,7 +617,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
           >
-            Echte Qualifikation. Nachprüfbar.
+            Wer Ihr Gutachten schreibt: geprüfte Qualifikation.
           </h2>
           <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Kein Marketingversprechen, sondern eine unabhängig geprüfte Zertifizierung durch den TÜV Rheinland.
@@ -652,15 +652,87 @@ export default function NeuPage() {
         </div>
       </section>
 
-      {/* ============ 07 · FAQ ============ */}
+      {/* ============ 07 · NACH DEM UNFALL ============
+          Ausführlicher Text in der Ich-Form (Stand 05.12.2026). Beantwortet die
+          Fragen, die Google bei „Kfz Gutachter Berlin“ unter „Ähnliche Fragen“
+          zeigt, aus Sicht des Sachverständigen. Nur Aussagen, die für den Betrieb
+          stimmen; keine erfundenen Zahlen oder Fälle. */}
+      <section id="nach-dem-unfall" className="px-5 py-20 md:py-24 border-t border-white/10">
+        <div className="max-w-3xl mx-auto">
+          <Kapitel num="07" label="Nach dem Unfall" />
+          <h2
+            className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-6"
+            data-reveal
+          >
+            Unfall gehabt? Was ich jedem in den ersten Tagen rate.
+          </h2>
+          <div className="space-y-5 text-white/75 text-[16px] leading-relaxed" data-reveal>
+            <p>
+              Die meisten Menschen, die mich anrufen, hatten vorher noch nie mit einem Gutachter zu tun. Das ist
+              normal, denn wer hat schon jedes Jahr einen Unfall? Deshalb schreibe ich hier auf, was ich am
+              Telefon immer wieder erkläre. Nicht als Werbung, sondern weil die ersten Tage nach einem Unfall
+              darüber entscheiden, wie viel Sie am Ende von der Versicherung bekommen.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">1. Fotos machen, bevor sich etwas ändert</h3>
+            <p>
+              Fotografieren Sie an der Unfallstelle beide Autos, die Endstellung, die Kennzeichen und die
+              Umgebung. Auch Bremsspuren, Glassplitter oder ein verbogener Poller helfen später. Ihre Fotos
+              ersetzen kein Gutachten, aber sie zeigen, wie es direkt nach dem Unfall aussah. Das kann
+              wichtig werden, wenn der Unfallgegner seine Version später ändert.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">2. Nichts unterschreiben, was die Schuld regelt</h3>
+            <p>
+              Tauschen Sie Namen, Anschrift, Kennzeichen und Versicherung aus. Ein Schuldanerkenntnis
+              müssen Sie an der Unfallstelle nicht unterschreiben, auch wenn der andere darauf drängt. Wenn die Lage unklar ist oder jemand verletzt wurde, rufen Sie die
+              Polizei. Die Vorgangsnummer brauche ich später für das Gutachten.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">3. Den eigenen Gutachter wählen, nicht den der Versicherung</h3>
+            <p>
+              Oft ruft die gegnerische Versicherung schon nach ein, zwei Tagen an und bietet an, einen
+              Gutachter zu schicken oder das Auto in eine Partnerwerkstatt zu bringen. Das klingt bequem.
+              Sie müssen darauf aber nicht eingehen. Als Geschädigter dürfen Sie selbst bestimmen, wer
+              Ihren Schaden bewertet, und die Kosten dafür trägt bei klarer Haftung trotzdem der Verursacher.
+              Der Gutachter der Versicherung wird von der Versicherung bezahlt. Ich werde von Ihnen beauftragt.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">4. Mit der Reparatur warten, bis der Schaden aufgenommen ist</h3>
+            <p>
+              Lassen Sie nichts reparieren, bevor ich das Auto gesehen habe. Auch keine „schnelle Ausbesserung“
+              beim Bekannten. Was weg ist, kann ich nicht mehr fotografieren, und was nicht im Gutachten steht,
+              zahlt später niemand. Fahren dürfen Sie, solange das Auto verkehrssicher ist. Wenn nicht, komme
+              ich dorthin, wo es steht.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">5. An die Posten denken, die keiner von selbst anbietet</h3>
+            <p>
+              Die Reparaturkosten sind nur ein Teil. Dazu kommen die Wertminderung, weil ein Unfallwagen beim
+              Verkauf weniger bringt, der Nutzungsausfall für jeden Tag ohne Auto oder ein Mietwagen, und
+              eine Kostenpauschale. Diese Posten tauchen in keinem Kostenvoranschlag der Werkstatt auf. Im
+              Gutachten rechne ich sie einzeln aus, damit sie in der Abrechnung nicht verloren gehen.
+            </p>
+            <h3 className="font-display font-bold text-white text-[20px] pt-4">6. Ehrlich bleiben bei Vorschäden</h3>
+            <p>
+              Hatte das Auto vorher schon eine Delle an derselben Stelle, sagen Sie es mir bitte. Ich trenne
+              alten und neuen Schaden sauber im Gutachten. Verschwiegene Vorschäden findet die Versicherung
+              fast immer, und dann steht plötzlich das ganze Gutachten in Frage.
+            </p>
+            <p className="pt-4">
+              Wenn Sie unsicher sind, ob sich ein Gutachten für Ihren Schaden überhaupt lohnt, schicken Sie
+              mir ein paar Fotos per WhatsApp oder rufen Sie an. Ich sage Ihnen ehrlich, ob es sich rechnet.
+              Das kostet nichts, auch wenn am Ende kein Auftrag daraus wird.
+            </p>
+            <p className="text-white/55 text-[14px]">Atakan Arslan, Kfz-Sachverständiger, TÜV Rheinland zertifiziert</p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ 08 · FAQ ============ */}
       <section id="faq" className="px-5 py-20 md:py-24 border-t border-white/10">
         <div className="max-w-3xl mx-auto">
-          <Kapitel num="07" label="FAQ" />
+          <Kapitel num="08" label="FAQ" />
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12"
             data-reveal
           >
-            Klare Antworten, ehrlich erklärt.
+            Häufige Fragen nach einem Unfall, ehrlich beantwortet.
           </h2>
           <FaqNeu />
         </div>
