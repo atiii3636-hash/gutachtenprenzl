@@ -66,7 +66,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Sind Kfz-Gutachter und Kfz-Sachverständiger das Gleiche?",
-    a: "Im Alltag ja, beide Wörter meinen dasselbe. Keiner der beiden Begriffe ist gesetzlich geschützt, deshalb lohnt sich ein Blick auf die Qualifikation. Geschützt ist nur der öffentlich bestellte und vereidigte Sachverständige, den die IHK bestellt. Ich bin vom TÜV Rheinland als Kfz-Sachverständiger zertifiziert, die Zertifikat-ID 0217466029 können Sie selbst nachprüfen. Dazu habe ich ein abgeschlossenes Masterstudium und langjährige Erfahrung im Automobilbereich.",
+    a: "Im Alltag ja, beide Wörter meinen dasselbe. Keiner der beiden Begriffe ist gesetzlich geschützt, deshalb lohnt sich ein Blick auf die Qualifikation. Geschützt ist nur der öffentlich bestellte und vereidigte Sachverständige, den die IHK bestellt. Ich bin vom TÜV Rheinland als Kfz-Sachverständiger zertifiziert, die Zertifikat-ID 0217466029 können Sie selbst nachprüfen. Dazu habe ich einen Master in Fahrzeugtechnik von der TU Berlin, und seit der Gründung 2023 habe ich über 1.000 Gutachten erstellt.",
   },
   {
     q: "Welche Unterlagen brauche ich für ein Kfz-Gutachten?",

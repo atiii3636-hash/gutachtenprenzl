@@ -381,7 +381,7 @@ export default function UnfallgutachtenBerlin() {
                 <ul className="space-y-3 mb-6">
                   {[
                     ["TÜV Rheinland zertifiziert", "Zertifikat-ID 0217466029, gültig bis 18.12.2028"],
-                    ["Masterabschluss", "Abgeschlossenes Masterstudium"],
+                    ["Master Fahrzeugtechnik", "Masterstudium an der TU Berlin"],
                     ["Zwei Büros in Berlin", "Prenzlauer Allee 88 und Brückenstraße 6"],
                   ].map(([t, sub]) => (
                     <li key={t} className="flex items-start gap-3">

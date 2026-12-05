@@ -73,7 +73,7 @@ const haltung = [
 const fakten = [
   { icon: ShieldCheck, label: "TÜV Rheinland zertifiziert", value: "Geprüfte Qualifikation" },
   { icon: Star, label: `${REVIEW_COUNT} Google-Bewertungen`, value: "5,0 von 5,0 Sternen" },
-  { icon: Languages, label: "Beratung in drei Sprachen", value: "Deutsch · Türkisch · Englisch" },
+  { icon: Languages, label: "Über 1.000 Gutachten", value: "Eigenes Büro seit 2023" },
   { icon: Clock, label: "Rund um die Uhr erreichbar", value: "Auch am Wochenende" },
 ];
 

@@ -109,6 +109,7 @@ const jsonLd = {
       telephone: "+4915560003661",
       email: "info@gutachtenprenzl.de",
       worksFor: { "@id": siteUrl },
+      alumniOf: { "@type": "CollegeOrUniversity", name: "Technische Universität Berlin" },
       address: {
         "@type": "PostalAddress",
         streetAddress: "Prenzlauer Allee 88",
@@ -119,8 +120,13 @@ const jsonLd = {
       hasCredential: [
         {
           "@type": "EducationalOccupationalCredential",
-          name: "Masterabschluss",
+          name: "Master Fahrzeugtechnik",
           credentialCategory: "degree",
+          recognizedBy: {
+            "@type": "CollegeOrUniversity",
+            name: "Technische Universität Berlin",
+            url: "https://www.tu.berlin",
+          },
         },
         {
         "@type": "EducationalOccupationalCredential",
@@ -153,6 +159,7 @@ const jsonLd = {
     },
     {
       "@type": ["LocalBusiness", "ProfessionalService"],
+      foundingDate: "2023",
       "@id": siteUrl,
       // Muss exakt dem Google-Business-Profile-Namen entsprechen, damit Google
       // Website und Maps-Eintrag derselben Entität zuordnet.
@@ -250,6 +257,7 @@ const jsonLd = {
     // aggregateRating und review.
     {
       "@type": ["LocalBusiness", "ProfessionalService"],
+      foundingDate: "2023",
       "@id": `${siteUrl}/#standort-schoeneweide`,
       name: "Kfz Gutachten Prenzl",
       url: `${siteUrl}/kfz-sachverstaendiger-berlin-schoeneweide`,

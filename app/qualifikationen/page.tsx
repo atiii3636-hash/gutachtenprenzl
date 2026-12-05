@@ -14,7 +14,7 @@ const PATH = "/qualifikationen";
 
 export const metadata = pageMetadata({
   title: "Qualifikationen, Referenzen & Bewertungen",
-  description: `Atakan Arslan: Masterabschluss, TÜV Rheinland zertifizierter Kfz-Sachverständiger, langjährige Erfahrung im Automobilbereich und ${REVIEW_COUNT} Google-Bewertungen mit 5,0 Sternen. Gutachten Prenzl, Berlin.`,
+  description: `Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifizierter Kfz-Sachverständiger, über 1.000 Gutachten seit 2023 und ${REVIEW_COUNT} Google-Bewertungen mit 5,0 Sternen. Gutachten Prenzl, Berlin.`,
   path: PATH,
   keywords: [
     "TÜV zertifizierter Kfz Sachverständiger Berlin",
@@ -27,7 +27,7 @@ export const metadata = pageMetadata({
 const faqs = [
   {
     q: "Welche Qualifikationen hat der Sachverständige von Gutachten Prenzl?",
-    a: `Atakan Arslan hat ein abgeschlossenes Masterstudium, ist vom TÜV Rheinland als Kfz-Sachverständiger zertifiziert (Zertifikat-ID 0217466029, gültig bis 18.12.2028) und bringt langjährige Erfahrung im Automobilbereich mit.`,
+    a: `Atakan Arslan hat einen Master in Fahrzeugtechnik von der TU Berlin, ist vom TÜV Rheinland als Kfz-Sachverständiger zertifiziert (Zertifikat-ID 0217466029, gültig bis 18.12.2028) und hat seit der Gründung des Büros 2023 über 1.000 Gutachten erstellt.`,
   },
   {
     q: "Wie wird Gutachten Prenzl bewertet?",
@@ -48,9 +48,9 @@ const faqs = [
 ];
 
 const fakten = [
-  { icon: GraduationCap, titel: "Masterabschluss", text: "Akademische Ausbildung als Grundlage für saubere, nachvollziehbare Gutachten." },
+  { icon: GraduationCap, titel: "Master Fahrzeugtechnik", text: "Masterstudium an der TU Berlin. Die technische Grundlage für saubere, nachvollziehbare Gutachten." },
   { icon: ShieldCheck, titel: "TÜV Rheinland zertifiziert", text: "Zertifikat-ID 0217466029, gültig bis 18.12.2028." },
-  { icon: Wrench, titel: "Langjährige Erfahrung im Automobilbereich", text: "Technik, Reparatur und Bewertung von Fahrzeugen aus der Praxis." },
+  { icon: Wrench, titel: "Über 1.000 Gutachten seit 2023", text: "Eigenes Büro seit 2023, jeden Tag in Berlin bei Fahrzeugen vor Ort." },
   { icon: Star, titel: `${REVIEW_COUNT} Google-Bewertungen`, text: `${String(REVIEW_RATING).replace(".", ",")} von 5 Sternen, in kurzer Zeit gesammelt.` },
 ];
 
@@ -80,7 +80,7 @@ export default function Qualifikationen() {
         kicker="Qualifikationen & Bewertungen"
         title="Geprüft, erfahren,"
         titleAccent="empfohlen."
-        lead={`Atakan Arslan: Masterabschluss, TÜV Rheinland zertifiziert, langjährige Erfahrung im Automobilbereich. ${REVIEW_COUNT} Kunden bewerten Gutachten Prenzl bei Google mit 5,0 Sternen.`}
+        lead={`Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifiziert, über 1.000 Gutachten seit 2023. ${REVIEW_COUNT} Kunden bewerten Gutachten Prenzl bei Google mit 5,0 Sternen.`}
         image="/inhaber.jpg"
         imageAlt="Atakan Arslan, TÜV Rheinland zertifizierter Kfz-Sachverständiger in Berlin"
         ctaLabel="Jetzt anrufen"
@@ -92,7 +92,8 @@ export default function Qualifikationen() {
           <p className="text-white/70 text-[17px] leading-relaxed" data-reveal>
             <strong className="text-white">Gutachten Prenzl</strong> ist ein unabhängiges Kfz-Sachverständigenbüro
             in Berlin. Verantwortlicher Sachverständiger ist <strong className="text-white">Atakan Arslan</strong>:
-            Masterabschluss, vom TÜV Rheinland zertifiziert und seit vielen Jahren im Automobilbereich tätig. Bei
+            Master in Fahrzeugtechnik von der TU Berlin, vom TÜV Rheinland zertifiziert, seit 2023 mit eigenem Büro und über
+            1.000 erstellten Gutachten. Bei
             Google haben {REVIEW_COUNT} Kunden das Büro mit durchschnittlich 5,0 von 5 Sternen bewertet. Nach einem
             unverschuldeten Unfall zahlt der Geschädigte nichts, das Honorar trägt die gegnerische Haftpflichtversicherung.
           </p>
@@ -126,7 +127,7 @@ export default function Qualifikationen() {
               Versicherungen im Regelfall anerkannt und sind vor Gericht verwertbar.
             </p>
             <p className="text-white/55 text-[15px] leading-relaxed">
-              Dazu kommen ein abgeschlossenes Masterstudium und langjährige Erfahrung im Automobilbereich. Wer ein
+              Dazu kommen ein Master in Fahrzeugtechnik von der TU Berlin und über 1.000 Gutachten seit 2023. Wer ein
               Fahrzeug von innen kennt, erkennt auch verdeckte Schäden, die auf den ersten Blick untergehen.
             </p>
           </div>
