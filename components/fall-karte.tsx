@@ -61,7 +61,7 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
             ["Unfallart", unfallart],
           ].map(([label, wert]) => (
             <div key={label}>
-              <dt className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/35 mb-1">{label}</dt>
+              <dt className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/55 mb-1">{label}</dt>
               <dd className="text-white/75 text-[14.5px]">{wert}</dd>
             </div>
           ))}

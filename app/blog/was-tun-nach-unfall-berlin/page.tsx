@@ -3,6 +3,9 @@ import Link from "next/link";
 import { Phone, ArrowLeft, CheckCircle, AlertTriangle, Clock } from "lucide-react";
 import NavbarNeu from "@/components/navbar-neu";
 import FooterNeu from "@/components/footer-neu";
+import ArticleByline from "@/components/neu/article-byline";
+import JsonLd from "@/components/neu/json-ld";
+import { ARTICLE_AUTHOR, ARTICLE_IMAGE, breadcrumbLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   // absolute: ohne das Suffix aus dem Layout, sonst 76 Zeichen und in der Suche abgeschnitten.
@@ -21,11 +24,8 @@ const articleJsonLd = {
   url: "https://gutachtenprenzl.de/blog/was-tun-nach-unfall-berlin",
   datePublished: "2026-04-01",
   dateModified: "2026-06-01",
-  author: {
-    "@type": "Organization",
-    name: "Gutachten Prenzl",
-    url: "https://gutachtenprenzl.de",
-  },
+  author: ARTICLE_AUTHOR,
+  image: ARTICLE_IMAGE,
   publisher: {
     "@type": "LocalBusiness",
     name: "Gutachten Prenzl",
@@ -89,6 +89,7 @@ export default function WasTunNachUnfall() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      <JsonLd data={breadcrumbLd([{ name: "Ratgeber", path: "/blog" }, { name: articleJsonLd.headline, path: "/blog/was-tun-nach-unfall-berlin" }])} />
 
       {/* Header */}
       <section className="px-5 pt-16 pb-12">
@@ -122,13 +123,7 @@ export default function WasTunNachUnfall() {
             Diese Schritte sollten Sie kennen.
           </p>
 
-          <div className="mt-6 flex items-center gap-2 text-white/30 text-[13px]">
-            <span>Von</span>
-            <Link href="/ueber-uns" className="text-white/60 hover:text-white transition-colors font-semibold">
-              Gutachten Prenzl
-            </Link>
-            <span>· Sachverständigenbüro Berlin</span>
-          </div>
+          <ArticleByline modified={articleJsonLd.dateModified} />
         </div>
       </section>
 

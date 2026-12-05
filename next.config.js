@@ -15,6 +15,17 @@ const nextConfig = {
     if (process.env.NODE_ENV !== "production") return [];
     return [
       {
+        // Sicherheits-Header für alle Seiten (HSTS setzt Vercel selbst). Die Seite nutzt
+        // weder Kamera noch Mikrofon, Standort oder Zahlungs-API, deshalb sind sie gesperrt.
+        source: '/(.*)',
+        headers: [
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
+        ],
+      },
+      {
         source: '/(.*\\.(?:jpg|jpeg|png|gif|svg|ico|webp|avif))',
         headers: [
           {

@@ -13,7 +13,7 @@ import { pageMetadata, breadcrumbLd, serviceLd, faqLd } from "@/lib/seo";
 const PATH = "/wertgutachten";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Wertgutachten Berlin, Marktwert für Ihr Fahrzeug",
+  title: "Kfz-Wertgutachten Berlin: Marktwert Ihres Autos",
   description:
     "Neutrales Wertgutachten für Kauf, Verkauf, Erbschaft oder Versicherung. TÜV-zertifizierter Sachverständiger in Berlin, Bewertung nach realem Marktwert.",
   path: PATH,
@@ -139,8 +139,8 @@ export default function WertgutachtenNeu() {
       <PageHero
         keyword="Wertgutachten Auto Berlin"
         kicker="Wertgutachten"
-        title="Was Ihr Fahrzeug"
-        titleAccent="wirklich wert ist."
+        title="Kfz-Wertgutachten:"
+        titleAccent="was Ihr Fahrzeug wirklich wert ist."
         lead="Ob Verkauf, Erbschaft oder Versicherung: Eine neutrale Bewertung schafft eine Zahl, die niemand anzweifeln kann. Hergeleitet aus dem echten Markt, nicht geschätzt."
         image="/foto2.jpg"
         ctaLabel="Jetzt anrufen"

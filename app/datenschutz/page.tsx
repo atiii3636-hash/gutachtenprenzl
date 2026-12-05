@@ -3,6 +3,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import NavbarNeu from "@/components/navbar-neu";
 import FooterNeu from "@/components/footer-neu";
+import JsonLd from "@/components/neu/json-ld";
+import { breadcrumbLd } from "@/lib/seo";
 import CookieSettingsLink from "@/components/cookie-settings-link";
 
 export const metadata: Metadata = {
@@ -15,6 +17,7 @@ export default function DatenschutzPage() {
   return (
     <div className="min-h-screen bg-white">
       <NavbarNeu />
+      <JsonLd data={breadcrumbLd([{ name: "Datenschutzerklärung", path: "/datenschutz" }])} />
       {/* Header – pt-28 schafft Platz unter der festen Navigationsleiste */}
       <div className="bg-[#050507] pt-28 pb-10 px-5">
         <div className="max-w-3xl mx-auto">

@@ -62,7 +62,7 @@ export default function LanguageSwitcher({ className = "" }: { className?: strin
     <div className={`relative notranslate ${className}`} translate="no">
       <button
         onClick={() => setOpen(!open)}
-        aria-label="Sprache wählen"
+        aria-label={`Sprache wählen, aktuell ${lang}`}
         aria-expanded={open}
         className="flex items-center gap-1.5 h-10 px-2.5 text-[12px] font-semibold uppercase text-white/60 hover:text-white bg-white/[0.06] border border-white/12 rounded-lg transition-colors"
       >

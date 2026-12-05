@@ -10,7 +10,7 @@ import { PHONE_HREF } from "@/lib/contact";
 export const metadata = pageMetadata({
   title: "Videos: Schadenaufnahme und Gutachten erklärt",
   description:
-    "Kurze Videos aus der täglichen Arbeit als Kfz-Sachverständiger in Berlin: verdeckte Schäden sichtbar machen, Totalschaden oder Reparatur, was die Versicherung zahlt.",
+    "Kurze Videos aus dem Alltag eines Kfz-Sachverständigen in Berlin: verdeckte Schäden, Totalschaden oder Reparatur, was die Versicherung zahlt.",
   path: "/videos",
 });
 
@@ -69,7 +69,7 @@ export default function VideoSeite() {
             Aus der täglichen Arbeit
           </div>
           <h1 className="font-display font-black text-4xl md:text-6xl text-white uppercase tracking-tight leading-tight mb-5">
-            Schadenaufnahme<br />
+            Schadenaufnahme <br />
             <span className="text-[#E11D2F]">im Video</span>
           </h1>
           <p className="text-white/60 text-base md:text-lg leading-relaxed">

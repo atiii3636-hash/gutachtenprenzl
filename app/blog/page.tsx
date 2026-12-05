@@ -3,6 +3,8 @@ import Link from "next/link";
 import { BookOpen, Clock, ArrowRight } from "lucide-react";
 import NavbarNeu from "@/components/navbar-neu";
 import FooterNeu from "@/components/footer-neu";
+import JsonLd from "@/components/neu/json-ld";
+import { breadcrumbLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Ratgeber: Kfz Gutachten & Unfallrecht Berlin" },
@@ -50,6 +52,7 @@ export default function BlogIndex() {
   return (
     <div className="min-h-screen bg-[#050507]">
       <NavbarNeu />
+      <JsonLd data={breadcrumbLd([{ name: "Ratgeber", path: "/blog" }])} />
       <div className="pt-16" />
 
       {/* Header */}
@@ -60,7 +63,7 @@ export default function BlogIndex() {
             Ratgeber von Gutachten Prenzl
           </div>
           <h1 className="font-display font-black text-4xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
-            Ratgeber &<br />
+            Ratgeber & <br />
             <span className="text-[#E11D2F]">Tipps nach dem Unfall</span>
           </h1>
           <p className="text-white/55 text-[16px] leading-relaxed max-w-xl mx-auto">

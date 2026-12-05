@@ -3,6 +3,9 @@ import Link from "next/link";
 import { Phone, ArrowLeft, Clock } from "lucide-react";
 import NavbarNeu from "@/components/navbar-neu";
 import FooterNeu from "@/components/footer-neu";
+import ArticleByline from "@/components/neu/article-byline";
+import JsonLd from "@/components/neu/json-ld";
+import { ARTICLE_AUTHOR, ARTICLE_IMAGE, breadcrumbLd } from "@/lib/seo";
 
 const URL = "https://gutachtenprenzl.de/blog/achsvermessung-nach-unfall";
 const TITLE = "Achsvermessung nach dem Unfall: wann sie nötig ist";
@@ -22,7 +25,8 @@ const articleJsonLd = {
   url: URL,
   datePublished: "2026-10-08",
   dateModified: "2026-10-08",
-  author: { "@type": "Organization", name: "Gutachten Prenzl", url: "https://gutachtenprenzl.de" },
+  author: ARTICLE_AUTHOR,
+  image: ARTICLE_IMAGE,
   publisher: {
     "@type": "LocalBusiness",
     name: "Gutachten Prenzl",
@@ -87,6 +91,7 @@ export default function Page() {
       <NavbarNeu />
       <div className="pt-16" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
+      <JsonLd data={breadcrumbLd([{ name: "Ratgeber", path: "/blog" }, { name: articleJsonLd.headline, path: "/blog/achsvermessung-nach-unfall" }])} />
 
       <section className="px-5 pt-16 pb-12">
         <div className="max-w-2xl mx-auto">
@@ -104,15 +109,11 @@ export default function Page() {
             </span>
           </div>
           <h1 className="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
-            Achsvermessung<br />
+            Achsvermessung <br />
             <span className="text-[#E11D2F]">nach dem Unfall</span>
           </h1>
           <p className="text-white/55 text-[16px] leading-relaxed">Ein Kratzer an der Tür, eine beschädigte Radlaufverbreiterung, ein Reifen mit Schleifspur. Von außen wirkt das harmlos. Ob an der Achse etwas verzogen ist, sieht man erst, wenn gemessen wird.</p>
-          <div className="mt-6 flex items-center gap-2 text-white/30 text-[13px]">
-            <span>Von</span>
-            <span className="text-white/60 font-semibold">Gutachten Prenzl</span>
-            <span>· Sachverständigenbüro Berlin · Oktober 2026</span>
-          </div>
+          <ArticleByline modified={articleJsonLd.dateModified} />
         </div>
       </section>
 

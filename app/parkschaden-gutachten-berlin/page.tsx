@@ -10,7 +10,7 @@ import Breadcrumb from "@/components/neu/breadcrumb";
 
 export const metadata: Metadata = {
   title: { absolute: "Parkschaden Gutachten Berlin – Kfz Gutachter 24h" },
-  description: "Auch ohne bekannten Verursacher: Gutachten in 24h, Kasko übernimmt oft die Kosten. ☎ 0155 60003661",
+  description: "Parkschaden, Verursacher unbekannt? Gutachten in 24h. Bei Fahrerflucht zahlt in der Regel die Vollkasko, die Teilkasko meist nicht. ☎ 0155 60003661",
   keywords: [
     "parkschaden gutachten berlin",
     "parkschaden gutachter berlin",
@@ -132,7 +132,7 @@ export default function ParkshadenBerlin() {
             Gutachten in 24h
           </div>
           <h1 className="font-display font-black text-4xl md:text-6xl text-white uppercase tracking-tight leading-tight mb-5">
-            Parkschaden Gutachten<br />
+            Parkschaden Gutachten <br />
             <span className="text-[#E11D2F]">Berlin</span>
           </h1>
           <p className="text-white/60 text-[16px] md:text-[18px] leading-relaxed max-w-xl mx-auto mb-8">

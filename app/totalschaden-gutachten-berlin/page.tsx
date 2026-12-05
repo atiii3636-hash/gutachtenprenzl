@@ -114,7 +114,7 @@ export default function TotalschadenBerlin() {
             <AlertTriangle size={11} />Totalschaden — Nicht zu wenig akzeptieren
           </div>
           <h1 className="font-display font-black text-4xl md:text-6xl text-white uppercase tracking-tight leading-tight mb-5">
-            Totalschaden Gutachten<br />
+            Totalschaden Gutachten <br />
             <span className="text-[#E11D2F]">Berlin</span>
           </h1>
           <p className="text-white/60 text-[16px] md:text-[18px] leading-relaxed max-w-xl mx-auto mb-8">

@@ -11,6 +11,17 @@ export const BUSINESS_ID = SITE_URL;
 /** @id der Person (Atakan Arslan) aus app/layout.tsx. */
 export const PERSON_ID = `${SITE_URL}/#person`;
 
+/** Autor der Ratgeberartikel im Article-Schema: die Person statt der Organisation. */
+export const ARTICLE_AUTHOR = {
+  "@type": "Person",
+  "@id": PERSON_ID,
+  name: "Atakan Arslan",
+  url: `${SITE_URL}/ueber-uns`,
+};
+
+/** Bild fürs Article-Schema; für Artikel-Rich-Results erwartet Google eins. */
+export const ARTICLE_IMAGE = `${SITE_URL}/og-image.jpg`;
+
 /**
  * Steuert, ob die mit pageMetadata() gebauten Seiten indexiert werden dürfen.
  * Stand 20.08.2026 liegen sie auf ihren echten Pfaden und sind freigegeben.
