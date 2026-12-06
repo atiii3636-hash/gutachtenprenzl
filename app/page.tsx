@@ -49,6 +49,9 @@ const heroChecks = [
   "Jetzt ohne Termin",
 ];
 
+// Eigene Farbe je Schritt, damit die fünf Karten klar voneinander getrennt sind
+const schrittFarben = ["#E11D2F", "#EA580C", "#D97706", "#2563EB", "#16A34A"];
+
 const schritte = [
   {
     num: "01",
@@ -307,7 +310,10 @@ export default function NeuPage() {
             {schritte.map((s, i) => (
               <Fragment key={s.num}>
                 <div className="flex flex-col items-center gap-2.5 w-[76px]">
-                  <div className="w-10 h-10 rounded-full border border-[#E11D2F]/40 bg-[#E11D2F]/10 flex items-center justify-center font-display font-black text-brand text-[15px]">
+                  <div
+                    className="w-10 h-10 rounded-full flex items-center justify-center font-display font-black text-white text-[15px]"
+                    style={{ backgroundColor: schrittFarben[i] }}
+                  >
                     {s.num}
                   </div>
                   <span className="text-[10.5px] font-bold tracking-[0.12em] text-fg/70 uppercase text-center leading-tight">
@@ -338,13 +344,27 @@ export default function NeuPage() {
                   data-reveal
                   style={{ transitionDelay: `${i * 70}ms` }}
                 >
-                  <div className="hidden sm:flex w-14 h-14 rounded-full bg-page border border-[#E11D2F]/30 items-center justify-center flex-shrink-0 relative z-10">
-                    <Icon size={19} className="text-brand" />
+                  <div
+                    className="hidden sm:flex w-14 h-14 rounded-full items-center justify-center flex-shrink-0 relative z-10"
+                    style={{ backgroundColor: schrittFarben[i] }}
+                  >
+                    <Icon size={20} color="#ffffff" />
                   </div>
 
-                  <div className="flex-1 bg-surface border border-fg/12 rounded-xl px-5 py-4 md:px-6 md:py-5 hover:border-fg/20 transition-colors">
-                    <div className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 mb-2">
-                      <span className="font-display font-black text-brand text-[20px] leading-none">{num}</span>
+                  <div
+                    className="flex-1 bg-surface border border-fg/12 border-l-[5px] rounded-xl px-5 py-4 md:px-6 md:py-5 transition-colors"
+                    style={{
+                      borderLeftColor: schrittFarben[i],
+                      backgroundImage: `linear-gradient(90deg, ${schrittFarben[i]}1F, ${schrittFarben[i]}08 70%)`,
+                    }}
+                  >
+                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-2">
+                      <span
+                        className="inline-flex items-center justify-center w-8 h-8 rounded-full font-display font-black text-white text-[13.5px] leading-none"
+                        style={{ backgroundColor: schrittFarben[i] }}
+                      >
+                        {num}
+                      </span>
                       <h3 className="font-display font-bold text-[19px] leading-none">{title}</h3>
                       <span className="text-[10.5px] font-bold tracking-[0.18em] text-fg/60 uppercase">
                         {zeit}
