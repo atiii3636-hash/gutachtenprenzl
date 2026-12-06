@@ -29,8 +29,9 @@ const bezirkeHome = [...bezirkContent].sort(
   (a, b) => Number(b.nameShort === "Prenzlauer Berg") - Number(a.nameShort === "Prenzlauer Berg")
 );
 
-export const metadata: Metadata = pageMetadata({
-  // Kurz genug, dass "| Kfz Gutachten Prenzl" angehängt wird (GEO-Audit 06.12.2026).
+// Das Titel-Template aus layout.tsx greift auf der Startseite nicht (gleiches
+// Segment), darum steht die Marke hier ausgeschrieben (GEO-Audit 06.12.2026).
+const homeMeta = pageMetadata({
   title: "Kfz-Gutachter Berlin: 24h, meist 0 €",
   description:
     "Unabhängiger Kfz Sachverständiger in Berlin. Gutachten in 24 Stunden, bei unverschuldetem Unfall in der Regel kostenlos. Sachverständiger TÜV-zertifiziert, in allen Bezirken vor Ort.",
@@ -43,6 +44,10 @@ export const metadata: Metadata = pageMetadata({
     "Gutachten nach Unfall Berlin",
   ],
 });
+export const metadata: Metadata = {
+  ...homeMeta,
+  title: { absolute: "Kfz-Gutachter Berlin: 24h, meist 0 € | Kfz Gutachten Prenzl" },
+};
 
 /* ---------- Inhalte ---------- */
 
