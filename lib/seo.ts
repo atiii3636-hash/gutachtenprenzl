@@ -62,6 +62,10 @@ export function pageMetadata({
   const url = `${SITE_URL}${path}`;
   const titelFeld =
     title.length + TITEL_SUFFIX_LAENGE > TITEL_MAXLAENGE ? { absolute: title } : title;
+  // og:title und twitter:title tragen immer die Marke, auch wenn sie im <title>
+  // aus Längengründen wegfällt. Dort gibt es keine Abschneidegrenze wie in der
+  // Google-Trefferliste. (GEO-Audit 06.12.2026: Name überall gleich.)
+  const teilenTitel = `${title} | Kfz Gutachten Prenzl`;
 
   return {
     title: titelFeld,
@@ -80,13 +84,13 @@ export function pageMetadata({
       locale: "de_DE",
       url,
       siteName: "Kfz Gutachten Prenzl",
-      title,
+      title: teilenTitel,
       description,
-      images: [{ url: image, width: 1200, height: 630, alt: title }],
+      images: [{ url: image, width: 1200, height: 630, alt: teilenTitel }],
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: teilenTitel,
       description,
       images: [image],
     },

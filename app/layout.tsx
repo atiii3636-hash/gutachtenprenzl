@@ -97,6 +97,17 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    // WebSite-Knoten (GEO-Audit 06.12.2026): nennt die Marke für die ganze Domain
+    // und verweist auf das LocalBusiness als Herausgeber.
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      url: siteUrl,
+      name: "Kfz Gutachten Prenzl",
+      alternateName: "Gutachten Prenzl",
+      inLanguage: "de-DE",
+      publisher: { "@id": siteUrl },
+    },
     {
       "@type": "Person",
       "@id": `${siteUrl}/#person`,
@@ -151,6 +162,8 @@ const jsonLd = {
         "Versicherungsrecht Kfz",
       ],
       sameAs: [
+        // LinkedIn-Profil von Atakan (vom Inhaber bestätigt 06.12.2026).
+        "https://de.linkedin.com/in/atakan-arslan-579697192",
         "https://www.instagram.com/gutachtenprenzl/",
         "https://www.tiktok.com/@gutachtenprenzl",
         "https://www.youtube.com/@gutachtenprenzl",
@@ -226,11 +239,14 @@ const jsonLd = {
         { "@type": "City", name: "Berlin" },
         { "@type": "AdministrativeArea", name: "Brandenburg" },
       ],
+      // Nur Profile, die geprüft live sind und dem Büro gehören (06.12.2026).
       sameAs: [
         "https://www.google.com/maps/place/?q=place_id:ChIJ6WBvNC7A_yQR59KBPvyK9UY",
         "https://www.instagram.com/gutachtenprenzl/",
         "https://www.tiktok.com/@gutachtenprenzl",
         "https://www.youtube.com/@gutachtenprenzl",
+        "https://www.provenexpert.com/kfz-gutachten-prenzl/",
+        "https://de.trustpilot.com/review/gutachtenprenzl.de",
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",

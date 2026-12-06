@@ -17,9 +17,12 @@ import { PHONE_HREF, WHATSAPP_URL, REVIEW_COUNT } from "@/lib/contact";
 import { REVIEWS } from "@/lib/reviews";
 import { faqs } from "@/lib/faqs";
 import ConsentMap from "@/components/consent-map";
-import { pageMetadata, faqLd } from "@/lib/seo";
+import { pageMetadata, faqLd, SITE_URL, PERSON_ID } from "@/lib/seo";
 import { bezirkContent } from "@/lib/bezirk-content";
 import { faelleSortiert } from "@/lib/faelle";
+
+/** Letzte inhaltliche Änderung der Startseite (Schema + sichtbar unter der FAQ). */
+const STAND_STARTSEITE = "2026-12-06";
 
 // Heimatbezirk zuerst, der Rest in der Reihenfolge aus lib/bezirk-content.ts.
 const bezirkeHome = [...bezirkContent].sort(
@@ -27,7 +30,8 @@ const bezirkeHome = [...bezirkContent].sort(
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: "Kfz-Gutachter Berlin: 24-Std.-Gutachten, bei Fremdverschulden meist 0 €",
+  // Kurz genug, dass "| Kfz Gutachten Prenzl" angehängt wird (GEO-Audit 06.12.2026).
+  title: "Kfz-Gutachter Berlin: 24h, meist 0 €",
   description:
     "Unabhängiger Kfz Sachverständiger in Berlin. Gutachten in 24 Stunden, bei unverschuldetem Unfall in der Regel kostenlos. Sachverständiger TÜV-zertifiziert, in allen Bezirken vor Ort.",
   path: "/",
@@ -150,6 +154,23 @@ export default function NeuPage() {
     <main className="min-h-screen bg-page text-fg overflow-hidden">
       {/* FAQ-Schema muss zur sichtbaren FAQ weiter unten passen, beide ziehen aus lib/faqs. */}
       <JsonLd data={faqLd(faqs)} />
+      {/* WebPage mit Änderungsdatum (GEO-Audit 06.12.2026). STAND_STARTSEITE bei
+          jeder inhaltlichen Änderung der Startseite hochsetzen, das sichtbare
+          Datum unter der FAQ zieht aus derselben Konstante. */}
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "@id": `${SITE_URL}/#webpage`,
+          url: SITE_URL,
+          name: "Kfz Gutachter Berlin | Kfz Gutachten Prenzl",
+          inLanguage: "de-DE",
+          isPartOf: { "@id": `${SITE_URL}/#website` },
+          about: { "@id": SITE_URL },
+          author: { "@id": PERSON_ID },
+          dateModified: STAND_STARTSEITE,
+        }}
+      />
       <NavbarNeu />
 
       {/* ============ HERO ============ */}
@@ -200,6 +221,9 @@ export default function NeuPage() {
           <h1
             className="font-display font-black tracking-tight leading-[1.03] text-[clamp(42px,7.6vw,78px)] mb-8 animate-fade-up"
           >
+            <span className="block font-display font-extrabold uppercase tracking-[0.14em] text-fg/55 text-[clamp(13px,0.2em,16px)] mb-4">
+              Kfz Gutachten Prenzl
+            </span>
             Kfz Gutachter Berlin{" "}
             <span className="block text-brand font-extrabold text-[clamp(22px,0.36em,30px)] leading-[1.3] mt-5">
               Jetzt kostenlos beraten lassen.
@@ -737,6 +761,12 @@ export default function NeuPage() {
             Häufige Fragen nach einem Unfall, ehrlich beantwortet.
           </h2>
           <FaqNeu />
+          <p className="mt-10 text-center text-fg/55 text-[13px]">
+            Von Atakan Arslan, Kfz-Sachverständiger in Berlin · Stand:{" "}
+            <time dateTime={STAND_STARTSEITE}>
+              {STAND_STARTSEITE.split("-").reverse().join(".")}
+            </time>
+          </p>
         </div>
       </section>
 
