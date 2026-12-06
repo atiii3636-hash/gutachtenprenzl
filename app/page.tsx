@@ -330,7 +330,7 @@ export default function NeuPage() {
               className="hidden sm:block absolute left-[27px] top-8 bottom-8 w-px bg-fg/10"
               aria-hidden="true"
             />
-            <ol className="space-y-3">
+            <ol className="space-y-6 md:space-y-7">
               {schritte.map(({ num, icon: Icon, title, zeit, text }, i) => (
                 <li
                   key={num}
@@ -342,12 +342,8 @@ export default function NeuPage() {
                     <Icon size={19} className="text-brand" />
                   </div>
 
-                  <div
-                    className={`flex-1 border border-fg/12 rounded-xl px-5 py-4 md:px-6 md:py-5 ${
-                      // Karten wechseln sich ab: eine etwas heller, eine etwas dunkler
-                      i % 2 === 0 ? "bg-fg/[0.11]" : "bg-fg/[0.05]"
-                    }`}
-                  >
+                  {/* Ohne Kachel: Text steht direkt auf dem dunklen Band */}
+                  <div className="flex-1 py-1 sm:pt-3">
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-2">
                       <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E11D2F] font-display font-black text-white text-[13.5px] leading-none">
                         {num}
