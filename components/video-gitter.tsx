@@ -22,7 +22,7 @@ export default function VideoGitter({ videos }: { videos: Video[] }) {
         {videos.map((v) => (
           <div
             key={v.id}
-            className="relative rounded-2xl overflow-hidden bg-[#0d1119] border border-white/10 aspect-[9/16]"
+            className="relative rounded-2xl overflow-hidden bg-[#0d1119] on-dark border border-fg/10 aspect-[9/16]"
           >
             {offen === v.id ? (
               <iframe
@@ -47,16 +47,16 @@ export default function VideoGitter({ videos }: { videos: Video[] }) {
                   className="absolute inset-0 w-full h-full object-cover opacity-80 transition group-hover:opacity-100"
                 />
                 <span className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
-                <span className="absolute left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-[#E11D2F] shadow-lg transition group-hover:scale-110">
-                  <svg viewBox="0 0 24 24" className="w-5 h-5 translate-x-[2px] fill-white">
+                <span className="absolute left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-[#E11D2F] on-dark shadow-lg transition group-hover:scale-110">
+                  <svg viewBox="0 0 24 24" className="w-5 h-5 translate-x-[2px] fill-fg">
                     <path d="M8 5v14l11-7z" />
                   </svg>
                 </span>
                 <span className="absolute bottom-0 left-0 right-0 p-3">
-                  <span className="block text-white font-semibold text-[13px] leading-snug line-clamp-3">
+                  <span className="block text-fg font-semibold text-[13px] leading-snug line-clamp-3">
                     {v.titel}
                   </span>
-                  <span className="block text-white/50 text-[11px] mt-1">{v.sekunden} Sek.</span>
+                  <span className="block text-fg/50 text-[11px] mt-1">{v.sekunden} Sek.</span>
                 </span>
               </button>
             )}

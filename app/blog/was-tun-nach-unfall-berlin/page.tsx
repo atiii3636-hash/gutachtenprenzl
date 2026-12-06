@@ -82,7 +82,7 @@ const steps = [
 
 export default function WasTunNachUnfall() {
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <NavbarNeu />
       <div className="pt-16" />
       <script
@@ -96,28 +96,28 @@ export default function WasTunNachUnfall() {
         <div className="max-w-2xl mx-auto">
           <Link
             href="/blog"
-            className="inline-flex items-center gap-1.5 text-white/40 hover:text-white text-[13px] transition-colors mb-8"
+            className="inline-flex items-center gap-1.5 text-fg/40 hover:text-fg text-[13px] transition-colors mb-8"
           >
             <ArrowLeft size={14} />
             Zurück zum Ratgeber
           </Link>
 
           <div className="flex items-center gap-3 mb-4">
-            <span className="text-[11px] font-bold uppercase tracking-widest text-[#E11D2F] bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-brand bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
               Nach dem Unfall
             </span>
-            <span className="flex items-center gap-1 text-white/30 text-[12px]">
+            <span className="flex items-center gap-1 text-fg/30 text-[12px]">
               <Clock size={11} />
               4 Min. Lesezeit
             </span>
           </div>
 
-          <h1 className="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
+          <h1 className="font-display font-black text-3xl md:text-5xl text-fg uppercase tracking-tight leading-tight mb-5">
             Was tun nach einem<br />
-            <span className="text-[#E11D2F]">Unfall in Berlin?</span>
+            <span className="text-brand">Unfall in Berlin?</span>
           </h1>
 
-          <p className="text-white/55 text-[16px] leading-relaxed">
+          <p className="text-fg/55 text-[16px] leading-relaxed">
             Ein Unfall passiert in Sekunden, aber was Sie in den ersten Minuten danach tun,
             entscheidet darüber, ob Sie Ihren Schaden vollständig ersetzt bekommen.
             Diese Schritte sollten Sie kennen.
@@ -128,7 +128,7 @@ export default function WasTunNachUnfall() {
       </section>
 
       {/* Content */}
-      <section className="bg-[#050507] px-5 py-14">
+      <section className="bg-page px-5 py-14">
         <div className="max-w-2xl mx-auto">
 
           <div className="space-y-6">
@@ -138,28 +138,28 @@ export default function WasTunNachUnfall() {
                 className={`flex gap-5 p-5 rounded-2xl border ${
                   step.warning
                     ? "border-[#f59e0b]/30 bg-[#f59e0b]/10"
-                    : "border-white/8 bg-white/[0.03]"
+                    : "border-fg/8 bg-surface"
                 }`}
               >
                 <div className={`w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0 font-display font-black text-[18px] ${
                   step.warning
                     ? "bg-[#f59e0b]/15 text-[#f59e0b]"
-                    : "bg-[#E11D2F]/10 text-[#E11D2F]"
+                    : "bg-[#E11D2F]/10 text-brand"
                 }`}>
                   {step.warning ? <AlertTriangle size={18} /> : step.nr}
                 </div>
                 <div>
-                  <h2 className="font-bold text-white text-[15px] mb-2">{step.title}</h2>
-                  <p className="text-white/55 text-[14px] leading-relaxed">{step.text}</p>
+                  <h2 className="font-bold text-fg text-[15px] mb-2">{step.title}</h2>
+                  <p className="text-fg/55 text-[14px] leading-relaxed">{step.text}</p>
                 </div>
               </div>
             ))}
           </div>
 
           {/* Vertiefung */}
-          <div className="mt-12 space-y-8 text-white/55 text-[15px] leading-relaxed">
+          <div className="mt-12 space-y-8 text-fg/55 text-[15px] leading-relaxed">
             <div>
-              <h2 className="font-display font-black text-2xl text-white uppercase mb-4">
+              <h2 className="font-display font-black text-2xl text-fg uppercase mb-4">
                 Was in den Stunden danach passiert
               </h2>
               <p className="mb-4">
@@ -185,7 +185,7 @@ export default function WasTunNachUnfall() {
             </div>
 
             <div>
-              <h2 className="font-display font-black text-2xl text-white uppercase mb-4">
+              <h2 className="font-display font-black text-2xl text-fg uppercase mb-4">
                 Fünf Sätze, die Sie besser nicht sagen
               </h2>
               <p className="mb-4">
@@ -202,9 +202,9 @@ export default function WasTunNachUnfall() {
                   ['"Schicken Sie ruhig Ihren Gutachter."', "Damit geben Sie die Dokumentation Ihres Schadens an die Gegenseite ab."],
                 ].map(([satz, erklaerung]) => (
                   <li key={satz} className="flex gap-3">
-                    <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] mt-2.5" />
+                    <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] on-dark mt-2.5" />
                     <span>
-                      <strong className="text-white">{satz}</strong>
+                      <strong className="text-fg">{satz}</strong>
                       <br />
                       {erklaerung}
                     </span>
@@ -214,7 +214,7 @@ export default function WasTunNachUnfall() {
             </div>
 
             <div>
-              <h2 className="font-display font-black text-2xl text-white uppercase mb-4">
+              <h2 className="font-display font-black text-2xl text-fg uppercase mb-4">
                 Was in Berlin anders läuft
               </h2>
               <p className="mb-4">
@@ -239,8 +239,8 @@ export default function WasTunNachUnfall() {
           </div>
 
           {/* Key takeaway */}
-          <div className="mt-10 p-6 rounded-2xl bg-[#050507] border border-white/10">
-            <h3 className="font-display font-black text-white uppercase text-lg mb-3">
+          <div className="mt-10 p-6 rounded-2xl bg-page border border-fg/10">
+            <h3 className="font-display font-black text-fg uppercase text-lg mb-3">
               Das Wichtigste in Kürze
             </h3>
             <ul className="space-y-2">
@@ -251,8 +251,8 @@ export default function WasTunNachUnfall() {
                 "Eigenen, unabhängigen Gutachter rufen, nicht den der Versicherung",
                 "Bei Fremdverschulden zahlen Sie für den Gutachter in der Regel 0 €",
               ].map((p) => (
-                <li key={p} className="flex items-start gap-2.5 text-white/70 text-[14px]">
-                  <CheckCircle size={15} className="text-[#22c55e] mt-0.5 flex-shrink-0" />
+                <li key={p} className="flex items-start gap-2.5 text-fg/70 text-[14px]">
+                  <CheckCircle size={15} className="text-ok mt-0.5 flex-shrink-0" />
                   {p}
                 </li>
               ))}
@@ -260,14 +260,14 @@ export default function WasTunNachUnfall() {
           </div>
 
           {/* Internal links */}
-          <div className="mt-8 pt-8 border-t border-white/8">
-            <h3 className="font-semibold text-white text-[14px] mb-4">Weiterführende Artikel</h3>
+          <div className="mt-8 pt-8 border-t border-fg/8">
+            <h3 className="font-semibold text-fg text-[14px] mb-4">Weiterführende Artikel</h3>
             <div className="space-y-2">
-              <Link href="/eigener-gutachter-oder-versicherungsgutachter" className="flex items-center gap-2 text-[#E11D2F] text-[14px] hover:underline">
+              <Link href="/eigener-gutachter-oder-versicherungsgutachter" className="flex items-center gap-2 text-brand text-[14px] hover:underline">
                 <ArrowLeft size={14} className="rotate-180" />
                 Eigener Gutachter oder Versicherungsgutachter?
               </Link>
-              <Link href="/parkschaden-gutachten-berlin" className="flex items-center gap-2 text-[#E11D2F] text-[14px] hover:underline">
+              <Link href="/parkschaden-gutachten-berlin" className="flex items-center gap-2 text-brand text-[14px] hover:underline">
                 <ArrowLeft size={14} className="rotate-180" />
                 Parkschaden: was jetzt?
               </Link>
@@ -277,25 +277,25 @@ export default function WasTunNachUnfall() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#E11D2F] px-5 py-14 text-center">
+      <section className="bg-[#E11D2F] on-dark px-5 py-14 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-3">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-3">
             Gerade einen Unfall gehabt?
           </h2>
-          <p className="text-white/80 text-[15px] mb-8">
+          <p className="text-fg/80 text-[15px] mb-8">
             Rufen Sie mich jetzt an, ich erkläre Ihnen in wenigen Minuten die nächsten Schritte.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href="tel:+4915560003661"
-              className="inline-flex items-center justify-center gap-2.5 bg-white text-[#E11D2F] font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
+              className="inline-flex items-center justify-center gap-2.5 bg-white on-light text-brand font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
             >
               <Phone size={18} />
               0155 60003661
             </a>
             <Link
               href="/"
-              className="inline-flex items-center justify-center gap-2.5 border-2 border-white/40 text-white font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-white/10"
+              className="inline-flex items-center justify-center gap-2.5 border-2 border-fg/40 text-fg font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-fg/10"
             >
               Schaden online melden
             </Link>

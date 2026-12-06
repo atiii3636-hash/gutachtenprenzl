@@ -14,7 +14,7 @@ export const viewport: Viewport = {
   maximumScale: 5,
   viewportFit: "cover",
   // Statusleiste und Browserleisten auf dem Handy in der Seitenfarbe statt durchscheinend
-  themeColor: "#050507",
+  themeColor: "#f8f6f3",
 };
 
 const karla = Karla({

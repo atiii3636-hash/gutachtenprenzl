@@ -58,7 +58,7 @@ export default function FallSeite({ params }: { params: { slug: string } }) {
   const weitere = faelleSortiert.filter((f) => f.slug !== fall.slug).slice(0, 3);
 
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(artikelLd) }} />
       <NavbarNeu />
@@ -68,26 +68,26 @@ export default function FallSeite({ params }: { params: { slug: string } }) {
         <div className="max-w-3xl mx-auto">
           <Link
             href="/faelle"
-            className="inline-flex items-center gap-2 text-[13px] text-white/35 hover:text-white/70 transition-colors mb-8"
+            className="inline-flex items-center gap-2 text-[13px] text-fg/35 hover:text-fg/70 transition-colors mb-8"
           >
             <ArrowLeft className="w-3.5 h-3.5" /> Fallarchiv
           </Link>
 
-          <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/35 mb-4">
+          <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-fg/35 mb-4">
             {fall.monat}
             {fall.bezirk && ` · ${fall.bezirk}`}
           </p>
           <h1 className="font-display font-black tracking-tight text-[clamp(27px,4.8vw,46px)] leading-[1.07] mb-5">
             {fall.titel}
           </h1>
-          <p className="text-white/50 text-[17px] leading-relaxed mb-12">{fall.teaser}</p>
+          <p className="text-fg/50 text-[17px] leading-relaxed mb-12">{fall.teaser}</p>
 
           <FallKarte fall={fall} />
 
           {fall.bezirkSlug && fall.bezirk && (
-            <p className="text-white/45 text-[15px] leading-relaxed mt-10">
+            <p className="text-fg/45 text-[15px] leading-relaxed mt-10">
               Weitere Fälle und Informationen zur Schadenaufnahme in diesem Bezirk:{" "}
-              <Link href={`/${fall.bezirkSlug}`} className="text-white underline underline-offset-4 hover:text-white/70">
+              <Link href={`/${fall.bezirkSlug}`} className="text-fg underline underline-offset-4 hover:text-fg/70">
                 Kfz-Gutachter {fall.bezirk}
               </Link>
               .
@@ -95,12 +95,12 @@ export default function FallSeite({ params }: { params: { slug: string } }) {
           )}
 
           {fall.weiterfuehrend && fall.weiterfuehrend.length > 0 && (
-            <p className="text-white/45 text-[15px] leading-relaxed mt-4">
+            <p className="text-fg/45 text-[15px] leading-relaxed mt-4">
               Passend dazu:{" "}
               {fall.weiterfuehrend.map((l, i) => (
                 <span key={l.href}>
                   {i > 0 && ", "}
-                  <Link href={l.href} className="text-white underline underline-offset-4 hover:text-white/70">
+                  <Link href={l.href} className="text-fg underline underline-offset-4 hover:text-fg/70">
                     {l.label}
                   </Link>
                 </span>
@@ -109,32 +109,32 @@ export default function FallSeite({ params }: { params: { slug: string } }) {
             </p>
           )}
 
-          <div className="mt-12 pt-10 border-t border-white/8 text-center">
+          <div className="mt-12 pt-10 border-t border-fg/8 text-center">
             <h2 className="font-display font-bold text-[20px] mb-3">Ähnlicher Schaden an Ihrem Fahrzeug?</h2>
-            <p className="text-white/50 text-[15px] leading-relaxed mb-6 max-w-xl mx-auto">
+            <p className="text-fg/50 text-[15px] leading-relaxed mb-6 max-w-xl mx-auto">
               Wir nehmen den Schaden in ganz Berlin vor Ort auf. Bei unverschuldetem Unfall
               trägt die Kosten des Gutachtens in aller Regel die gegnerische Versicherung.
             </p>
             <a
               href="tel:+4915560003661"
-              className="inline-flex items-center gap-2 bg-white text-black font-semibold text-[15px] px-7 py-3.5 rounded-full hover:bg-white/90 transition-colors"
+              className="inline-flex items-center gap-2 bg-white on-light text-black font-semibold text-[15px] px-7 py-3.5 rounded-full hover:bg-white/90 transition-colors"
             >
               <Phone className="w-4 h-4" /> 0155 60003661
             </a>
           </div>
 
           {weitere.length > 0 && (
-            <div className="mt-16 pt-10 border-t border-white/8">
-              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/35 mb-6">Weitere Fälle</p>
+            <div className="mt-16 pt-10 border-t border-fg/8">
+              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-fg/35 mb-6">Weitere Fälle</p>
               <div className="space-y-3">
                 {weitere.map((f) => (
                   <Link
                     key={f.slug}
                     href={`/faelle/${f.slug}`}
-                    className="block bg-white/[0.03] border border-white/8 rounded-xl px-5 py-4 hover:border-white/20 transition-colors"
+                    className="block bg-surface border border-fg/8 rounded-xl px-5 py-4 hover:border-fg/20 transition-colors"
                   >
-                    <p className="text-[11px] uppercase tracking-[0.18em] text-white/30 mb-1.5">{f.monat}</p>
-                    <p className="font-display font-bold text-white text-[16px] leading-snug">{f.titel}</p>
+                    <p className="text-[11px] uppercase tracking-[0.18em] text-fg/30 mb-1.5">{f.monat}</p>
+                    <p className="font-display font-bold text-fg text-[16px] leading-snug">{f.titel}</p>
                   </Link>
                 ))}
               </div>

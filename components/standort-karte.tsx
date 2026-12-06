@@ -17,20 +17,20 @@ export default function StandortKarte({ bezirk, minuten, variant = "dark" }: Pro
   return (
     <section
       className={`px-5 py-14 border-t ${
-        dark ? "bg-[#050507] border-white/6" : "bg-white border-gray-100"
+        dark ? "bg-page border-fg/6" : "bg-white on-light border-gray-100"
       }`}
     >
       <div className="max-w-3xl mx-auto">
         <h2
           className={`font-display font-black text-2xl md:text-3xl uppercase mb-3 ${
-            dark ? "text-white" : "text-[#080D14]"
+            dark ? "text-fg" : "text-ink"
           }`}
         >
           {bezirk ? `Von unserem Büro nach ${bezirk}` : "Unser Sachverständigenbüro in Berlin"}
         </h2>
         <p
           className={`text-[15px] leading-relaxed mb-6 ${
-            dark ? "text-white/50" : "text-gray-600"
+            dark ? "text-fg/50" : "text-gray-600"
           }`}
         >
           Sie finden uns an der Prenzlauer Allee 88 in 10405 Berlin, wenige Minuten vom
@@ -42,7 +42,7 @@ export default function StandortKarte({ bezirk, minuten, variant = "dark" }: Pro
         </p>
         <div
           className={`rounded-2xl overflow-hidden border ${
-            dark ? "border-white/10" : "border-gray-200"
+            dark ? "border-fg/10" : "border-gray-200"
           }`}
         >
           <ConsentMap

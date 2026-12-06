@@ -197,25 +197,25 @@ const jsonLd = {
 
 export default function KostenKfzGutachtenBerlin() {
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <NavbarNeu />
       <Breadcrumb items={[{ name: "Kosten Kfz-Gutachten Berlin", href: "/kosten-kfz-gutachten-berlin" }]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       {/* Hero + Direktantwort */}
       <section className="relative px-5 pt-16 pb-14 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0A0D] to-[#050507]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-page to-page" />
         <div className="relative max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-[#22c55e]/10 border border-[#22c55e]/30 text-[#22c55e] text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-[#22c55e]/10 border border-[#22c55e]/30 text-ok text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
             <Euro size={11} />Honorartabelle 2026
           </div>
-          <h1 className="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
+          <h1 className="font-display font-black text-3xl md:text-5xl text-fg uppercase tracking-tight leading-tight mb-5">
             Was kostet ein Kfz-Gutachten in Berlin?
           </h1>
 
           {/* 40–60-Wort-Direktantwort: der Block, den ChatGPT & AI Overviews zitieren */}
           <div className="rounded-2xl border border-[#22c55e]/25 bg-[#22c55e]/[0.06] p-5 md:p-6 mb-8">
-            <p className="text-white text-[16px] md:text-[17px] leading-relaxed">
+            <p className="text-fg text-[16px] md:text-[17px] leading-relaxed">
               <strong>Nach einem unverschuldeten Unfall in Berlin kostet Sie das Kfz-Gutachten in der Regel 0 €</strong> — das
               Honorar zahlt die Haftpflichtversicherung des Unfallverursachers. Zahlen Sie selbst, richtet sich das
               Honorar nach der Schadenhöhe: etwa <strong>250–350 €</strong> bei 1.000 € Schaden,
@@ -223,16 +223,16 @@ export default function KostenKfzGutachtenBerlin() {
             </p>
           </div>
 
-          <p className="text-white/45 text-[13px] mb-8">
+          <p className="text-fg/45 text-[13px] mb-8">
             Stand: {UPDATED_LABEL} · Geprüft von Atakan Arslan, TÜV Rheinland zertifizierter Kfz-Sachverständiger
             (Zertifikat 0217466029)
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3">
-            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#B91C1C] text-white font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg shadow-[#E11D2F]/30 transition-all">
+            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#B91C1C] text-fg font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg shadow-[#E11D2F]/30 transition-all">
               <Phone size={18} />Kosten klären: 0155 60003661
             </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#128C7E]/15 border border-[#25D366]/30 text-[#4ade80] font-semibold text-[15px] px-8 py-4 rounded-xl transition-all">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#128C7E]/15 border border-[#25D366]/30 text-ok font-semibold text-[15px] px-8 py-4 rounded-xl transition-all">
               <MessageCircle size={18} />WhatsApp
             </a>
           </div>
@@ -240,28 +240,28 @@ export default function KostenKfzGutachtenBerlin() {
       </section>
 
       {/* Wer zahlt */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase mb-4">
             Wer zahlt den Kfz-Gutachter?
           </h2>
-          <p className="text-white/50 text-[15px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[15px] leading-relaxed mb-8">
             Wer das Honorar trägt, hängt allein davon ab, wie der Unfall haftungsrechtlich eingeordnet wird. Vier Fälle
             decken praktisch alles ab:
           </p>
           <div className="space-y-3">
             {werZahlt.map(({ fall, kosten, gut, text }) => (
-              <div key={fall} className="p-5 rounded-2xl border border-white/8 bg-white/[0.03]">
+              <div key={fall} className="p-5 rounded-2xl border border-fg/8 bg-surface">
                 <div className="flex items-center gap-3 mb-2">
                   {gut ? (
-                    <CheckCircle size={16} className="text-[#22c55e] flex-shrink-0" />
+                    <CheckCircle size={16} className="text-ok flex-shrink-0" />
                   ) : (
-                    <XCircle size={16} className="text-[#E11D2F] flex-shrink-0" />
+                    <XCircle size={16} className="text-brand flex-shrink-0" />
                   )}
-                  <p className="font-bold text-white text-[14px]">{fall}</p>
-                  <span className="ml-auto font-display font-black text-[#E11D2F] text-[14px] whitespace-nowrap">{kosten}</span>
+                  <p className="font-bold text-fg text-[14px]">{fall}</p>
+                  <span className="ml-auto font-display font-black text-brand text-[14px] whitespace-nowrap">{kosten}</span>
                 </div>
-                <p className="text-white/50 text-[13px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -269,86 +269,86 @@ export default function KostenKfzGutachtenBerlin() {
       </section>
 
       {/* Honorartabelle */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase mb-4">
             Honorartabelle nach Schadenhöhe
           </h2>
-          <p className="text-white/50 text-[14px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[14px] leading-relaxed mb-8">
             Das Grundhonorar eines Kfz-Sachverständigen richtet sich nach der ermittelten Schadenhöhe, nicht nach dem
             Zeitaufwand. Die folgenden Werte sind Orientierungswerte in Anlehnung an die BVSK-Honorarbefragung
             (Korridor HB&nbsp;V), ohne Nebenkosten. Für Privatkunden gilt der Bruttopreis inklusive 19&nbsp;% Umsatzsteuer.
           </p>
 
-          <div className="overflow-x-auto rounded-2xl border border-white/8">
+          <div className="overflow-x-auto rounded-2xl border border-fg/8">
             <table className="w-full text-left border-collapse text-[13px]">
               <caption className="sr-only">
                 Grundhonorar Kfz-Sachverständiger Berlin nach Schadenhöhe, Stand {UPDATED_LABEL}
               </caption>
               <thead>
-                <tr className="bg-white/[0.06]">
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Schadenhöhe</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Grundhonorar netto</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Brutto inkl. 19 % USt.</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Hinweis</th>
+                <tr className="bg-surface">
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Schadenhöhe</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Grundhonorar netto</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Brutto inkl. 19 % USt.</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Hinweis</th>
                 </tr>
               </thead>
               <tbody>
                 {honorar.map(({ schaden, honorar: h, hinweis }) => (
-                  <tr key={schaden} className="border-t border-white/6">
-                    <th scope="row" className="px-4 py-3 font-semibold text-white/85 whitespace-nowrap">{schaden}</th>
-                    <td className="px-4 py-3 text-[#22c55e] font-semibold whitespace-nowrap">{h}</td>
-                    <td className="px-4 py-3 text-white/70 font-semibold whitespace-nowrap">{brutto(h)}</td>
-                    <td className="px-4 py-3 text-white/40">{hinweis || "—"}</td>
+                  <tr key={schaden} className="border-t border-fg/6">
+                    <th scope="row" className="px-4 py-3 font-semibold text-fg/85 whitespace-nowrap">{schaden}</th>
+                    <td className="px-4 py-3 text-ok font-semibold whitespace-nowrap">{h}</td>
+                    <td className="px-4 py-3 text-fg/70 font-semibold whitespace-nowrap">{brutto(h)}</td>
+                    <td className="px-4 py-3 text-fg/40">{hinweis || "—"}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
 
-          <div className="mt-4 flex gap-3 p-4 rounded-xl border border-white/8 bg-white/[0.03]">
-            <Info size={15} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
-            <p className="text-white/45 text-[12px] leading-relaxed">
+          <div className="mt-4 flex gap-3 p-4 rounded-xl border border-fg/8 bg-surface">
+            <Info size={15} className="text-brand mt-0.5 flex-shrink-0" />
+            <p className="text-fg/45 text-[12px] leading-relaxed">
               Bei einem Haftpflichtschaden zahlen Sie keine dieser Positionen. Die Tabelle ist relevant, wenn Sie das
               Gutachten selbst beauftragen — etwa vor einem Fahrzeugverkauf oder bei Streit mit der Werkstatt.
             </p>
           </div>
 
-          <h3 className="font-display font-black text-xl text-white uppercase mt-12 mb-4">
+          <h3 className="font-display font-black text-xl text-fg uppercase mt-12 mb-4">
             Nebenkosten zum Grundhonorar
           </h3>
-          <div className="overflow-x-auto rounded-2xl border border-white/8">
+          <div className="overflow-x-auto rounded-2xl border border-fg/8">
             <table className="w-full text-left border-collapse text-[13px]">
               <caption className="sr-only">Übliche Nebenkosten eines Kfz-Gutachtens</caption>
               <thead>
-                <tr className="bg-white/[0.06]">
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Position</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Übliche Höhe</th>
+                <tr className="bg-surface">
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Position</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Übliche Höhe</th>
                 </tr>
               </thead>
               <tbody>
                 {nebenkosten.map(({ pos, preis }) => (
-                  <tr key={pos} className="border-t border-white/6">
-                    <th scope="row" className="px-4 py-3 font-semibold text-white/85">{pos}</th>
-                    <td className="px-4 py-3 text-white/55 whitespace-nowrap">{preis}</td>
+                  <tr key={pos} className="border-t border-fg/6">
+                    <th scope="row" className="px-4 py-3 font-semibold text-fg/85">{pos}</th>
+                    <td className="px-4 py-3 text-fg/55 whitespace-nowrap">{preis}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p className="text-white/35 text-[12px] mt-3">
+          <p className="text-fg/35 text-[12px] mt-3">
             Die Anfahrt innerhalb Berlins ist bei Kfz Gutachten Prenzl im Honorar enthalten.
           </p>
         </div>
       </section>
 
       {/* Rechtsgrundlagen */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-4">
             Rechtsgrundlagen zum Gutachterhonorar
           </h2>
-          <p className="text-white/50 text-[15px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[15px] leading-relaxed mb-8">
             Drei Entscheidungen bestimmen, wer zahlt und wer aussuchen darf:
           </p>
           <div className="space-y-3">
@@ -366,13 +366,13 @@ export default function KostenKfzGutachtenBerlin() {
                 text: "Der Geschädigte muss vor der Beauftragung keine Marktforschung nach dem günstigsten Sachverständigen betreiben. Ein übliches Honorar ist erstattungsfähig.",
               },
             ].map(({ titel, text }) => (
-              <div key={titel} className="p-5 rounded-2xl border border-white/8 bg-white/[0.03]">
-                <p className="font-bold text-white text-[14px] mb-2">{titel}</p>
-                <p className="text-white/50 text-[13px] leading-relaxed">{text}</p>
+              <div key={titel} className="p-5 rounded-2xl border border-fg/8 bg-surface">
+                <p className="font-bold text-fg text-[14px] mb-2">{titel}</p>
+                <p className="text-fg/50 text-[13px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
-          <p className="text-white/40 text-[12px] leading-relaxed mt-6">
+          <p className="text-fg/40 text-[12px] leading-relaxed mt-6">
             Diese Seite gibt allgemeine Informationen und ersetzt keine Rechtsberatung. Bei Streit über die
             Haftungsquote empfehlen wir einen Fachanwalt für Verkehrsrecht — dessen Kosten trägt bei Fremdverschulden
             ebenfalls die gegnerische Versicherung.
@@ -381,16 +381,16 @@ export default function KostenKfzGutachtenBerlin() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase text-center mb-10">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase text-center mb-10">
             Häufige Fragen zu den Kosten
           </h2>
           <div className="space-y-4">
             {faq.map(({ q, a }) => (
-              <div key={q} className="p-5 rounded-2xl border border-white/8 bg-white/4">
-                <p className="font-bold text-white text-[14px] mb-2">{q}</p>
-                <p className="text-white/50 text-[13px] leading-relaxed">{a}</p>
+              <div key={q} className="p-5 rounded-2xl border border-fg/8 bg-surface">
+                <p className="font-bold text-fg text-[14px] mb-2">{q}</p>
+                <p className="text-fg/50 text-[13px] leading-relaxed">{a}</p>
               </div>
             ))}
           </div>
@@ -398,9 +398,9 @@ export default function KostenKfzGutachtenBerlin() {
       </section>
 
       {/* Interne Links */}
-      <section className="bg-[#0A1018] px-5 py-12 border-t border-white/6">
+      <section className="bg-page px-5 py-12 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
-          <p className="text-[11px] font-bold uppercase tracking-widest text-white/25 mb-4 text-center">
+          <p className="text-[11px] font-bold uppercase tracking-widest text-fg/25 mb-4 text-center">
             Weiterlesen
           </p>
           <div className="flex flex-wrap gap-2 justify-center">
@@ -412,7 +412,7 @@ export default function KostenKfzGutachtenBerlin() {
               { href: "/versicherung-kuerzt-gutachten", label: "Versicherung kürzt das Gutachten" },
               { href: "/ueber-uns", label: "Über den Sachverständigen" },
             ].map(({ href, label }) => (
-              <Link key={href} href={href} className="flex items-center gap-1 text-[12px] text-white/40 hover:text-white/70 transition-colors border border-white/8 hover:border-white/20 rounded-full px-3 py-1.5">
+              <Link key={href} href={href} className="flex items-center gap-1 text-[12px] text-fg/40 hover:text-fg/70 transition-colors border border-fg/8 hover:border-fg/20 rounded-full px-3 py-1.5">
                 <ArrowRight size={10} />{label}
               </Link>
             ))}
@@ -421,19 +421,19 @@ export default function KostenKfzGutachtenBerlin() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#E11D2F] px-5 py-14 text-center">
+      <section className="bg-[#E11D2F] on-dark px-5 py-14 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase mb-4">
             Unverschuldeter Unfall? Dann zahlen Sie in der Regel nichts.
           </h2>
-          <p className="text-white/80 text-[15px] mb-8">
+          <p className="text-fg/80 text-[15px] mb-8">
             Rufen Sie an, wir klären in zwei Minuten, wer in Ihrem Fall das Honorar trägt.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-white text-[#E11D2F] font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all">
+            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-white on-light text-brand font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all">
               <Phone size={18} />0155 60003661
             </a>
-            <Link href="/#schaden" className="inline-flex items-center justify-center gap-2.5 border-2 border-white/40 text-white font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-white/10">
+            <Link href="/#schaden" className="inline-flex items-center justify-center gap-2.5 border-2 border-fg/40 text-fg font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-fg/10">
               Schaden online melden
             </Link>
           </div>

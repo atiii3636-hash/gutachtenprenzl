@@ -87,7 +87,7 @@ const faqs = [
 
 export default function KurzgutachtenBerlin() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([
@@ -124,16 +124,16 @@ export default function KurzgutachtenBerlin() {
       />
 
       {/* ============ 01 · DER UNTERSCHIED ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Der Unterschied</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Der Unterschied</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Zwei Wege, ein Schaden.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Der Unterschied liegt nicht in der Sorgfalt, sondern im Umfang. Und damit darin, was Sie am Ende ersetzt bekommen.
           </p>
 
@@ -141,19 +141,19 @@ export default function KurzgutachtenBerlin() {
             {vergleich.map(({ num, icon: Icon, title, text, beispiel }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                    <Icon size={19} className="text-brand" />
                   </div>
-                  <span className="font-display font-black text-[#E11D2F]/30 text-[24px]">{num}</span>
+                  <span className="font-display font-black text-brand/30 text-[24px]">{num}</span>
                 </div>
                 <h3 className="font-display font-bold text-[19px] mb-3">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
-                <p className="text-[12.5px] font-semibold text-white/45 bg-white/[0.05] border border-white/10 rounded-lg px-3.5 py-2.5">
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
+                <p className="text-[12.5px] font-semibold text-fg/45 bg-surface border border-fg/10 rounded-lg px-3.5 py-2.5">
                   {beispiel}
                 </p>
               </div>
@@ -163,16 +163,16 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ 02 · WANN SINNVOLL ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Passende Fälle</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Passende Fälle</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Wann ein Kurzgutachten reicht.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             In diesen Situationen brauchen Sie eine belastbare Zahl, aber keine vollständige Beweissicherung.
           </p>
 
@@ -180,15 +180,15 @@ export default function KurzgutachtenBerlin() {
             {wannSinnvoll.map(({ icon: Icon, title, text }, i) => (
               <div
                 key={title}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 70}ms` }}
               >
                 <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center mb-4">
-                  <Icon size={17} className="text-[#E11D2F]" />
+                  <Icon size={17} className="text-brand" />
                 </div>
                 <h3 className="font-display font-bold text-[16.5px] mb-2">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -196,34 +196,34 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ 03 · WANN NICHT ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Grenzen</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Grenzen</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Wann Sie es nicht nehmen sollten.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Es gibt Fälle, in denen ein Kurzgutachten Sie Geld kostet, statt welches zu sparen.
           </p>
 
           <div className="space-y-2.5" data-reveal>
             {wannNicht.map((z) => (
-              <div key={z} className="flex items-start gap-3 bg-white/[0.03] border border-white/8 rounded-lg px-5 py-4">
-                <X size={16} className="text-[#E11D2F] shrink-0 mt-0.5" />
-                <p className="text-white/60 text-[14.5px] leading-relaxed">{z}</p>
+              <div key={z} className="flex items-start gap-3 bg-surface border border-fg/8 rounded-lg px-5 py-4">
+                <X size={16} className="text-brand shrink-0 mt-0.5" />
+                <p className="text-fg/60 text-[14.5px] leading-relaxed">{z}</p>
               </div>
             ))}
           </div>
 
           <div className="mt-8 bg-[#E11D2F]/[0.07] border border-[#E11D2F]/25 rounded-xl p-6" data-reveal>
             <div className="flex items-start gap-3">
-              <AlertTriangle size={18} className="text-[#E11D2F] shrink-0 mt-0.5" />
+              <AlertTriangle size={18} className="text-brand shrink-0 mt-0.5" />
               <div>
                 <p className="font-display font-bold text-[15.5px] mb-2">Der häufigste Denkfehler</p>
-                <p className="text-[13.5px] text-white/50 leading-relaxed">
+                <p className="text-[13.5px] text-fg/50 leading-relaxed">
                   Viele fragen nach einem Kurzgutachten, weil sie Kosten sparen wollen. Bei einem
                   unverschuldeten Unfall gibt es dabei aber nichts zu sparen: Das volle Gutachten zahlt
                   die Haftpflichtversicherung des Verursachers. Wer stattdessen ein Kurzgutachten
@@ -238,11 +238,11 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ 04 · WAS DRIN STEHT ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Inhalt</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Inhalt</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             Was im Kurzgutachten steht.
@@ -256,9 +256,9 @@ export default function KurzgutachtenBerlin() {
               "Kalkulation der Reparaturkosten auf Basis der Herstellervorgaben",
               "Einschätzung, ob eine Instandsetzung wirtschaftlich sinnvoll ist",
             ].map((z) => (
-              <div key={z} className="flex items-start gap-3 bg-white/[0.03] border border-white/8 rounded-lg px-5 py-4">
-                <Check size={16} className="text-[#E11D2F] shrink-0 mt-0.5" />
-                <p className="text-white/60 text-[14.5px] leading-relaxed">{z}</p>
+              <div key={z} className="flex items-start gap-3 bg-surface border border-fg/8 rounded-lg px-5 py-4">
+                <Check size={16} className="text-brand shrink-0 mt-0.5" />
+                <p className="text-fg/60 text-[14.5px] leading-relaxed">{z}</p>
               </div>
             ))}
           </div>
@@ -266,11 +266,11 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ 05 · FAQ ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">05</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">05</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             Häufige Fragen zum Kurzgutachten.
@@ -280,9 +280,9 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ WEITERE LEISTUNGEN ============ */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-8" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-8" data-reveal>
             Ebenfalls für Sie
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
@@ -294,10 +294,10 @@ export default function KurzgutachtenBerlin() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-[#E11D2F] transition-colors">{l.label}</p>
-                <p className="text-white/40 text-[12.5px]">{l.sub}</p>
+                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-brand transition-colors">{l.label}</p>
+                <p className="text-fg/40 text-[12.5px]">{l.sub}</p>
               </Link>
             ))}
           </div>
@@ -305,20 +305,20 @@ export default function KurzgutachtenBerlin() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4">
             Zwei Minuten am Telefon sparen Ihnen viel Geld.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Beschreiben Sie kurz, was passiert ist. Wir sagen Ihnen, ob ein Kurzgutachten reicht oder
             ob Ihnen das volle Gutachten zusteht, für das Sie nichts bezahlen.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -327,7 +327,7 @@ export default function KurzgutachtenBerlin() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               Kostenlos beraten lassen

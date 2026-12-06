@@ -117,7 +117,7 @@ const placeLd = {
 
 export default function StandorteNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd data={[breadcrumbLd([{ name: "Standorte", path: PATH }]), placeLd]} />
 
       <NavbarNeu />
@@ -135,11 +135,11 @@ export default function StandorteNeu() {
       />
 
       {/* ============ 01 · DAS BÜRO ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Der Standort</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Der Standort</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -159,17 +159,17 @@ export default function StandorteNeu() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent" />
               <div className="absolute bottom-6 left-6 right-6">
-                <span className="inline-flex items-center gap-2 bg-[#E11D2F] text-white text-[10px] font-bold tracking-[0.2em] px-2.5 py-1 rounded mb-3">
+                <span className="inline-flex items-center gap-2 bg-[#E11D2F] on-dark text-fg text-[10px] font-bold tracking-[0.2em] px-2.5 py-1 rounded mb-3">
                   HAUPTSITZ
                 </span>
                 <p className="font-display font-black text-[24px] leading-tight mb-1">Berlin · Prenzlauer Berg</p>
-                <p className="text-white/60 text-[13.5px]">Prenzlauer Allee 88 · 10405 Berlin</p>
+                <p className="text-fg/60 text-[13.5px]">Prenzlauer Allee 88 · 10405 Berlin</p>
               </div>
             </div>
 
-            <div className="bg-white/[0.03] border border-white/8 rounded-xl p-7 md:p-8" data-reveal style={{ transitionDelay: "100ms" }}>
+            <div className="bg-surface border border-fg/8 rounded-xl p-7 md:p-8" data-reveal style={{ transitionDelay: "100ms" }}>
               <h3 className="font-display font-bold text-[20px] mb-5">Ihr Anlaufpunkt im Bezirk Pankow</h3>
-              <p className="text-white/55 text-[14.5px] leading-relaxed mb-7">
+              <p className="text-fg/55 text-[14.5px] leading-relaxed mb-7">
                 Unser Büro liegt direkt an der Prenzlauer Allee, wenige Minuten vom S-Bahnhof entfernt. Von hier
                 aus sind wir schnell in Weißensee, an der Schönhauser Allee, am Helmholtzplatz oder in Mitte —
                 und über den Ring in jedem anderen Bezirk.
@@ -177,26 +177,26 @@ export default function StandorteNeu() {
 
               <ul className="space-y-4 mb-7">
                 <li className="flex items-start gap-3">
-                  <MapPin size={17} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                  <MapPin size={17} className="text-brand mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-[14px] font-semibold text-white">Adresse</p>
-                    <p className="text-[13.5px] text-white/50">Prenzlauer Allee 88, 10405 Berlin</p>
+                    <p className="text-[14px] font-semibold text-fg">Adresse</p>
+                    <p className="text-[13.5px] text-fg/50">Prenzlauer Allee 88, 10405 Berlin</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <Phone size={17} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                  <Phone size={17} className="text-brand mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-[14px] font-semibold text-white">Telefon</p>
-                    <a href={PHONE_HREF} className="text-[13.5px] text-white/50 hover:text-[#E11D2F] transition-colors">
+                    <p className="text-[14px] font-semibold text-fg">Telefon</p>
+                    <a href={PHONE_HREF} className="text-[13.5px] text-fg/50 hover:text-brand transition-colors">
                       {PHONE_DISPLAY}
                     </a>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <Clock size={17} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                  <Clock size={17} className="text-brand mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="text-[14px] font-semibold text-white">Erreichbarkeit</p>
-                    <p className="text-[13.5px] text-white/50">Rund um die Uhr, auch am Wochenende</p>
+                    <p className="text-[14px] font-semibold text-fg">Erreichbarkeit</p>
+                    <p className="text-[13.5px] text-fg/50">Rund um die Uhr, auch am Wochenende</p>
                   </div>
                 </li>
               </ul>
@@ -205,7 +205,7 @@ export default function StandorteNeu() {
                 href="https://www.google.com/maps/place/?q=place_id:ChIJ6WBvNC7A_yQR59KBPvyK9UY"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[13px] font-bold text-[#E11D2F] hover:text-white transition-colors"
+                className="inline-flex items-center gap-2 text-[13px] font-bold text-brand hover:text-fg transition-colors"
               >
                 In Google Maps öffnen →
               </a>
@@ -217,30 +217,30 @@ export default function StandorteNeu() {
       {/* ============ ZWEITES BÜRO ============ */}
       <section className="px-5 pb-20">
         <div className="max-w-6xl mx-auto">
-          <div className="bg-white/[0.03] border border-white/8 rounded-xl p-7 md:p-8" data-reveal>
-            <span className="inline-flex items-center gap-2 bg-white/10 text-white text-[10px] font-bold tracking-[0.2em] px-2.5 py-1 rounded mb-4">
+          <div className="bg-surface border border-fg/8 rounded-xl p-7 md:p-8" data-reveal>
+            <span className="inline-flex items-center gap-2 bg-fg/10 text-fg text-[10px] font-bold tracking-[0.2em] px-2.5 py-1 rounded mb-4">
               ZWEITES BÜRO
             </span>
             <h3 className="font-display font-bold text-[20px] mb-3">Berlin · Schöneweide</h3>
-            <p className="text-white/55 text-[14.5px] leading-relaxed mb-6 max-w-3xl">
+            <p className="text-fg/55 text-[14.5px] leading-relaxed mb-6 max-w-3xl">
               {SCHONEWEIDE_HINWEIS}. Je nachdem, wo Ihr Fahrzeug steht, fährt der Gutachter vom näheren
               Standort los.
             </p>
             <ul className="grid sm:grid-cols-2 gap-5 mb-6">
               <li className="flex items-start gap-3">
-                <MapPin size={17} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                <MapPin size={17} className="text-brand mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-[14px] font-semibold text-white">Adresse</p>
-                  <p className="text-[13.5px] text-white/50">
+                  <p className="text-[14px] font-semibold text-fg">Adresse</p>
+                  <p className="text-[13.5px] text-fg/50">
                     {SCHONEWEIDE_STRASSE}, {SCHONEWEIDE_ORT}
                   </p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Phone size={17} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                <Phone size={17} className="text-brand mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="text-[14px] font-semibold text-white">Telefon</p>
-                  <a href={PHONE_HREF} className="text-[13.5px] text-white/50 hover:text-[#E11D2F] transition-colors">
+                  <p className="text-[14px] font-semibold text-fg">Telefon</p>
+                  <a href={PHONE_HREF} className="text-[13.5px] text-fg/50 hover:text-brand transition-colors">
                     {PHONE_DISPLAY}
                   </a>
                 </div>
@@ -251,13 +251,13 @@ export default function StandorteNeu() {
                 href={SCHONEWEIDE_MAP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[13px] font-bold text-[#E11D2F] hover:text-white transition-colors"
+                className="inline-flex items-center gap-2 text-[13px] font-bold text-brand hover:text-fg transition-colors"
               >
                 In Google Maps öffnen →
               </a>
               <Link
                 href={SCHONEWEIDE_PATH}
-                className="inline-flex items-center gap-2 text-[13px] font-bold text-[#E11D2F] hover:text-white transition-colors"
+                className="inline-flex items-center gap-2 text-[13px] font-bold text-brand hover:text-fg transition-colors"
               >
                 Kfz-Gutachter Schöneweide →
               </Link>
@@ -267,11 +267,11 @@ export default function StandorteNeu() {
       </section>
 
       {/* ============ 02 · MOBIL VOR ORT ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Mobil vor Ort</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Mobil vor Ort</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -279,7 +279,7 @@ export default function StandorteNeu() {
           >
             Sie bleiben, wo Sie sind.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Der Besichtigungstermin findet dort statt, wo Ihr Fahrzeug steht. Sie müssen nichts organisieren.
           </p>
 
@@ -287,15 +287,15 @@ export default function StandorteNeu() {
             {vorOrt.map(({ icon: Icon, title, text }, i) => (
               <div
                 key={title}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center mb-5">
-                  <Icon size={19} className="text-[#E11D2F]" />
+                  <Icon size={19} className="text-brand" />
                 </div>
                 <h3 className="font-display font-bold text-[16.5px] mb-2.5">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -303,11 +303,11 @@ export default function StandorteNeu() {
       </section>
 
       {/* ============ 03 · BEZIRKE ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Einsatzgebiet</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Einsatzgebiet</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -315,7 +315,7 @@ export default function StandorteNeu() {
           >
             In jedem Berliner Bezirk.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Für jeden Bezirk finden Sie eine eigene Seite mit den Besonderheiten vor Ort — Unfallschwerpunkte,
             Anfahrt und typische Schadenfälle.
           </p>
@@ -325,27 +325,27 @@ export default function StandorteNeu() {
               <Link
                 key={b.href}
                 href={b.href}
-                className="group flex items-start gap-3.5 bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 hover:bg-white/[0.05] rounded-xl p-5 transition-all"
+                className="group flex items-start gap-3.5 bg-surface border border-fg/8 hover:border-[#E11D2F]/40 hover:bg-fg/[0.05] rounded-xl p-5 transition-all"
                 data-reveal
                 style={{ transitionDelay: `${(i % 3) * 60}ms` }}
               >
                 <MapPin
                   size={16}
-                  className="text-white/25 group-hover:text-[#E11D2F] mt-0.5 flex-shrink-0 transition-colors"
+                  className="text-fg/25 group-hover:text-brand mt-0.5 flex-shrink-0 transition-colors"
                 />
                 <div className="min-w-0">
                   {/* Ankertext "Kfz Gutachter <Bezirk>" statt nur "<Bezirk>":
                       Der Linktext sagt Google, wofür die Zielseite steht. Ein
                       nackter Ortsname trägt dabei fast nichts. */}
-                  <p className="text-[14.5px] font-semibold text-white/85 group-hover:text-white transition-colors flex items-center gap-2">
-                    <span className="text-white/40 font-medium">Kfz Gutachter</span> {b.name}
+                  <p className="text-[14.5px] font-semibold text-fg/85 group-hover:text-fg transition-colors flex items-center gap-2">
+                    <span className="text-fg/40 font-medium">Kfz Gutachter</span> {b.name}
                     {b.heimat && (
-                      <span className="text-[9px] font-black tracking-[0.15em] text-[#E11D2F] bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-1.5 py-0.5 rounded">
+                      <span className="text-[9px] font-black tracking-[0.15em] text-brand bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-1.5 py-0.5 rounded">
                         HEIMAT
                       </span>
                     )}
                   </p>
-                  <p className="text-[12.5px] text-white/35 leading-snug mt-0.5">{b.orte}</p>
+                  <p className="text-[12.5px] text-fg/35 leading-snug mt-0.5">{b.orte}</p>
                 </div>
               </Link>
             ))}
@@ -354,11 +354,11 @@ export default function StandorteNeu() {
       </section>
 
       {/* ============ 04 · ANFAHRT & KARTE ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Anfahrt</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Anfahrt</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-12"
@@ -371,18 +371,18 @@ export default function StandorteNeu() {
             {anfahrt.map(({ icon: Icon, title, text }, i) => (
               <div
                 key={title}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6"
+                className="bg-surface border border-fg/8 rounded-xl p-6"
                 data-reveal
                 style={{ transitionDelay: `${i * 80}ms` }}
               >
-                <Icon size={19} className="text-[#E11D2F] mb-4" />
+                <Icon size={19} className="text-brand mb-4" />
                 <h3 className="font-display font-bold text-[15.5px] mb-2">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
 
-          <div className="rounded-xl overflow-hidden border border-white/10" data-reveal>
+          <div className="rounded-xl overflow-hidden border border-fg/10" data-reveal>
             <ConsentMap
               title="Standort Kfz Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
               src="https://www.google.com/maps?q=Prenzlauer%20Allee%2088,%2010405%20Berlin&output=embed"
@@ -393,19 +393,19 @@ export default function StandorteNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Sagen Sie uns, wo Ihr Auto steht.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Ein Anruf oder eine WhatsApp genügt — den Rest organisieren wir.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -414,7 +414,7 @@ export default function StandorteNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp

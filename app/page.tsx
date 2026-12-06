@@ -11,6 +11,8 @@ import FooterNeu from "@/components/footer-neu";
 import FaqNeu from "@/components/neu/faq-neu";
 import JsonLd from "@/components/neu/json-ld";
 import DamageFormSection from "@/components/damage-form-section";
+import FallbeispieleSection from "@/components/fallbeispiele-section";
+import AblaufChat from "@/components/ablauf-chat";
 import { PHONE_HREF, WHATSAPP_URL, REVIEW_COUNT } from "@/lib/contact";
 import { REVIEWS } from "@/lib/reviews";
 import { faqs } from "@/lib/faqs";
@@ -137,9 +139,11 @@ const GOOGLE_PROFILE_URL =
 
 function Kapitel({ num, label }: { num: string; label: string }) {
   return (
-    <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-      <span className="font-display font-black text-[#E11D2F] text-[15px]">{num}</span>
-      <span className="text-[12px] font-bold tracking-[0.3em] text-white/65 uppercase">{label}</span>
+    <div className="flex items-center justify-center mb-4" data-reveal>
+      <span className="inline-flex items-center gap-2 bg-[#E11D2F]/10 rounded-full px-3.5 py-1.5">
+        <span className="font-display font-black text-brand text-[13px]">{num}</span>
+        <span className="font-display font-bold text-brand text-[13px]">{label}</span>
+      </span>
     </div>
   );
 }
@@ -148,7 +152,7 @@ function Kapitel({ num, label }: { num: string; label: string }) {
 
 export default function NeuPage() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white overflow-hidden">
+    <main className="min-h-screen bg-page text-fg overflow-hidden">
       {/* FAQ-Schema muss zur sichtbaren FAQ weiter unten passen, beide ziehen aus lib/faqs. */}
       <JsonLd data={faqLd(faqs)} />
       <NavbarNeu />
@@ -189,8 +193,8 @@ export default function NeuPage() {
               quality={60}
             />
           </div>
-          <div className="absolute inset-0 bg-[#050507]/35" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#050507] via-transparent to-[#050507]" />
+          <div className="absolute inset-0 bg-page/35" />
+          <div className="absolute inset-0 bg-gradient-to-b from-page via-transparent to-page" />
         </div>
 
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-[#E11D2F]/8 rounded-full blur-[160px] pointer-events-none" />
@@ -202,7 +206,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight leading-[1.03] text-[clamp(42px,7.6vw,78px)] mb-8 animate-fade-up"
           >
             Kfz Gutachter Berlin{" "}
-            <span className="block text-[#E11D2F] font-extrabold text-[0.36em] leading-[1.35] mt-5">
+            <span className="block text-brand font-extrabold text-[0.36em] leading-[1.35] mt-5">
               Jetzt kostenlos beraten lassen.
             </span>
           </h1>
@@ -214,8 +218,8 @@ export default function NeuPage() {
             style={{ animationDelay: "110ms" }}
           >
             {heroChecks.map((t) => (
-              <span key={t} className="flex items-center gap-2.5 text-[15.5px] font-medium text-white/80">
-                <Check size={18} className="text-[#22c55e] stroke-[3] flex-shrink-0" />
+              <span key={t} className="flex items-center gap-2.5 text-[15.5px] font-medium text-fg/80">
+                <Check size={18} className="text-ok stroke-[3] flex-shrink-0" />
                 {t}
               </span>
             ))}
@@ -224,7 +228,7 @@ export default function NeuPage() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8 animate-fade-up" style={{ animationDelay: "190ms" }}>
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -233,9 +237,9 @@ export default function NeuPage() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-surface hover:bg-fg/[0.12] border border-fg/15 text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
-              <MessageCircle size={17} className="text-[#25D366]" />
+              <MessageCircle size={17} className="text-ok" />
               Kostenlos beraten lassen
             </a>
           </div>
@@ -246,7 +250,7 @@ export default function NeuPage() {
               href={GOOGLE_PROFILE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-white/[0.06] hover:bg-white/[0.12] border border-[#FBBC04]/25 hover:border-[#FBBC04]/45 backdrop-blur-sm px-3.5 py-2.5 rounded-lg shadow-md shadow-black/30 transition-all hover:-translate-y-0.5 max-w-full"
+              className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-0.5 bg-surface hover:bg-fg/[0.12] border border-[#FBBC04]/25 hover:border-[#FBBC04]/45 backdrop-blur-sm px-3.5 py-2.5 rounded-lg shadow-md shadow-black/30 transition-all hover:-translate-y-0.5 max-w-full"
             >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" className="flex-shrink-0">
                 <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4" />
@@ -255,16 +259,16 @@ export default function NeuPage() {
                 <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335" />
               </svg>
               <span className="flex items-center gap-2">
-                <span className="font-display font-black text-white text-[16px] leading-none">5,0</span>
+                <span className="font-display font-black text-fg text-[16px] leading-none">5,0</span>
                 <span className="flex gap-0.5">
                   {[...Array(5)].map((_, i) => <Star key={i} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
                 </span>
               </span>
-              <span className="text-[13.5px] text-white/85 sm:border-l sm:border-white/15 sm:pl-3">
+              <span className="text-[13.5px] text-fg/85 sm:border-l sm:border-fg/15 sm:pl-3">
                 {REVIEW_COUNT} Google Bewertungen
               </span>
             </a>
-            <span className="text-[12px] font-bold tracking-[0.2em] text-white/60 uppercase">
+            <span className="text-[12px] font-bold tracking-[0.2em] text-fg/60 uppercase">
               TÜV Rheinland zertifiziert
             </span>
           </div>
@@ -274,11 +278,11 @@ export default function NeuPage() {
         <a
           href="#schaden"
           aria-label="Weiter zum Schadenformular"
-          className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/65 hover:text-white/80 transition-colors animate-fade-up"
+          className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-fg/65 hover:text-fg/80 transition-colors animate-fade-up"
           style={{ animationDelay: "400ms" }}
         >
           <span className="text-[11.5px] font-bold tracking-[0.25em] uppercase">Weiter</span>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-white/[0.04] backdrop-blur-sm animate-bounce">
+          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-fg/20 bg-surface backdrop-blur-sm animate-bounce">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
               <path d="M6 9l6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
@@ -290,37 +294,37 @@ export default function NeuPage() {
           Kante zwischen den beiden Flächen nicht hart abbricht. */}
       <div
         aria-hidden="true"
-        className="h-28 md:h-36 bg-gradient-to-b from-[#050507] to-[#F8FAFC]"
+        className="h-28 md:h-36 bg-gradient-to-b from-page to-page"
       />
 
       {/* ============ SCHADEN MELDEN ============ */}
       <DamageFormSection />
 
       {/* ============ 01 · BEWERTUNGEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-5xl mx-auto">
           <Kapitel num="01" label="Google Bewertungen" />
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
             data-reveal
           >
-            Berlin vertraut uns. <span className="text-[#E11D2F]">{REVIEW_COUNT} Mal belegt.</span>
+            Berlin vertraut uns. <span className="text-brand">{REVIEW_COUNT} Mal belegt.</span>
           </h2>
 
           <div className="flex flex-col items-center mb-12" data-reveal>
             <div className="flex items-end gap-2 mb-2">
               <span className="font-display font-black text-[64px] leading-none">5,0</span>
-              <span className="text-white/65 text-[15px] mb-2">von 5,0</span>
+              <span className="text-fg/65 text-[15px] mb-2">von 5,0</span>
             </div>
             <div className="flex gap-1 mb-3">
               {[...Array(5)].map((_, i) => <Star key={i} size={20} className="fill-[#FBBC04] text-[#FBBC04]" />)}
             </div>
-            <p className="text-[12px] font-bold tracking-[0.25em] text-white/60 uppercase mb-5">
+            <p className="text-[12px] font-bold tracking-[0.25em] text-fg/60 uppercase mb-5">
               Aus {REVIEW_COUNT} echten Google Bewertungen
             </p>
             <div className="flex flex-wrap gap-2 justify-center">
               {reviewChips.map((c) => (
-                <span key={c} className="text-[13px] font-semibold text-white/85 bg-white/[0.05] border border-white/10 px-3 py-1.5 rounded-lg">
+                <span key={c} className="text-[13px] font-semibold text-fg/85 bg-surface border border-fg/10 px-3 py-1.5 rounded-lg">
                   „{c}“
                 </span>
               ))}
@@ -333,19 +337,19 @@ export default function NeuPage() {
             {REVIEWS.slice(0, 6).map(({ name, text, sterne, monat }, i) => (
               <figure
                 key={name}
-                className="bg-white/[0.05] border border-white/12 rounded-xl p-6 flex flex-col"
+                className="bg-surface border border-fg/12 rounded-xl p-6 flex flex-col"
                 data-reveal
                 style={{ transitionDelay: `${(i % 3) * 80}ms` }}
               >
                 <div className="flex gap-0.5 mb-4">
                   {[...Array(sterne)].map((_, j) => <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
                 </div>
-                <blockquote className="text-white/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
+                <blockquote className="text-fg/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
                   „{text}“
                 </blockquote>
-                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-white/90 uppercase">
+                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-fg/90 uppercase">
                   {name}
-                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-white/60 mt-1">
+                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-fg/60 mt-1">
                     {monat} · Google
                   </span>
                 </figcaption>
@@ -358,7 +362,7 @@ export default function NeuPage() {
               href={GOOGLE_PROFILE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-white/65 hover:text-white transition-colors underline underline-offset-4"
+              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-fg/65 hover:text-fg transition-colors underline underline-offset-4"
             >
               Alle {REVIEW_COUNT} Bewertungen auf Google lesen →
             </a>
@@ -366,9 +370,12 @@ export default function NeuPage() {
         </div>
       </section>
 
+      {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
+      <FallbeispieleSection />
+
       {/* ============ 02 · ABLAUF ============ */}
-      <section id="vertrauen" className="px-5 py-20 md:py-24 border-t border-white/10">
-        <div className="max-w-4xl mx-auto">
+      <section id="vertrauen" className="px-5 py-20 md:py-24 border-t border-fg/10">
+        <div className="max-w-6xl mx-auto">
           <Kapitel num="02" label="So läuft es ab" />
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
@@ -376,7 +383,7 @@ export default function NeuPage() {
           >
             Nach dem Unfall: in fünf Schritten zu Ihrem Geld.
           </h2>
-          <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Vom ersten Anruf bis zur Auszahlung durch die Versicherung. Sie müssen sich um nichts kümmern.
           </p>
 
@@ -385,23 +392,27 @@ export default function NeuPage() {
             {schritte.map((s, i) => (
               <Fragment key={s.num}>
                 <div className="flex flex-col items-center gap-2.5 w-[76px]">
-                  <div className="w-10 h-10 rounded-full border border-[#E11D2F]/40 bg-[#E11D2F]/10 flex items-center justify-center font-display font-black text-[#E11D2F] text-[15px]">
+                  <div className="w-10 h-10 rounded-full border border-[#E11D2F]/40 bg-[#E11D2F]/10 flex items-center justify-center font-display font-black text-brand text-[15px]">
                     {s.num}
                   </div>
-                  <span className="text-[10.5px] font-bold tracking-[0.12em] text-white/70 uppercase text-center leading-tight">
+                  <span className="text-[10.5px] font-bold tracking-[0.12em] text-fg/70 uppercase text-center leading-tight">
                     {s.kurz}
                   </span>
                 </div>
-                {i < schritte.length - 1 && <span className="flex-1 h-px bg-white/12 mt-5" />}
+                {i < schritte.length - 1 && <span className="flex-1 h-px bg-fg/12 mt-5" />}
               </Fragment>
             ))}
           </div>
 
-          {/* Die fünf Schritte im Detail */}
-          <div className="relative">
+          {/* Die fünf Schritte im Detail, daneben (auf dem Handy darüber) der Beispiel-Chat */}
+          <div className="grid lg:grid-cols-[minmax(0,1fr)_420px] gap-10 lg:gap-12 items-start">
+          <div className="lg:sticky lg:top-24 lg:order-2" data-reveal>
+            <AblaufChat />
+          </div>
+          <div className="relative lg:order-1">
             {/* Durchgehende Linie hinter den Symbolen */}
             <span
-              className="hidden sm:block absolute left-[27px] top-8 bottom-8 w-px bg-white/10"
+              className="hidden sm:block absolute left-[27px] top-8 bottom-8 w-px bg-fg/10"
               aria-hidden="true"
             />
             <ol className="space-y-4">
@@ -412,24 +423,24 @@ export default function NeuPage() {
                   data-reveal
                   style={{ transitionDelay: `${i * 70}ms` }}
                 >
-                  <div className="hidden sm:flex w-14 h-14 rounded-full bg-[#0A0A0D] border border-[#E11D2F]/30 items-center justify-center flex-shrink-0 relative z-10">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                  <div className="hidden sm:flex w-14 h-14 rounded-full bg-page border border-[#E11D2F]/30 items-center justify-center flex-shrink-0 relative z-10">
+                    <Icon size={19} className="text-brand" />
                   </div>
 
-                  <div className="flex-1 bg-white/[0.05] border border-white/12 rounded-xl p-6 md:p-7 hover:border-white/20 transition-colors">
+                  <div className="flex-1 bg-surface border border-fg/12 rounded-xl p-6 md:p-7 hover:border-fg/20 transition-colors">
                     <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1.5 mb-3">
-                      <span className="font-display font-black text-[#E11D2F] text-[20px] leading-none">{num}</span>
+                      <span className="font-display font-black text-brand text-[20px] leading-none">{num}</span>
                       <h3 className="font-display font-bold text-[19px] leading-none">{title}</h3>
-                      <span className="text-[10.5px] font-bold tracking-[0.18em] text-white/60 uppercase">
+                      <span className="text-[10.5px] font-bold tracking-[0.18em] text-fg/60 uppercase">
                         {zeit}
                       </span>
                     </div>
-                    <p className="text-white/80 text-[15.5px] leading-relaxed mb-4">{text}</p>
+                    <p className="text-fg/80 text-[15.5px] leading-relaxed mb-4">{text}</p>
                     <div className="flex flex-wrap gap-1.5">
                       {chips.map((c) => (
                         <span
                           key={c}
-                          className="text-[11.5px] font-semibold text-white/70 bg-white/[0.05] border border-white/10 px-2.5 py-1 rounded"
+                          className="text-[11.5px] font-semibold text-fg/70 bg-surface border border-fg/10 px-2.5 py-1 rounded"
                         >
                           {c}
                         </span>
@@ -440,11 +451,12 @@ export default function NeuPage() {
               ))}
             </ol>
           </div>
+          </div>
 
           <div className="text-center mt-10" data-reveal>
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[15px] px-7 py-3.5 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.3)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[15px] px-7 py-3.5 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.3)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={16} />
               Mit Schritt 1 anfangen
@@ -454,7 +466,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 03 · EINBLICKE ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="03" label="Einblicke" />
           <h2
@@ -463,7 +475,7 @@ export default function NeuPage() {
           >
             Ihr Kfz-Gutachter in Berlin, kein anonymes Großbüro.
           </h2>
-          <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Zwei eigene Büros, an der Prenzlauer Allee und in Schöneweide, und ein Sachverständiger, der
             jeden Schaden selbst in Augenschein nimmt.
           </p>
@@ -488,7 +500,7 @@ export default function NeuPage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent" />
                 <figcaption className="absolute bottom-4 left-4 right-4">
-                  <p className="text-[11px] font-bold tracking-[0.22em] text-white/80 uppercase mb-0.5">{ort}</p>
+                  <p className="text-[11px] font-bold tracking-[0.22em] text-fg/80 uppercase mb-0.5">{ort}</p>
                   <p className={`font-display font-bold leading-tight ${gross ? "text-[20px]" : "text-[15px]"}`}>
                     {label}
                   </p>
@@ -500,7 +512,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 04 · LEISTUNGEN ============ */}
-      <section id="leistungen" className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section id="leistungen" className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="04" label="Leistungen" />
           <h2
@@ -509,9 +521,9 @@ export default function NeuPage() {
           >
             Unfallgutachten, Parkschaden, Totalschaden:
             <br className="hidden md:block" />
-            <span className="text-[#E11D2F]"> Ihr voller Anspruch.</span>
+            <span className="text-brand"> Ihr voller Anspruch.</span>
           </h2>
-          <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/75 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Jeder Schaden ist anders. Wir wählen die Gutachtenart, die Ihre Ansprüche bestmöglich absichert,
             vom Parkrempler bis zum Totalschaden.
           </p>
@@ -534,24 +546,24 @@ export default function NeuPage() {
                   )}
                   <div className="flex items-start justify-between mb-5">
                     <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center group-hover:bg-[#E11D2F]/20 transition-colors">
-                      <Icon size={20} className="text-[#E11D2F]" />
+                      <Icon size={20} className="text-brand" />
                     </div>
-                    <span className="text-[11.5px] font-black tracking-[0.15em] text-[#E11D2F] bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-2 py-1 rounded uppercase">
+                    <span className="text-[11.5px] font-black tracking-[0.15em] text-brand bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-2 py-1 rounded uppercase">
                       {tag}
                     </span>
                   </div>
-                  <p className="text-[11.5px] font-bold tracking-[0.2em] text-white/55 mb-1.5 uppercase">{badge}</p>
+                  <p className="text-[11.5px] font-bold tracking-[0.2em] text-fg/55 mb-1.5 uppercase">{badge}</p>
                   <h3 className="font-display font-bold text-[18px] mb-2">{title}</h3>
-                  <p className="text-white/75 text-[15px] leading-relaxed">{desc}</p>
+                  <p className="text-fg/75 text-[15px] leading-relaxed">{desc}</p>
                   {href && (
-                    <span className="block text-[13px] font-semibold text-white/55 group-hover:text-[#E11D2F] mt-4 transition-colors">
+                    <span className="block text-[13px] font-semibold text-fg/55 group-hover:text-brand mt-4 transition-colors">
                       Mehr erfahren →
                     </span>
                   )}
                 </>
               );
               const cls =
-                "group bg-white/[0.05] border border-white/12 rounded-xl p-6 hover:border-[#E11D2F]/30 hover:bg-white/[0.05] transition-all duration-300 hover:-translate-y-1 block";
+                "group bg-surface border border-fg/12 rounded-xl p-6 hover:border-[#E11D2F]/30 hover:bg-fg/[0.05] transition-all duration-300 hover:-translate-y-1 block";
               return href ? (
                 <Link key={title} href={href} className={cls} data-reveal style={{ transitionDelay: `${(i % 3) * 80}ms` }}>
                   {inner}
@@ -565,12 +577,12 @@ export default function NeuPage() {
           </div>
 
           <div className="text-center mt-10" data-reveal>
-            <p className="text-white/70 text-[15px] mb-4">
+            <p className="text-fg/70 text-[15px] mb-4">
               Unsicher, welches Gutachten Sie brauchen? Wir sagen es Ihnen kostenlos.
             </p>
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[15px] px-7 py-3.5 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.3)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[15px] px-7 py-3.5 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.3)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={16} />
               Kostenlos beraten lassen
@@ -580,7 +592,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 05 · WAS UNS TRÄGT ============ */}
-      <section id="vorteile" className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section id="vorteile" className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="05" label="Was uns trägt" />
           <h2
@@ -593,16 +605,16 @@ export default function NeuPage() {
             {haltung.map(({ num, wort, satz, text }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.05] border border-white/12 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/12 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 100}ms` }}
               >
                 <div className="flex items-baseline justify-between mb-6">
-                  <span className="font-display font-black text-[#E11D2F]/40 text-[26px]">{num}</span>
-                  <span className="text-[12px] font-black tracking-[0.3em] text-[#E11D2F] uppercase">{wort}</span>
+                  <span className="font-display font-black text-brand/40 text-[26px]">{num}</span>
+                  <span className="text-[12px] font-black tracking-[0.3em] text-brand uppercase">{wort}</span>
                 </div>
                 <p className="font-display font-bold text-[19px] leading-snug mb-3">{satz}</p>
-                <p className="text-white/75 text-[15px] leading-relaxed">{text}</p>
+                <p className="text-fg/75 text-[15px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -610,7 +622,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 06 · GEPRÜFTE KOMPETENZ ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-4xl mx-auto">
           <Kapitel num="06" label="Geprüfte Kompetenz" />
           <h2
@@ -619,17 +631,17 @@ export default function NeuPage() {
           >
             Wer Ihr Gutachten schreibt: geprüfte Qualifikation.
           </h2>
-          <p className="text-white/75 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/75 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Kein Marketingversprechen, sondern eine unabhängig geprüfte Zertifizierung durch den TÜV Rheinland.
           </p>
 
-          <div className="bg-white/[0.05] border border-white/12 rounded-xl p-7 md:p-9 grid md:grid-cols-[auto,1fr] gap-7 items-start" data-reveal>
-            <div className="relative w-[200px] h-[250px] md:w-[240px] md:h-[300px] rounded-xl overflow-hidden border border-white/10 mx-auto md:mx-0">
+          <div className="bg-surface border border-fg/12 rounded-xl p-7 md:p-9 grid md:grid-cols-[auto,1fr] gap-7 items-start" data-reveal>
+            <div className="relative w-[200px] h-[250px] md:w-[240px] md:h-[300px] rounded-xl overflow-hidden border border-fg/10 mx-auto md:mx-0">
               <Image src="/inhaber2.jpg" alt="Atakan Arslan bei der Fahrzeugbegutachtung" fill className="object-cover object-[center_20%]" sizes="240px" />
             </div>
             <div>
               <h3 className="font-display font-bold text-[22px] mb-1">Atakan Arslan</h3>
-              <p className="text-[12px] font-bold tracking-[0.2em] text-white/60 uppercase mb-5">
+              <p className="text-[12px] font-bold tracking-[0.2em] text-fg/60 uppercase mb-5">
                 Inhaber und Kfz Sachverständiger
               </p>
               <ul className="space-y-3">
@@ -639,10 +651,10 @@ export default function NeuPage() {
                   ["Beratung in drei Sprachen", "Deutsch, Türkisch und Englisch"],
                 ].map(([t, sub]) => (
                   <li key={t} className="flex items-start gap-3">
-                    <ShieldCheck size={16} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+                    <ShieldCheck size={16} className="text-brand mt-0.5 flex-shrink-0" />
                     <div>
-                      <p className="text-[15px] font-semibold text-white">{t}</p>
-                      <p className="text-[13.5px] text-white/65">{sub}</p>
+                      <p className="text-[15px] font-semibold text-fg">{t}</p>
+                      <p className="text-[13.5px] text-fg/65">{sub}</p>
                     </div>
                   </li>
                 ))}
@@ -657,7 +669,7 @@ export default function NeuPage() {
           Fragen, die Google bei „Kfz Gutachter Berlin“ unter „Ähnliche Fragen“
           zeigt, aus Sicht des Sachverständigen. Nur Aussagen, die für den Betrieb
           stimmen; keine erfundenen Zahlen oder Fälle. */}
-      <section id="nach-dem-unfall" className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section id="nach-dem-unfall" className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-3xl mx-auto">
           <Kapitel num="07" label="Nach dem Unfall" />
           <h2
@@ -666,27 +678,27 @@ export default function NeuPage() {
           >
             Unfall gehabt? Was ich jedem in den ersten Tagen rate.
           </h2>
-          <div className="space-y-5 text-white/75 text-[16px] leading-relaxed" data-reveal>
+          <div className="space-y-5 text-fg/75 text-[16px] leading-relaxed" data-reveal>
             <p>
               Die meisten Menschen, die mich anrufen, hatten vorher noch nie mit einem Gutachter zu tun. Das ist
               normal, denn wer hat schon jedes Jahr einen Unfall? Deshalb schreibe ich hier auf, was ich am
               Telefon immer wieder erkläre. Nicht als Werbung, sondern weil die ersten Tage nach einem Unfall
               darüber entscheiden, wie viel Sie am Ende von der Versicherung bekommen.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">1. Fotos machen, bevor sich etwas ändert</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">1. Fotos machen, bevor sich etwas ändert</h3>
             <p>
               Fotografieren Sie an der Unfallstelle beide Autos, die Endstellung, die Kennzeichen und die
               Umgebung. Auch Bremsspuren, Glassplitter oder ein verbogener Poller helfen später. Ihre Fotos
               ersetzen kein Gutachten, aber sie zeigen, wie es direkt nach dem Unfall aussah. Das kann
               wichtig werden, wenn der Unfallgegner seine Version später ändert.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">2. Nichts unterschreiben, was die Schuld regelt</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">2. Nichts unterschreiben, was die Schuld regelt</h3>
             <p>
               Tauschen Sie Namen, Anschrift, Kennzeichen und Versicherung aus. Ein Schuldanerkenntnis
               müssen Sie an der Unfallstelle nicht unterschreiben, auch wenn der andere darauf drängt. Wenn die Lage unklar ist oder jemand verletzt wurde, rufen Sie die
               Polizei. Die Vorgangsnummer brauche ich später für das Gutachten.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">3. Den eigenen Gutachter wählen, nicht den der Versicherung</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">3. Den eigenen Gutachter wählen, nicht den der Versicherung</h3>
             <p>
               Oft ruft die gegnerische Versicherung schon nach ein, zwei Tagen an und bietet an, einen
               Gutachter zu schicken oder das Auto in eine Partnerwerkstatt zu bringen. Das klingt bequem.
@@ -694,21 +706,21 @@ export default function NeuPage() {
               Ihren Schaden bewertet, und die Kosten dafür trägt bei klarer Haftung trotzdem der Verursacher.
               Der Gutachter der Versicherung wird von der Versicherung bezahlt. Ich werde von Ihnen beauftragt.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">4. Mit der Reparatur warten, bis der Schaden aufgenommen ist</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">4. Mit der Reparatur warten, bis der Schaden aufgenommen ist</h3>
             <p>
               Lassen Sie nichts reparieren, bevor ich das Auto gesehen habe. Auch keine „schnelle Ausbesserung“
               beim Bekannten. Was weg ist, kann ich nicht mehr fotografieren, und was nicht im Gutachten steht,
               zahlt später niemand. Fahren dürfen Sie, solange das Auto verkehrssicher ist. Wenn nicht, komme
               ich dorthin, wo es steht.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">5. An die Posten denken, die keiner von selbst anbietet</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">5. An die Posten denken, die keiner von selbst anbietet</h3>
             <p>
               Die Reparaturkosten sind nur ein Teil. Dazu kommen die Wertminderung, weil ein Unfallwagen beim
               Verkauf weniger bringt, der Nutzungsausfall für jeden Tag ohne Auto oder ein Mietwagen, und
               eine Kostenpauschale. Diese Posten tauchen in keinem Kostenvoranschlag der Werkstatt auf. Im
               Gutachten rechne ich sie einzeln aus, damit sie in der Abrechnung nicht verloren gehen.
             </p>
-            <h3 className="font-display font-bold text-white text-[20px] pt-4">6. Ehrlich bleiben bei Vorschäden</h3>
+            <h3 className="font-display font-bold text-fg text-[20px] pt-4">6. Ehrlich bleiben bei Vorschäden</h3>
             <p>
               Hatte das Auto vorher schon eine Delle an derselben Stelle, sagen Sie es mir bitte. Ich trenne
               alten und neuen Schaden sauber im Gutachten. Verschwiegene Vorschäden findet die Versicherung
@@ -719,13 +731,13 @@ export default function NeuPage() {
               mir ein paar Fotos per WhatsApp oder rufen Sie an. Ich sage Ihnen ehrlich, ob es sich rechnet.
               Das kostet nichts, auch wenn am Ende kein Auftrag daraus wird.
             </p>
-            <p className="text-white/55 text-[14px]">Atakan Arslan, Kfz-Sachverständiger, TÜV Rheinland zertifiziert</p>
+            <p className="text-fg/55 text-[14px]">Atakan Arslan, Kfz-Sachverständiger, TÜV Rheinland zertifiziert</p>
           </div>
         </div>
       </section>
 
       {/* ============ 08 · FAQ ============ */}
-      <section id="faq" className="px-5 py-20 md:py-24 border-t border-white/10">
+      <section id="faq" className="px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-3xl mx-auto">
           <Kapitel num="08" label="FAQ" />
           <h2
@@ -739,22 +751,22 @@ export default function NeuPage() {
       </section>
 
       {/* ============ ABSCHLUSS ============ */}
-      <section id="kontakt" className="relative px-5 py-24 md:py-32 border-t border-white/10 overflow-hidden">
+      <section id="kontakt" className="relative px-5 py-24 md:py-32 border-t border-fg/10 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-[#E11D2F]/10 rounded-full blur-[160px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center">
           <h2 className="font-display font-black tracking-tight text-[clamp(30px,5.5vw,54px)] leading-[1.05] mb-5" data-reveal>
             Unfall gehabt?
             <br />
-            <span className="text-[#E11D2F]">Rufen Sie jetzt an.</span>
+            <span className="text-brand">Rufen Sie jetzt an.</span>
           </h2>
-          <p className="text-white/75 text-[16px] mb-9 leading-relaxed" data-reveal>
+          <p className="text-fg/75 text-[16px] mb-9 leading-relaxed" data-reveal>
             Ein Anruf kostet nichts und verpflichtet zu nichts. Sie erfahren sofort, welche Ansprüche Sie
             haben. Rund um die Uhr, auch am Wochenende.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center mb-7" data-reveal>
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[17px] px-9 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.4)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[17px] px-9 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.4)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={18} />
               Jetzt anrufen
@@ -763,13 +775,13 @@ export default function NeuPage() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[17px] px-9 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[17px] px-9 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={18} />
               Kostenlos beraten lassen
             </a>
           </div>
-          <div className="flex items-center justify-center gap-6 text-[13px] text-white/60" data-reveal>
+          <div className="flex items-center justify-center gap-6 text-[13px] text-fg/60" data-reveal>
             <span className="flex items-center gap-1.5"><Clock size={12} /> Rund um die Uhr erreichbar</span>
             <span className="flex items-center gap-1.5"><MapPin size={12} /> Prenzlauer Allee 88 · Brückenstraße 6</span>
           </div>
@@ -780,7 +792,7 @@ export default function NeuPage() {
       {/* ============ AKTUELLE FÄLLE ============
           Die drei neuesten Fälle aus dem Fallarchiv (lib/faelle.ts, SEO A10). */}
       {faelleSortiert.length > 0 && (
-        <section className="px-5 py-16 border-t border-white/10">
+        <section className="px-5 py-16 border-t border-fg/10">
           <div className="max-w-4xl mx-auto">
             <h2
               className="font-display font-black tracking-tight text-center text-[clamp(24px,4vw,38px)] leading-[1.1] mb-8"
@@ -793,16 +805,16 @@ export default function NeuPage() {
                 <Link
                   key={f.slug}
                   href={`/faelle/${f.slug}`}
-                  className="block bg-white/[0.05] border border-white/12 rounded-xl px-5 py-5 hover:border-white/20 transition-colors"
+                  className="block bg-surface border border-fg/12 rounded-xl px-5 py-5 hover:border-fg/20 transition-colors"
                 >
-                  <p className="text-[12px] uppercase tracking-[0.18em] text-white/55 mb-2">{f.monat}</p>
-                  <p className="font-display font-bold text-white text-[16px] leading-snug mb-2">{f.titel}</p>
-                  <p className="text-white/75 text-[15px] leading-relaxed">{f.teaser}</p>
+                  <p className="text-[12px] uppercase tracking-[0.18em] text-fg/55 mb-2">{f.monat}</p>
+                  <p className="font-display font-bold text-fg text-[16px] leading-snug mb-2">{f.titel}</p>
+                  <p className="text-fg/75 text-[15px] leading-relaxed">{f.teaser}</p>
                 </Link>
               ))}
             </div>
             <p className="text-center mt-6" data-reveal>
-              <Link href="/faelle" className="text-[15px] font-semibold text-white/90 underline underline-offset-4 hover:text-white">
+              <Link href="/faelle" className="text-[15px] font-semibold text-fg/90 underline underline-offset-4 hover:text-fg">
                 Alle Fälle im Fallarchiv
               </Link>
             </p>
@@ -820,7 +832,7 @@ export default function NeuPage() {
           festem Seitenverhältnis ersetzt — der starre Rahmen erzeugt auf dem
           Handy sonst waagerechtes Scrollen. loading="lazy" hält den iframe
           aus dem LCP heraus. */}
-      <section className="px-5 py-16 border-t border-white/10">
+      <section className="px-5 py-16 border-t border-fg/10">
         <div className="max-w-4xl mx-auto">
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(24px,4vw,38px)] leading-[1.1] mb-3"
@@ -828,25 +840,25 @@ export default function NeuPage() {
           >
             Sie finden uns in Prenzlauer Berg und Schöneweide.
           </h2>
-          <p className="text-white/70 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-8" data-reveal>
+          <p className="text-fg/70 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-8" data-reveal>
             Prenzlauer Allee 88, 10405 Berlin — wenige Minuten vom S-Bahnhof Prenzlauer Allee. Zweites Büro: Brückenstraße 6, 12439 Berlin (Schöneweide). Mehr zu
             Ihrem{" "}
             <Link
               href="/kfz-sachverstaendiger-berlin-prenzlauer-berg"
-              className="text-white/80 underline underline-offset-2 decoration-white/30 hover:decoration-white"
+              className="text-fg/80 underline underline-offset-2 decoration-fg/30 hover:decoration-fg"
             >
               Kfz Gutachter in Prenzlauer Berg
             </Link>
             . Das Büro liegt im Bezirk Pankow, hier finden Sie die Seite{" "}
             <Link
               href="/kfz-sachverstaendiger-berlin-pankow"
-              className="text-white/80 underline underline-offset-2 decoration-white/30 hover:decoration-white"
+              className="text-fg/80 underline underline-offset-2 decoration-fg/30 hover:decoration-fg"
             >
               Kfz-Gutachter in Pankow
             </Link>
             . In den meisten Fällen kommen aber wir zu Ihnen.
           </p>
-          <div className="rounded-2xl overflow-hidden border border-white/10 aspect-[4/3] sm:aspect-[16/9]" data-reveal>
+          <div className="rounded-2xl overflow-hidden border border-fg/10 aspect-[4/3] sm:aspect-[16/9]" data-reveal>
             <ConsentMap
               title="Standort von Kfz Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2641112.8513557096!2d12.453535365793078!3d49.725639543119954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x24ffc02e346f60e9%3A0x46f58afc3e81d2e7!2sKfz%20Gutachten%20Prenzl%20-%20Sachverst%C3%A4ndigenb%C3%BCro!5e0!3m2!1sde!2sde!4v1789750190659!5m2!1sde!2sde"
@@ -857,7 +869,7 @@ export default function NeuPage() {
           {/* Bis 28.09.2026 verlinkte die Startseite keinen Bezirk im Inhalt; Google zeigte
               deshalb für "kfz gutachter prenzlauer berg" die Startseite statt der Bezirksseite. */}
           <nav aria-label="Kfz Gutachter nach Bezirk" className="mt-10">
-            <p className="text-[12px] font-bold tracking-[0.2em] text-white/60 uppercase text-center mb-4">
+            <p className="text-[12px] font-bold tracking-[0.2em] text-fg/60 uppercase text-center mb-4">
               Wir kommen in jeden Bezirk
             </p>
             <div className="flex flex-wrap justify-center gap-2">
@@ -865,7 +877,7 @@ export default function NeuPage() {
                 <Link
                   key={b.slug}
                   href={`/${b.slug}`}
-                  className="text-[14.5px] font-semibold text-white/90 hover:text-white bg-white/[0.05] border border-white/12 hover:border-white/25 px-3.5 py-1.5 rounded-lg transition-colors"
+                  className="text-[14.5px] font-semibold text-fg/90 hover:text-fg bg-surface border border-fg/12 hover:border-fg/25 px-3.5 py-1.5 rounded-lg transition-colors"
                 >
                   Kfz Gutachter {b.h1Ort ?? b.nameShort}
                 </Link>

@@ -133,7 +133,7 @@ const jsonLd = [
 
 export default function DreissigProzentRegel() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd data={jsonLd} />
       <NavbarNeu />
       <Breadcrumb
@@ -157,17 +157,17 @@ export default function DreissigProzentRegel() {
       <section className="px-5 pb-4">
         <div className="max-w-3xl mx-auto" data-reveal>
           <div className="bg-gradient-to-r from-[#E11D2F]/12 to-transparent border border-[#E11D2F]/25 rounded-xl p-6 md:p-7">
-            <p className="text-[10px] font-bold tracking-[0.25em] text-[#E11D2F] uppercase mb-3">
+            <p className="text-[10px] font-bold tracking-[0.25em] text-brand uppercase mb-3">
               Kurz beantwortet
             </p>
-            <p className="text-white/80 text-[16px] leading-relaxed">
+            <p className="text-fg/80 text-[16px] leading-relaxed">
               Übersteigen die Reparaturkosten den Wiederbeschaffungswert Ihres Fahrzeugs um
-              höchstens <strong className="text-white">30 Prozent</strong>, dürfen Sie reparieren
+              höchstens <strong className="text-fg">30 Prozent</strong>, dürfen Sie reparieren
               lassen und die gegnerische Versicherung trägt die vollen Kosten. Voraussetzung ist,
               dass Sie vollständig nach Gutachten reparieren lassen und das Fahrzeug danach
               mindestens sechs Monate weiterfahren.
             </p>
-            <p className="text-white/35 text-[12.5px] mt-4">Stand: {UPDATED_LABEL}</p>
+            <p className="text-fg/35 text-[12.5px] mt-4">Stand: {UPDATED_LABEL}</p>
           </div>
         </div>
       </section>
@@ -176,13 +176,13 @@ export default function DreissigProzentRegel() {
       <section className="px-5 py-20 md:py-24">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Die drei Fälle</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Die drei Fälle</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Wo genau liegt Ihr Fall?
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Entscheidend ist das Verhältnis der Reparaturkosten zum Wiederbeschaffungswert.
           </p>
 
@@ -190,7 +190,7 @@ export default function DreissigProzentRegel() {
             {faelle.map(({ fall, bedeutung, folge, ok }, i) => (
               <div
                 key={fall}
-                className={`bg-white/[0.03] border rounded-xl p-6 md:p-7 transition-colors ${
+                className={`bg-surface border rounded-xl p-6 md:p-7 transition-colors ${
                   ok ? "border-[#22c55e]/25" : "border-[#E11D2F]/30"
                 }`}
                 data-reveal
@@ -199,14 +199,14 @@ export default function DreissigProzentRegel() {
                 <div className="flex flex-wrap items-center gap-3 mb-3">
                   <span
                     className={`font-display font-black text-[22px] ${
-                      ok ? "text-[#4ade80]" : "text-[#E11D2F]"
+                      ok ? "text-ok" : "text-brand"
                     }`}
                   >
                     {fall}
                   </span>
-                  <span className="text-[13px] text-white/45">{bedeutung}</span>
+                  <span className="text-[13px] text-fg/45">{bedeutung}</span>
                 </div>
-                <p className="text-white/60 text-[14.5px] leading-relaxed">{folge}</p>
+                <p className="text-fg/60 text-[14.5px] leading-relaxed">{folge}</p>
               </div>
             ))}
           </div>
@@ -214,25 +214,25 @@ export default function DreissigProzentRegel() {
       </section>
 
       {/* ============ 02 · RECHENBEISPIEL ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Rechenbeispiel</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Rechenbeispiel</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             So wird gerechnet.
           </h2>
 
-          <div className="overflow-x-auto rounded-xl border border-white/8" data-reveal>
+          <div className="overflow-x-auto rounded-xl border border-fg/8" data-reveal>
             <table className="w-full text-left">
               <tbody>
                 {beispiel.map(({ pos, wert, stark }) => (
-                  <tr key={pos} className={`border-b border-white/6 last:border-0 ${stark ? "bg-[#22c55e]/[0.07]" : ""}`}>
-                    <td className={`px-5 py-4 text-[14.5px] ${stark ? "font-bold text-white" : "text-white/60"}`}>
+                  <tr key={pos} className={`border-b border-fg/6 last:border-0 ${stark ? "bg-[#22c55e]/[0.07]" : ""}`}>
+                    <td className={`px-5 py-4 text-[14.5px] ${stark ? "font-bold text-fg" : "text-fg/60"}`}>
                       {pos}
                     </td>
-                    <td className={`px-5 py-4 text-[15px] text-right whitespace-nowrap ${stark ? "font-display font-black text-[#4ade80]" : "font-semibold text-white"}`}>
+                    <td className={`px-5 py-4 text-[15px] text-right whitespace-nowrap ${stark ? "font-display font-black text-ok" : "font-semibold text-fg"}`}>
                       {wert}
                     </td>
                   </tr>
@@ -241,9 +241,9 @@ export default function DreissigProzentRegel() {
             </table>
           </div>
 
-          <div className="mt-5 flex items-start gap-3.5 bg-white/[0.03] border border-white/8 rounded-xl p-5" data-reveal>
-            <Info size={18} className="text-[#E11D2F] flex-shrink-0 mt-0.5" />
-            <p className="text-white/55 text-[13.5px] leading-relaxed">
+          <div className="mt-5 flex items-start gap-3.5 bg-surface border border-fg/8 rounded-xl p-5" data-reveal>
+            <Info size={18} className="text-brand flex-shrink-0 mt-0.5" />
+            <p className="text-fg/55 text-[13.5px] leading-relaxed">
               Läge die Kalkulation bei 13.400 Euro, wäre die Grenze überschritten. Dann bekämen Sie
               nur noch den Wiederbeschaffungswert abzüglich des Restwerts ausgezahlt. Wenige hundert
               Euro entscheiden hier über mehrere tausend.
@@ -253,16 +253,16 @@ export default function DreissigProzentRegel() {
       </section>
 
       {/* ============ 03 · BEDINGUNGEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Bedingungen</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Bedingungen</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Drei Punkte müssen erfüllt sein.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Fehlt einer davon, entfällt der Anspruch auf die vollen Reparaturkosten.
           </p>
 
@@ -270,24 +270,24 @@ export default function DreissigProzentRegel() {
             {bedingungen.map(({ icon: Icon, titel, text }, i) => (
               <div
                 key={titel}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center mb-5">
-                  <Icon size={19} className="text-[#E11D2F]" />
+                  <Icon size={19} className="text-brand" />
                 </div>
                 <h3 className="font-display font-bold text-[16.5px] mb-2.5 leading-snug">{titel}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
 
           <div className="mt-6 flex items-start gap-4 bg-gradient-to-r from-[#E11D2F]/10 to-transparent border border-[#E11D2F]/20 rounded-xl p-5 max-w-3xl mx-auto" data-reveal>
-            <AlertTriangle size={22} className="text-[#E11D2F] flex-shrink-0 mt-0.5" />
+            <AlertTriangle size={22} className="text-brand flex-shrink-0 mt-0.5" />
             <div>
-              <p className="text-[14px] font-bold text-white mb-1">Verkaufen Sie das Fahrzeug nicht zu früh</p>
-              <p className="text-[13px] text-white/50 leading-relaxed">
+              <p className="text-[14px] font-bold text-fg mb-1">Verkaufen Sie das Fahrzeug nicht zu früh</p>
+              <p className="text-[13px] text-fg/50 leading-relaxed">
                 Die Sechsmonatsfrist wird von Versicherungen tatsächlich geprüft. Wer vorher
                 verkauft, muss den Differenzbetrag in aller Regel zurückzahlen.
               </p>
@@ -297,18 +297,18 @@ export default function DreissigProzentRegel() {
       </section>
 
       {/* ============ 04 · FAQ ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             Häufige Fragen zur 130-Prozent-Regel.
           </h2>
           <FaqListe faqs={faq} />
 
-          <p className="text-white/30 text-[12.5px] leading-relaxed mt-8 text-center" data-reveal>
+          <p className="text-fg/30 text-[12.5px] leading-relaxed mt-8 text-center" data-reveal>
             Diese Seite erklärt die gängige Praxis und ersetzt keine Rechtsberatung.
             Im Einzelfall entscheidet immer die konkrete Sachlage.
           </p>
@@ -316,9 +316,9 @@ export default function DreissigProzentRegel() {
       </section>
 
       {/* Weiterführend */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-8" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-8" data-reveal>
             Passend dazu
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
@@ -330,10 +330,10 @@ export default function DreissigProzentRegel() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-[#E11D2F] transition-colors">{l.label}</p>
-                <p className="text-white/40 text-[12.5px]">{l.sub}</p>
+                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-brand transition-colors">{l.label}</p>
+                <p className="text-fg/40 text-[12.5px]">{l.sub}</p>
               </Link>
             ))}
           </div>
@@ -341,20 +341,20 @@ export default function DreissigProzentRegel() {
       </section>
 
       {/* CTA */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4">
             Liegt Ihr Fall an der Grenze?
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Dann kommt es auf jeden Euro in der Kalkulation an. Wir rechnen es für Sie durch,
             bei unverschuldetem Unfall in der Regel kostenlos.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -363,7 +363,7 @@ export default function DreissigProzentRegel() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               Kostenlos beraten lassen

@@ -50,7 +50,7 @@ const articles = [
 
 export default function BlogIndex() {
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <NavbarNeu />
       <JsonLd data={breadcrumbLd([{ name: "Ratgeber", path: "/blog" }])} />
       <div className="pt-16" />
@@ -58,15 +58,15 @@ export default function BlogIndex() {
       {/* Header */}
       <section className="px-5 pt-20 pb-14">
         <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-[#E11D2F]/10 border border-[#E11D2F]/30 text-[#E11D2F] text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-[#E11D2F]/10 border border-[#E11D2F]/30 text-brand text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
             <BookOpen size={12} />
             Ratgeber von Kfz Gutachten Prenzl
           </div>
-          <h1 className="font-display font-black text-4xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
+          <h1 className="font-display font-black text-4xl md:text-5xl text-fg uppercase tracking-tight leading-tight mb-5">
             Ratgeber & <br />
-            <span className="text-[#E11D2F]">Tipps nach dem Unfall</span>
+            <span className="text-brand">Tipps nach dem Unfall</span>
           </h1>
-          <p className="text-white/55 text-[16px] leading-relaxed max-w-xl mx-auto">
+          <p className="text-fg/55 text-[16px] leading-relaxed max-w-xl mx-auto">
             Als TÜV-zertifizierter Kfz Sachverständiger erkläre ich, welche Rechte Sie haben
             und wie Sie Ihren Schadensersatz vollständig durchsetzen.
           </p>
@@ -80,24 +80,24 @@ export default function BlogIndex() {
             <Link
               key={a.href}
               href={a.href}
-              className="block p-6 rounded-2xl border border-white/8 bg-white/3 hover:border-white/20 hover:bg-white/6 transition-all group"
+              className="block p-6 rounded-2xl border border-fg/8 bg-surface hover:border-fg/20 hover:bg-surface transition-all group"
             >
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-[11px] font-bold uppercase tracking-widest text-[#E11D2F] bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
+                <span className="text-[11px] font-bold uppercase tracking-widest text-brand bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
                   {a.category}
                 </span>
-                <span className="flex items-center gap-1 text-white/30 text-[12px]">
+                <span className="flex items-center gap-1 text-fg/30 text-[12px]">
                   <Clock size={11} />
                   {a.readTime} Lesezeit
                 </span>
               </div>
-              <h2 className="font-display font-black text-xl text-white uppercase tracking-tight mb-2 group-hover:text-[#E11D2F] transition-colors">
+              <h2 className="font-display font-black text-xl text-fg uppercase tracking-tight mb-2 group-hover:text-brand transition-colors">
                 {a.title}
               </h2>
-              <p className="text-white/50 text-[14px] leading-relaxed mb-4">
+              <p className="text-fg/50 text-[14px] leading-relaxed mb-4">
                 {a.description}
               </p>
-              <div className="flex items-center gap-1.5 text-[#E11D2F] text-[13px] font-semibold">
+              <div className="flex items-center gap-1.5 text-brand text-[13px] font-semibold">
                 Artikel lesen <ArrowRight size={14} />
               </div>
             </Link>
@@ -106,10 +106,10 @@ export default function BlogIndex() {
       </section>
 
       {/* Einordnung, gibt der Übersichtsseite eigenen Inhalt statt nur Anrisstexte */}
-      <section className="bg-[#050507] px-5 py-16 border-t border-white/6">
-        <div className="max-w-3xl mx-auto text-white/55 text-[15px] leading-relaxed space-y-8">
+      <section className="bg-page px-5 py-16 border-t border-fg/6">
+        <div className="max-w-3xl mx-auto text-fg/55 text-[15px] leading-relaxed space-y-8">
           <div>
-            <h2 className="font-display font-black text-2xl md:text-3xl text-white uppercase mb-4">
+            <h2 className="font-display font-black text-2xl md:text-3xl text-fg uppercase mb-4">
               Warum dieser Ratgeber existiert
             </h2>
             <p className="mb-4">
@@ -127,7 +127,7 @@ export default function BlogIndex() {
           </div>
 
           <div>
-            <h2 className="font-display font-black text-2xl md:text-3xl text-white uppercase mb-4">
+            <h2 className="font-display font-black text-2xl md:text-3xl text-fg uppercase mb-4">
               Die vier Posten, die am häufigsten fehlen
             </h2>
             <p className="mb-4">
@@ -142,9 +142,9 @@ export default function BlogIndex() {
                 ["Nebenkosten", "Abschleppen, An- und Abmeldung, Standgebühren, Auslagenpauschale. Kleine Beträge, die sich summieren."],
               ].map(([t, d]) => (
                 <li key={t} className="flex gap-3">
-                  <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] mt-2.5" />
+                  <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] on-dark mt-2.5" />
                   <span>
-                    <strong className="text-white">{t}</strong>
+                    <strong className="text-fg">{t}</strong>
                     <br />
                     {d}
                   </span>
@@ -154,7 +154,7 @@ export default function BlogIndex() {
           </div>
 
           <div>
-            <h2 className="font-display font-black text-2xl md:text-3xl text-white uppercase mb-4">
+            <h2 className="font-display font-black text-2xl md:text-3xl text-fg uppercase mb-4">
               Wenn Sie gerade wenig Zeit haben
             </h2>
             <p>
@@ -170,17 +170,17 @@ export default function BlogIndex() {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#E11D2F] px-5 py-14 text-center">
+      <section className="bg-[#E11D2F] on-dark px-5 py-14 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-3">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-3">
             Unfall gehabt?
           </h2>
-          <p className="text-white/80 text-[15px] mb-8">
+          <p className="text-fg/80 text-[15px] mb-8">
             Rufen Sie mich an, ich erkläre Ihnen in wenigen Minuten, was jetzt zu tun ist.
           </p>
           <a
             href="tel:+4915560003661"
-            className="inline-flex items-center justify-center gap-2.5 bg-white text-[#E11D2F] font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
+            className="inline-flex items-center justify-center gap-2.5 bg-white on-light text-brand font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
           >
             0155 60003661
           </a>

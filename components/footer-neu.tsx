@@ -84,31 +84,31 @@ const nav = [
 
 export default function FooterNeu() {
   return (
-    <footer className="border-t border-white/6 bg-[#050507] pt-14 pb-8 px-5">
+    <footer className="border-t border-fg/6 bg-page pt-14 pb-8 px-5">
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-4 gap-10 mb-12">
           <div>
             <div className="mb-5">
               <Image
-                src="/logos/logo-full.png"
+                src="/logos/logo-full-dark.png"
                 alt="Kfz Gutachten Prenzl – Kfz Sachverständiger"
                 width={473}
                 height={118}
                 className="h-12 w-auto object-contain"
               />
             </div>
-            <p className="text-[15px] text-white/60 leading-relaxed max-w-xs mb-5">
+            <p className="text-[15px] text-fg/60 leading-relaxed max-w-xs mb-5">
               Ihr unabhängiger TÜV-zertifizierter Kfz Sachverständiger in Berlin Prenzlauer Berg.
               Schnell, seriös und auf Ihrer Seite.
             </p>
           </div>
 
           <div>
-            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-white/60 mb-4">Leistungen</h3>
+            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-fg/60 mb-4">Leistungen</h3>
             <ul className="space-y-3">
               {leistungen.map(({ href, label }) => (
                 <li key={href}>
-                  <Link href={href} className="text-[15px] text-white/60 hover:text-white transition-colors">
+                  <Link href={href} className="text-[15px] text-fg/60 hover:text-fg transition-colors">
                     {label}
                   </Link>
                 </li>
@@ -117,11 +117,11 @@ export default function FooterNeu() {
           </div>
 
           <div>
-            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-white/60 mb-4">Navigation</h3>
+            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-fg/60 mb-4">Navigation</h3>
             <ul className="space-y-3">
               {nav.map(({ href, label }) => (
                 <li key={href}>
-                  <Link href={href} className="text-[15px] text-white/60 hover:text-white transition-colors">
+                  <Link href={href} className="text-[15px] text-fg/60 hover:text-fg transition-colors">
                     {label}
                   </Link>
                 </li>
@@ -130,25 +130,25 @@ export default function FooterNeu() {
           </div>
 
           <div>
-            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-white/60 mb-4">Kontakt</h3>
+            <h3 className="text-[12px] font-semibold uppercase tracking-widest text-fg/60 mb-4">Kontakt</h3>
             <ul className="space-y-3">
               <li>
-                <a href={PHONE_HREF} className="flex items-center gap-2 text-[15px] text-white/60 hover:text-white transition-colors">
-                  <Phone size={13} className="text-[#E11D2F]" />
+                <a href={PHONE_HREF} className="flex items-center gap-2 text-[15px] text-fg/60 hover:text-fg transition-colors">
+                  <Phone size={13} className="text-brand" />
                   {PHONE_DISPLAY}
                 </a>
               </li>
               <li>
-                <a href="mailto:info@gutachtenprenzl.de" className="flex items-center gap-2 text-[15px] text-white/60 hover:text-white transition-colors">
-                  <Mail size={13} className="text-[#E11D2F]" />
+                <a href="mailto:info@gutachtenprenzl.de" className="flex items-center gap-2 text-[15px] text-fg/60 hover:text-fg transition-colors">
+                  <Mail size={13} className="text-brand" />
                   info@gutachtenprenzl.de
                 </a>
               </li>
               <li>
-                <span className="flex items-start gap-2 text-[15px] text-white/60">
-                  <MapPin size={13} className="text-[#E11D2F] mt-1 flex-shrink-0" />
+                <span className="flex items-start gap-2 text-[15px] text-fg/60">
+                  <MapPin size={13} className="text-brand mt-1 flex-shrink-0" />
                   <span>Prenzlauer Allee 88<br />
-                  <span className="text-[13px] text-white/55">10405 Berlin, Deutschland</span></span>
+                  <span className="text-[13px] text-fg/55">10405 Berlin, Deutschland</span></span>
                 </span>
               </li>
               <li>
@@ -156,11 +156,11 @@ export default function FooterNeu() {
                   href={SCHONEWEIDE_MAP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-2 text-[15px] text-white/60 hover:text-white transition-colors"
+                  className="flex items-start gap-2 text-[15px] text-fg/60 hover:text-fg transition-colors"
                 >
-                  <MapPin size={13} className="text-[#E11D2F] mt-1 flex-shrink-0" />
+                  <MapPin size={13} className="text-brand mt-1 flex-shrink-0" />
                   <span>{SCHONEWEIDE_STRASSE}<br />
-                  <span className="text-[13px] text-white/55">{SCHONEWEIDE_ORT} · Büro Schöneweide</span></span>
+                  <span className="text-[13px] text-fg/55">{SCHONEWEIDE_ORT} · Büro Schöneweide</span></span>
                 </a>
               </li>
               <li className="pt-1">
@@ -171,7 +171,7 @@ export default function FooterNeu() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-white/60 hover:text-white transition-colors"
+                      className="text-fg/60 hover:text-fg transition-colors"
                     >
                       {s.name}
                     </a>
@@ -182,14 +182,14 @@ export default function FooterNeu() {
           </div>
         </div>
 
-        <div className="pb-6 border-t border-white/6 pt-10">
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-white/55 mb-5">
+        <div className="pb-6 border-t border-fg/6 pt-10">
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-fg/55 mb-5">
             Kfz Sachverständiger in allen Berliner Bezirken
           </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2.5">
             {bezirke.map((b) => (
               <li key={b.href}>
-                <Link href={b.href} className="text-[13px] text-white/60 hover:text-white transition-colors">
+                <Link href={b.href} className="text-[13px] text-fg/60 hover:text-fg transition-colors">
                   {b.name}
                 </Link>
               </li>
@@ -197,14 +197,14 @@ export default function FooterNeu() {
           </ul>
         </div>
 
-        <div className="pb-6 border-t border-white/6 pt-10">
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-white/55 mb-5">
+        <div className="pb-6 border-t border-fg/6 pt-10">
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-fg/55 mb-5">
             Ihre Rechte nach dem Unfall
           </p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2.5">
             {themen.map((t) => (
               <li key={t.href}>
-                <Link href={t.href} className="text-[13px] text-white/60 hover:text-white transition-colors">
+                <Link href={t.href} className="text-[13px] text-fg/60 hover:text-fg transition-colors">
                   {t.name}
                 </Link>
               </li>
@@ -212,16 +212,16 @@ export default function FooterNeu() {
           </ul>
         </div>
 
-        <p className="text-[12px] leading-relaxed text-white/60 pb-6">
+        <p className="text-[12px] leading-relaxed text-fg/60 pb-6">
           Hinweis zu den Kosten: Bei unverschuldetem Unfall übernimmt in der Regel die Haftpflichtversicherung des Unfallverursachers das Gutachterhonorar, sofern dieser voll haftet. Bei Mithaftung, gekürztem Honorar oder ausbleibender Zahlung kann ein Restbetrag beim Auftraggeber verbleiben. Bei Bagatellschäden und selbstverschuldeten Schäden trägt der Auftraggeber das Honorar. Die Informationen auf dieser Website ersetzen keine Rechtsberatung.
         </p>
 
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-6 border-t border-white/6">
-          <p className="text-[14px] text-white/55">© 2026 Kfz Gutachten Prenzl. Alle Rechte vorbehalten.</p>
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 pt-6 border-t border-fg/6">
+          <p className="text-[14px] text-fg/55">© 2026 Kfz Gutachten Prenzl. Alle Rechte vorbehalten.</p>
           <div className="flex gap-5">
-            <a href="/impressum" className="text-[14px] text-white/55 hover:text-white transition-colors">Impressum</a>
-            <a href="/datenschutz" className="text-[14px] text-white/55 hover:text-white transition-colors">Datenschutz</a>
-            <CookieSettingsLink className="text-[14px] text-white/55 hover:text-white transition-colors" />
+            <a href="/impressum" className="text-[14px] text-fg/55 hover:text-fg transition-colors">Impressum</a>
+            <a href="/datenschutz" className="text-[14px] text-fg/55 hover:text-fg transition-colors">Datenschutz</a>
+            <CookieSettingsLink className="text-[14px] text-fg/55 hover:text-fg transition-colors" />
           </div>
         </div>
       </div>

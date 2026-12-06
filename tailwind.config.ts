@@ -10,6 +10,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        fg: "rgb(var(--fg) / calc(<alpha-value> * var(--fg-boost)))",
+        ink: "rgb(27 29 36 / <alpha-value>)",
+        page: "rgb(var(--page) / <alpha-value>)",
+        surface: "rgb(var(--surface) / <alpha-value>)",
+        brand: "rgb(var(--brand-text) / <alpha-value>)",
+        ok: "rgb(var(--ok-text) / <alpha-value>)",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

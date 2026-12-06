@@ -19,15 +19,15 @@ export default function ConsentMap({ src, title, className = "" }: { src: string
     );
   }
   return (
-    <div className={`flex flex-col items-center justify-center gap-3 bg-[#0b0b10] p-6 text-center ${className}`}>
-      <p className="max-w-md text-[13px] leading-relaxed text-white/55">
+    <div className={`flex flex-col items-center justify-center gap-3 bg-secondary p-6 text-center ${className}`}>
+      <p className="max-w-md text-[13px] leading-relaxed text-fg/55">
         Prenzlauer Allee 88, 10405 Berlin. Mit dem Laden der Karte werden Daten, darunter Ihre IP-Adresse, an Google
         übertragen. Mehr in der{" "}
         <a href="/datenschutz" className="underline">Datenschutzerklärung</a>.
       </p>
       <button
         onClick={() => setOn(true)}
-        className="rounded-xl bg-[#E11D2F] px-5 py-2.5 text-[13px] font-bold text-white hover:bg-[#B91C1C]"
+        className="rounded-xl bg-[#E11D2F] on-dark px-5 py-2.5 text-[13px] font-bold text-fg hover:bg-[#B91C1C]"
       >
         Karte laden
       </button>

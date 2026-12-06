@@ -87,7 +87,7 @@ const faqs = [
 
 export default function WertminderungNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([
@@ -124,16 +124,16 @@ export default function WertminderungNeu() {
       />
 
       {/* ============ 01 · DIE ZWEI ARTEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Zwei Arten</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Zwei Arten</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Zwei Arten von Wertverlust.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Beide sind erstattungsfähig, treten aber in ganz unterschiedlichen Fällen auf.
           </p>
 
@@ -141,19 +141,19 @@ export default function WertminderungNeu() {
             {arten.map(({ num, icon: Icon, title, text, beispiel }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                    <Icon size={19} className="text-brand" />
                   </div>
-                  <span className="font-display font-black text-[#E11D2F]/30 text-[24px]">{num}</span>
+                  <span className="font-display font-black text-brand/30 text-[24px]">{num}</span>
                 </div>
                 <h3 className="font-display font-bold text-[19px] mb-3">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
-                <p className="text-[12.5px] font-semibold text-white/45 bg-white/[0.05] border border-white/10 rounded-lg px-3.5 py-2.5">
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
+                <p className="text-[12.5px] font-semibold text-fg/45 bg-surface border border-fg/10 rounded-lg px-3.5 py-2.5">
                   {beispiel}
                 </p>
               </div>
@@ -163,16 +163,16 @@ export default function WertminderungNeu() {
       </section>
 
       {/* ============ 02 · FAKTOREN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Einflussfaktoren</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Einflussfaktoren</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4" data-reveal>
             Wovon die Höhe abhängt.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Eine pauschale Zahl gibt es nicht. Vier Faktoren bestimmen, wie hoch Ihr Anspruch ausfällt.
           </p>
 
@@ -180,16 +180,16 @@ export default function WertminderungNeu() {
             {faktoren.map(({ icon: Icon, title, text }, i) => (
               <div
                 key={title}
-                className="flex gap-4 bg-white/[0.03] border border-white/8 rounded-xl p-6"
+                className="flex gap-4 bg-surface border border-fg/8 rounded-xl p-6"
                 data-reveal
                 style={{ transitionDelay: `${(i % 2) * 80}ms` }}
               >
                 <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center flex-shrink-0">
-                  <Icon size={18} className="text-[#E11D2F]" />
+                  <Icon size={18} className="text-brand" />
                 </div>
                 <div>
                   <h3 className="font-display font-bold text-[16px] mb-2">{title}</h3>
-                  <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                  <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
                 </div>
               </div>
             ))}
@@ -198,11 +198,11 @@ export default function WertminderungNeu() {
       </section>
 
       {/* ============ 03 · DURCHSETZEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Durchsetzung</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Durchsetzung</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             So bekommen Sie das Geld auch.
@@ -212,23 +212,23 @@ export default function WertminderungNeu() {
             {durchsetzen.map((v, i) => (
               <li
                 key={v}
-                className="flex items-start gap-3.5 bg-white/[0.03] border border-white/8 rounded-lg p-4"
+                className="flex items-start gap-3.5 bg-surface border border-fg/8 rounded-lg p-4"
                 data-reveal
                 style={{ transitionDelay: `${i * 50}ms` }}
               >
                 <span className="w-6 h-6 rounded-full bg-[#22c55e]/15 flex items-center justify-center flex-shrink-0 mt-px">
-                  <Check size={13} className="text-[#22c55e] stroke-[3]" />
+                  <Check size={13} className="text-ok stroke-[3]" />
                 </span>
-                <span className="text-[14.5px] text-white/75 leading-snug">{v}</span>
+                <span className="text-[14.5px] text-fg/75 leading-snug">{v}</span>
               </li>
             ))}
           </ul>
 
           <div className="mt-6 flex items-start gap-4 bg-gradient-to-r from-[#E11D2F]/10 to-transparent border border-[#E11D2F]/20 rounded-xl p-5" data-reveal>
-            <AlertTriangle size={22} className="text-[#E11D2F] flex-shrink-0 mt-0.5" />
+            <AlertTriangle size={22} className="text-brand flex-shrink-0 mt-0.5" />
             <div>
-              <p className="text-[14px] font-bold text-white mb-1">Häufig gestrichen, selten zu Recht</p>
-              <p className="text-[13px] text-white/50 leading-relaxed">
+              <p className="text-[14px] font-bold text-fg mb-1">Häufig gestrichen, selten zu Recht</p>
+              <p className="text-[13px] text-fg/50 leading-relaxed">
                 Die Wertminderung ist der Posten, den Versicherungen am häufigsten kürzen. Wer sie nicht sauber
                 herleitet, verliert sie. Deshalb steht sie bei uns nie als Pauschale im Gutachten.
               </p>
@@ -238,11 +238,11 @@ export default function WertminderungNeu() {
       </section>
 
       {/* ============ 04 · FAQ ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12" data-reveal>
             Häufige Fragen zur Wertminderung.
@@ -252,9 +252,9 @@ export default function WertminderungNeu() {
       </section>
 
       {/* ============ WEITERE LEISTUNGEN ============ */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-8" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-8" data-reveal>
             Ebenfalls für Sie
           </p>
           <div className="grid sm:grid-cols-3 gap-3" data-reveal>
@@ -266,10 +266,10 @@ export default function WertminderungNeu() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-[#E11D2F] transition-colors">{l.label}</p>
-                <p className="text-white/40 text-[12.5px]">{l.sub}</p>
+                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-brand transition-colors">{l.label}</p>
+                <p className="text-fg/40 text-[12.5px]">{l.sub}</p>
               </Link>
             ))}
           </div>
@@ -277,20 +277,20 @@ export default function WertminderungNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4">
             Lassen Sie Ihren Anspruch prüfen.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Ein kurzer Anruf genügt, damit wir einschätzen können, ob und in welcher Höhe Ihnen eine
             Wertminderung zusteht.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -299,7 +299,7 @@ export default function WertminderungNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               Kostenlos beraten lassen

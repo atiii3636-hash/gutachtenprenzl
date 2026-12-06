@@ -87,7 +87,7 @@ const links = [
 
 export default function Page() {
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <NavbarNeu />
       <div className="pt-16" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
@@ -95,34 +95,34 @@ export default function Page() {
 
       <section className="px-5 pt-16 pb-12">
         <div className="max-w-2xl mx-auto">
-          <Link href="/blog" className="inline-flex items-center gap-1.5 text-white/40 hover:text-white text-[13px] transition-colors mb-8">
+          <Link href="/blog" className="inline-flex items-center gap-1.5 text-fg/40 hover:text-fg text-[13px] transition-colors mb-8">
             <ArrowLeft size={14} />
             Zurück zum Ratgeber
           </Link>
           <div className="flex items-center gap-3 mb-4">
-            <span className="text-[11px] font-bold uppercase tracking-widest text-[#E11D2F] bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
+            <span className="text-[11px] font-bold uppercase tracking-widest text-brand bg-[#E11D2F]/10 px-2.5 py-1 rounded-full">
               Technik
             </span>
-            <span className="flex items-center gap-1 text-white/30 text-[12px]">
+            <span className="flex items-center gap-1 text-fg/30 text-[12px]">
               <Clock size={11} />
               4 Min. Lesezeit
             </span>
           </div>
-          <h1 className="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
+          <h1 className="font-display font-black text-3xl md:text-5xl text-fg uppercase tracking-tight leading-tight mb-5">
             Achsvermessung <br />
-            <span className="text-[#E11D2F]">nach dem Unfall</span>
+            <span className="text-brand">nach dem Unfall</span>
           </h1>
-          <p className="text-white/55 text-[16px] leading-relaxed">Ein Kratzer an der Tür, eine beschädigte Radlaufverbreiterung, ein Reifen mit Schleifspur. Von außen wirkt das harmlos. Ob an der Achse etwas verzogen ist, sieht man erst, wenn gemessen wird.</p>
+          <p className="text-fg/55 text-[16px] leading-relaxed">Ein Kratzer an der Tür, eine beschädigte Radlaufverbreiterung, ein Reifen mit Schleifspur. Von außen wirkt das harmlos. Ob an der Achse etwas verzogen ist, sieht man erst, wenn gemessen wird.</p>
           <ArticleByline modified={articleJsonLd.dateModified} />
         </div>
       </section>
 
-      <section className="bg-[#050507] px-5 py-14">
+      <section className="bg-page px-5 py-14">
         <div className="max-w-2xl mx-auto">
-          <div className="mb-10 space-y-8 text-white/55 text-[15px] leading-relaxed">
+          <div className="mb-10 space-y-8 text-fg/55 text-[15px] leading-relaxed">
             {sections.map((s) => (
               <div key={s.h}>
-                <h2 className="font-display font-black text-2xl text-white uppercase mb-4">{s.h}</h2>
+                <h2 className="font-display font-black text-2xl text-fg uppercase mb-4">{s.h}</h2>
                 {s.p.map((t, i) => (
                   <p key={i} className="mb-4 last:mb-0">{t}</p>
                 ))}
@@ -130,19 +130,19 @@ export default function Page() {
             ))}
           </div>
 
-          <div className="p-6 rounded-2xl border border-white/10 bg-white/[0.03] mb-10">
-            <p className="text-[11px] font-bold uppercase tracking-widest text-[#E11D2F] mb-2">Aus der Praxis</p>
-            <p className="text-white/70 text-[14px] leading-relaxed mb-3">Tesla Model Y, hinten rechts angefahren: außen Kratzer, in der Messung eine beschädigte Achsgeometrie. Reparaturkosten 6.040,34 Euro netto, dazu 486 Euro merkantiler Minderwert.</p>
-            <Link href="/faelle/achsschaden-tesla-model-y-mitte" className="text-[#E11D2F] text-[14px] font-semibold hover:underline">
+          <div className="p-6 rounded-2xl border border-fg/10 bg-surface mb-10">
+            <p className="text-[11px] font-bold uppercase tracking-widest text-brand mb-2">Aus der Praxis</p>
+            <p className="text-fg/70 text-[14px] leading-relaxed mb-3">Tesla Model Y, hinten rechts angefahren: außen Kratzer, in der Messung eine beschädigte Achsgeometrie. Reparaturkosten 6.040,34 Euro netto, dazu 486 Euro merkantiler Minderwert.</p>
+            <Link href="/faelle/achsschaden-tesla-model-y-mitte" className="text-brand text-[14px] font-semibold hover:underline">
               Den Fall mit Bauteilliste und Zahlen lesen
             </Link>
           </div>
 
-          <div className="pt-6 border-t border-white/8">
-            <h3 className="font-semibold text-white text-[14px] mb-4">Weiterführende Artikel</h3>
+          <div className="pt-6 border-t border-fg/8">
+            <h3 className="font-semibold text-fg text-[14px] mb-4">Weiterführende Artikel</h3>
             <div className="space-y-2">
               {links.map((l) => (
-                <Link key={l.href} href={l.href} className="flex items-center gap-2 text-[#E11D2F] text-[14px] hover:underline">
+                <Link key={l.href} href={l.href} className="flex items-center gap-2 text-brand text-[14px] hover:underline">
                   <ArrowLeft size={14} className="rotate-180" />
                   {l.label}
                 </Link>
@@ -152,13 +152,13 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-[#E11D2F] px-5 py-14 text-center">
+      <section className="bg-[#E11D2F] on-dark px-5 py-14 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-3">Anstoß am Rad?</h2>
-          <p className="text-white/80 text-[15px] mb-8">Ich komme zu Ihrem Fahrzeug, messe nach und sage Ihnen vor der Reparatur, was wirklich beschädigt ist.</p>
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-3">Anstoß am Rad?</h2>
+          <p className="text-fg/80 text-[15px] mb-8">Ich komme zu Ihrem Fahrzeug, messe nach und sage Ihnen vor der Reparatur, was wirklich beschädigt ist.</p>
           <a
             href="tel:+4915560003661"
-            className="inline-flex items-center justify-center gap-2.5 bg-white text-[#E11D2F] font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
+            className="inline-flex items-center justify-center gap-2.5 bg-white on-light text-brand font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all"
           >
             <Phone size={18} />
             0155 60003661

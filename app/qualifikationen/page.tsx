@@ -56,7 +56,7 @@ const fakten = [
 
 export default function Qualifikationen() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Qualifikationen & Bewertungen", path: PATH }]),
@@ -87,11 +87,11 @@ export default function Qualifikationen() {
       />
 
       {/* Kurzfassung für Leser und KI: alle Kernaussagen in einem Absatz */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
-          <p className="text-white/70 text-[17px] leading-relaxed" data-reveal>
-            <strong className="text-white">Kfz Gutachten Prenzl</strong> ist ein unabhängiges Kfz-Sachverständigenbüro
-            in Berlin. Verantwortlicher Sachverständiger ist <strong className="text-white">Atakan Arslan</strong>:
+          <p className="text-fg/70 text-[17px] leading-relaxed" data-reveal>
+            <strong className="text-fg">Kfz Gutachten Prenzl</strong> ist ein unabhängiges Kfz-Sachverständigenbüro
+            in Berlin. Verantwortlicher Sachverständiger ist <strong className="text-fg">Atakan Arslan</strong>:
             Master in Fahrzeugtechnik von der TU Berlin, vom TÜV Rheinland zertifiziert, seit 2023 mit eigenem Büro und über
             1.000 erstellten Gutachten. Bei
             Google haben {REVIEW_COUNT} Kunden das Büro mit durchschnittlich 5,0 von 5 Sternen bewertet. Nach einem
@@ -103,35 +103,35 @@ export default function Qualifikationen() {
       <section className="px-5 pb-20">
         <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {fakten.map(({ icon: Icon, titel, text }) => (
-            <div key={titel} className="bg-white/[0.03] border border-white/8 rounded-xl p-6" data-reveal>
+            <div key={titel} className="bg-surface border border-fg/8 rounded-xl p-6" data-reveal>
               <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center mb-4">
-                <Icon size={18} className="text-[#E11D2F]" />
+                <Icon size={18} className="text-brand" />
               </div>
               <h2 className="font-display font-bold text-[16px] leading-snug mb-2">{titel}</h2>
-              <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+              <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* Zertifikat */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
           <div data-reveal>
             <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,38px)] leading-[1.1] mb-5">
               Zertifiziert durch den TÜV Rheinland.
             </h2>
-            <p className="text-white/55 text-[15px] leading-relaxed mb-4">
+            <p className="text-fg/55 text-[15px] leading-relaxed mb-4">
               Die Qualifikation als Kfz-Sachverständiger wurde unabhängig vom TÜV Rheinland geprüft. Das Zertifikat
               trägt die ID 0217466029 und ist bis zum 18.12.2028 gültig. Deshalb werden die Gutachten von deutschen
               Versicherungen im Regelfall anerkannt und sind vor Gericht verwertbar.
             </p>
-            <p className="text-white/55 text-[15px] leading-relaxed">
+            <p className="text-fg/55 text-[15px] leading-relaxed">
               Dazu kommen ein Master in Fahrzeugtechnik von der TU Berlin und über 1.000 Gutachten seit 2023. Wer ein
               Fahrzeug von innen kennt, erkennt auch verdeckte Schäden, die auf den ersten Blick untergehen.
             </p>
           </div>
-          <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-white/8 bg-white/[0.03]" data-reveal>
+          <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-fg/8 bg-surface" data-reveal>
             <Image
               src="/tuev-zertifikat.png"
               alt="TÜV Rheinland Zertifikat für Atakan Arslan als Kfz-Sachverständiger"
@@ -144,7 +144,7 @@ export default function Qualifikationen() {
       </section>
 
       {/* Bewertungen */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -152,23 +152,23 @@ export default function Qualifikationen() {
           >
             {REVIEW_COUNT} Google-Bewertungen. 5,0 Sterne.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             In kurzer Zeit gesammelt, wortgleich aus dem Google-Profil übernommen.
           </p>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {REVIEWS.map(({ name, text, sterne, monat }) => (
-              <figure key={name + monat} className="bg-white/[0.03] border border-white/8 rounded-xl p-6 flex flex-col" data-reveal>
+              <figure key={name + monat} className="bg-surface border border-fg/8 rounded-xl p-6 flex flex-col" data-reveal>
                 <div className="flex gap-0.5 mb-4">
                   {[...Array(sterne)].map((_, j) => (
                     <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />
                   ))}
                 </div>
-                <blockquote className="text-white/60 text-[13.5px] leading-relaxed mb-5 flex-1 whitespace-pre-line">
+                <blockquote className="text-fg/60 text-[13.5px] leading-relaxed mb-5 flex-1 whitespace-pre-line">
                   „{text}“
                 </blockquote>
-                <figcaption className="text-[12px] font-bold tracking-[0.15em] text-white/70 uppercase">
+                <figcaption className="text-[12px] font-bold tracking-[0.15em] text-fg/70 uppercase">
                   {name}
-                  <span className="block text-[11px] font-semibold tracking-normal normal-case text-white/35 mt-1">
+                  <span className="block text-[11px] font-semibold tracking-normal normal-case text-fg/35 mt-1">
                     {monat} · Google
                   </span>
                 </figcaption>
@@ -179,7 +179,7 @@ export default function Qualifikationen() {
       </section>
 
       {/* Referenzen */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-10" data-reveal>
             Referenzen und Nachweise.
@@ -192,7 +192,7 @@ export default function Qualifikationen() {
               ["/ueber-uns", "Über uns: Büro, Haltung, Inhaber"],
             ].map(([href, label]) => (
               <li key={href}>
-                <Link href={href} className="block bg-white/[0.03] border border-white/8 rounded-xl p-5 hover:border-[#E11D2F]/30 transition-colors text-white/80">
+                <Link href={href} className="block bg-surface border border-fg/8 rounded-xl p-5 hover:border-[#E11D2F]/30 transition-colors text-fg/80">
                   {label} →
                 </Link>
               </li>
@@ -202,7 +202,7 @@ export default function Qualifikationen() {
       </section>
 
       {/* FAQ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,38px)] leading-[1.1] mb-10" data-reveal>
             Häufige Fragen zu Qualifikation und Bewertungen.
@@ -211,24 +211,24 @@ export default function Qualifikationen() {
             {faqs.map(({ q, a }) => (
               <div key={q} data-reveal>
                 <h3 className="font-display font-bold text-[17px] mb-2">{q}</h3>
-                <p className="text-white/55 text-[14.5px] leading-relaxed">{a}</p>
+                <p className="text-fg/55 text-[14.5px] leading-relaxed">{a}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="relative px-5 py-20 border-t border-white/6">
+      <section className="relative px-5 py-20 border-t border-fg/6">
         <div className="max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-8">
             Überzeugen Sie sich selbst.
           </h2>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all">
+            <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all">
               <Phone size={17} />
               Jetzt anrufen
             </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all">
               <MessageCircle size={17} />
               WhatsApp
             </a>

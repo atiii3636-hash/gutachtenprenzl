@@ -8,9 +8,9 @@ import Link from "next/link";
 export default function ArticleByline({ modified }: { modified: string }) {
   const [y, m, d] = modified.split("-");
   return (
-    <div className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 text-white/60 text-[13px]">
+    <div className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 text-fg/60 text-[13px]">
       <span>Von</span>
-      <Link href="/ueber-uns" className="text-white/85 hover:text-white transition-colors font-semibold">
+      <Link href="/ueber-uns" className="text-fg/85 hover:text-fg transition-colors font-semibold">
         Atakan Arslan
       </Link>
       <span>· Kfz-Sachverständiger in Berlin · Stand:</span>

@@ -33,8 +33,8 @@ export default function FaqNeu() {
             onClick={() => { setKat(k); setOpen(null); }}
             className={`px-4 py-2 rounded-lg text-[12px] font-bold tracking-widest transition-all ${
               kat === k
-                ? "bg-[#E11D2F] text-white"
-                : "bg-white/[0.04] border border-white/10 text-white/50 hover:text-white hover:border-white/25"
+                ? "bg-[#E11D2F] on-dark text-fg"
+                : "bg-surface border border-fg/10 text-fg/50 hover:text-fg hover:border-fg/25"
             }`}
           >
             {k}
@@ -46,8 +46,8 @@ export default function FaqNeu() {
         {sichtbar.map((faq) => (
           <div
             key={faq.i}
-            className={`border rounded-lg transition-all duration-200 overflow-hidden bg-white/[0.03] ${
-              open === faq.i ? "border-[#E11D2F]/40" : "border-white/8 hover:border-white/20"
+            className={`border rounded-lg transition-all duration-200 overflow-hidden bg-surface ${
+              open === faq.i ? "border-[#E11D2F]/40" : "border-fg/8 hover:border-fg/20"
             }`}
           >
             <button
@@ -56,16 +56,16 @@ export default function FaqNeu() {
               className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
             >
               <span className="flex items-center gap-4 min-w-0">
-                <span className="hidden sm:inline text-[10px] font-bold tracking-[0.2em] text-[#E11D2F]/70 flex-shrink-0">
+                <span className="hidden sm:inline text-[10px] font-bold tracking-[0.2em] text-brand/70 flex-shrink-0">
                   {faq.kat}
                 </span>
-                <span className={`text-[15px] font-semibold leading-snug transition-colors ${open === faq.i ? "text-white" : "text-white/75"}`}>
+                <span className={`text-[15px] font-semibold leading-snug transition-colors ${open === faq.i ? "text-fg" : "text-fg/75"}`}>
                   {faq.q}
                 </span>
               </span>
               <span
                 className={`flex-shrink-0 w-7 h-7 rounded-md flex items-center justify-center transition-all ${
-                  open === faq.i ? "bg-[#E11D2F] text-white" : "bg-white/8 text-white/40"
+                  open === faq.i ? "bg-[#E11D2F] on-dark text-fg" : "bg-surface text-fg/40"
                 }`}
               >
                 {open === faq.i ? <Minus size={14} /> : <Plus size={14} />}
@@ -81,7 +81,7 @@ export default function FaqNeu() {
               }`}
             >
               <div className="overflow-hidden">
-                <p className="px-6 pb-5 text-white/50 text-[14px] leading-relaxed">{faq.a}</p>
+                <p className="px-6 pb-5 text-fg/50 text-[14px] leading-relaxed">{faq.a}</p>
               </div>
             </div>
           </div>

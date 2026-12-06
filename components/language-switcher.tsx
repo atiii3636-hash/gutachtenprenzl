@@ -64,19 +64,19 @@ export default function LanguageSwitcher({ className = "" }: { className?: strin
         onClick={() => setOpen(!open)}
         aria-label={`Sprache wählen, aktuell ${lang}`}
         aria-expanded={open}
-        className="flex items-center gap-1.5 h-10 px-2.5 text-[12px] font-semibold uppercase text-white/60 hover:text-white bg-white/[0.06] border border-white/12 rounded-lg transition-colors"
+        className="flex items-center gap-1.5 h-10 px-2.5 text-[12px] font-semibold uppercase text-fg/60 hover:text-fg bg-surface border border-fg/12 rounded-lg transition-colors"
       >
         <Globe size={14} />
         {lang}
       </button>
       {open && (
-        <ul className="absolute right-0 top-12 min-w-[140px] list-none bg-[#0b0b0f] border border-white/10 rounded-lg shadow-xl shadow-black/50 py-1 z-50">
+        <ul className="absolute right-0 top-12 min-w-[140px] list-none bg-page border border-fg/10 rounded-lg shadow-xl shadow-black/50 py-1 z-50">
           {LANGS.map(({ code, label }) => (
             <li key={code}>
               <button
                 onClick={() => choose(code)}
-                className={`w-full text-left px-4 py-2 text-[13.5px] hover:bg-white/8 ${
-                  code === lang ? "text-white font-bold" : "text-white/60"
+                className={`w-full text-left px-4 py-2 text-[13.5px] hover:bg-surface ${
+                  code === lang ? "text-fg font-bold" : "text-fg/60"
                 }`}
               >
                 {label}

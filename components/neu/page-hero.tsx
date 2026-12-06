@@ -40,7 +40,7 @@ export default function PageHero({
       {titleAccent && (
         <>
           {" "}
-          <span className="text-[#E11D2F]">{titleAccent}</span>
+          <span className="text-brand">{titleAccent}</span>
         </>
       )}
     </>
@@ -62,8 +62,8 @@ export default function PageHero({
               quality={70}
             />
           </div>
-          <div className="absolute inset-0 bg-[#050507]/40" />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#050507] via-transparent to-[#050507]" />
+          <div className="absolute inset-0 bg-page/40" />
+          <div className="absolute inset-0 bg-gradient-to-b from-page via-transparent to-page" />
         </div>
       )}
 
@@ -72,8 +72,8 @@ export default function PageHero({
 
       <div className="relative max-w-3xl mx-auto text-center">
         <div className="inline-flex items-center gap-2.5 mb-6 animate-fade-up">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#E11D2F]" />
-          <span className="text-[10px] tracking-[0.2em] sm:text-[11px] sm:tracking-[0.32em] font-bold text-white/55 uppercase">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#E11D2F] on-dark" />
+          <span className="text-[10px] tracking-[0.2em] sm:text-[11px] sm:tracking-[0.32em] font-bold text-fg/55 uppercase">
             {kicker}
           </span>
         </div>
@@ -87,7 +87,7 @@ export default function PageHero({
               {keyword}
             </h1>
             <p
-              className="font-display font-extrabold tracking-tight leading-[1.15] text-[clamp(20px,3.4vw,30px)] text-white/85 mb-5 animate-fade-up"
+              className="font-display font-extrabold tracking-tight leading-[1.15] text-[clamp(20px,3.4vw,30px)] text-fg/85 mb-5 animate-fade-up"
               style={{ animationDelay: "100ms" }}
             >
               {slogan}
@@ -103,7 +103,7 @@ export default function PageHero({
         )}
 
         <p
-          className="text-white/55 text-[16px] md:text-[17px] leading-relaxed max-w-xl mx-auto mb-8 animate-fade-up"
+          className="text-fg/55 text-[16px] md:text-[17px] leading-relaxed max-w-xl mx-auto mb-8 animate-fade-up"
           style={{ animationDelay: "140ms" }}
         >
           {lead}
@@ -115,7 +115,7 @@ export default function PageHero({
         >
           <a
             href={PHONE_HREF}
-            className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.32)] transition-all hover:-translate-y-0.5"
+            className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.32)] transition-all hover:-translate-y-0.5"
           >
             <Phone size={17} />
             {ctaLabel ?? PHONE_DISPLAY}
@@ -124,9 +124,9 @@ export default function PageHero({
             href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2.5 bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+            className="inline-flex items-center justify-center gap-2.5 bg-surface hover:bg-fg/[0.12] border border-fg/15 text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
           >
-            <MessageCircle size={17} className="text-[#25D366]" />
+            <MessageCircle size={17} className="text-ok" />
             WhatsApp
           </a>
         </div>

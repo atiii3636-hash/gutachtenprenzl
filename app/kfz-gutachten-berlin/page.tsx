@@ -155,7 +155,7 @@ const faqs = [
 
 export default function KfzGutachtenBerlin() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Kfz-Gutachten Berlin", path: PATH }]),
@@ -184,27 +184,27 @@ export default function KfzGutachtenBerlin() {
       />
 
       {/* ============ DIREKTANTWORT ============ */}
-      <section className="px-5 py-14 border-t border-white/6">
+      <section className="px-5 py-14 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="rounded-2xl border border-[#22c55e]/25 bg-[#22c55e]/[0.06] p-6 md:p-7" data-reveal>
-            <p className="text-white/80 text-[16px] leading-relaxed">
-              <strong className="text-white">Ein Kfz-Gutachten</strong> ist die unabhängige, schriftliche
+            <p className="text-fg/80 text-[16px] leading-relaxed">
+              <strong className="text-fg">Ein Kfz-Gutachten</strong> ist die unabhängige, schriftliche
               Feststellung eines Fahrzeugschadens durch einen Sachverständigen. Es beziffert nicht nur die
               Reparaturkosten, sondern auch Wertminderung, Nutzungsausfall, Wiederbeschaffungs- und Restwert.
-              Bei einem unverschuldeten Unfall in Berlin kostet es Sie in der Regel <strong className="text-white">0 €</strong>,
+              Bei einem unverschuldeten Unfall in Berlin kostet es Sie in der Regel <strong className="text-fg">0 €</strong>,
               weil die Haftpflichtversicherung des Verursachers dafür aufkommt. Das fertige Gutachten liegt in
-              der Regel <strong className="text-white">innerhalb von 24 Stunden</strong> vor.
+              der Regel <strong className="text-fg">innerhalb von 24 Stunden</strong> vor.
             </p>
           </div>
         </div>
       </section>
 
       {/* ============ 01 · WELCHES GUTACHTEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Die Arten</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Die Arten</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
@@ -212,7 +212,7 @@ export default function KfzGutachtenBerlin() {
           >
             Welches Gutachten brauchen Sie?
           </h2>
-          <p className="text-white/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-12" data-reveal>
+          <p className="text-fg/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-12" data-reveal>
             Nicht jeder Fall verlangt dasselbe Dokument. Wenn Sie unsicher sind, rufen Sie an — wir sagen Ihnen
             in zwei Minuten, was zu Ihrem Fall passt.
           </p>
@@ -222,20 +222,20 @@ export default function KfzGutachtenBerlin() {
               <Link
                 key={name}
                 href={href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-6 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-6 transition-all hover:-translate-y-0.5"
               >
                 <div className="flex items-start gap-4">
                   <span className="flex-shrink-0 w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={18} className="text-[#E11D2F]" />
+                    <Icon size={18} className="text-brand" />
                   </span>
                   <div>
-                    <p className="font-display font-bold text-[17px] mb-2 group-hover:text-[#E11D2F] transition-colors">
+                    <p className="font-display font-bold text-[17px] mb-2 group-hover:text-brand transition-colors">
                       {name}
                     </p>
-                    <p className="text-white/70 text-[13.5px] leading-relaxed mb-2">
-                      <span className="text-white/40">Wann:</span> {wann}
+                    <p className="text-fg/70 text-[13.5px] leading-relaxed mb-2">
+                      <span className="text-fg/40">Wann:</span> {wann}
                     </p>
-                    <p className="text-white/50 text-[13.5px] leading-relaxed">{inhalt}</p>
+                    <p className="text-fg/50 text-[13.5px] leading-relaxed">{inhalt}</p>
                   </div>
                 </div>
               </Link>
@@ -245,11 +245,11 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ 02 · WAS DRIN STEHT ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Der Inhalt</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Der Inhalt</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
@@ -257,7 +257,7 @@ export default function KfzGutachtenBerlin() {
           >
             Was Position für Position drinsteht.
           </h2>
-          <p className="text-white/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-12" data-reveal>
+          <p className="text-fg/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-12" data-reveal>
             Die meisten Geschädigten schauen nur auf die Reparaturkosten. Die Positionen darunter sind oft die
             größere Summe.
           </p>
@@ -266,26 +266,26 @@ export default function KfzGutachtenBerlin() {
             {positionen.map((p) => (
               <div
                 key={p.nr}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 flex gap-5"
+                className="bg-surface border border-fg/8 rounded-xl p-6 flex gap-5"
                 data-reveal
               >
-                <span className="font-display font-black text-[#E11D2F]/60 text-[20px] flex-shrink-0 leading-none pt-0.5">
+                <span className="font-display font-black text-brand/60 text-[20px] flex-shrink-0 leading-none pt-0.5">
                   {p.nr}
                 </span>
                 <div>
                   <p className="font-display font-bold text-[16.5px] mb-1.5">{p.titel}</p>
-                  <p className="text-white/55 text-[14.5px] leading-relaxed">{p.text}</p>
+                  <p className="text-fg/55 text-[14.5px] leading-relaxed">{p.text}</p>
                 </div>
               </div>
             ))}
           </div>
 
           <div className="mt-8 rounded-xl border border-[#E11D2F]/25 bg-[#E11D2F]/[0.06] p-6" data-reveal>
-            <p className="text-white/75 text-[15px] leading-relaxed">
-              <strong className="text-white">Der häufigste Fehler:</strong> sich auf einen Kostenvoranschlag der
+            <p className="text-fg/75 text-[15px] leading-relaxed">
+              <strong className="text-fg">Der häufigste Fehler:</strong> sich auf einen Kostenvoranschlag der
               Werkstatt zu verlassen. Er enthält ausschließlich Position 01. Die Punkte 02 bis 06 fallen damit
               ersatzlos weg — und das sind genau die, die Ihnen zusätzlich zustehen.{" "}
-              <Link href="/kosten-kfz-gutachten-berlin" className="text-[#E11D2F] hover:underline font-semibold">
+              <Link href="/kosten-kfz-gutachten-berlin" className="text-brand hover:underline font-semibold">
                 Mehr zu Kosten und Honorar
               </Link>
             </p>
@@ -294,11 +294,11 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ 03 · ABLAUF ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Ablauf</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Ablauf</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12"
@@ -315,11 +315,11 @@ export default function KfzGutachtenBerlin() {
               "Das Gutachten wird erstellt und liegt in der Regel innerhalb von 24 Stunden vor.",
               "Wir versenden es an Sie, an die gegnerische Versicherung und auf Wunsch an Ihren Anwalt — und rechnen direkt mit der Versicherung ab.",
             ].map((s, i) => (
-              <div key={i} className="flex gap-4 bg-white/[0.03] border border-white/8 rounded-xl p-5">
-                <span className="flex-shrink-0 w-7 h-7 rounded-md bg-[#E11D2F] text-white font-bold text-[13px] flex items-center justify-center">
+              <div key={i} className="flex gap-4 bg-surface border border-fg/8 rounded-xl p-5">
+                <span className="flex-shrink-0 w-7 h-7 rounded-md bg-[#E11D2F] on-dark text-fg font-bold text-[13px] flex items-center justify-center">
                   {i + 1}
                 </span>
-                <p className="text-white/70 text-[14.5px] leading-relaxed">{s}</p>
+                <p className="text-fg/70 text-[14.5px] leading-relaxed">{s}</p>
               </div>
             ))}
           </div>
@@ -327,11 +327,11 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ 04 · WARUM UNABHÄNGIG ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Ihr Recht</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Ihr Recht</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
@@ -347,17 +347,17 @@ export default function KfzGutachtenBerlin() {
               "Ein Prüfbericht der Versicherung ist kein Gutachten. Er entsteht meist ohne Besichtigung am Schreibtisch, auf Basis Ihrer Fotos.",
               "Wir haben keine Rahmenverträge mit Versicherern, keine Werkstattbindung und keine Provisionen. Unser Auftraggeber sind ausschließlich Sie.",
             ].map((t, i) => (
-              <div key={i} className="flex gap-3.5 bg-white/[0.03] border border-white/8 rounded-xl p-5">
-                <Check size={17} className="text-[#22c55e] stroke-[3] flex-shrink-0 mt-0.5" />
-                <p className="text-white/70 text-[14.5px] leading-relaxed">{t}</p>
+              <div key={i} className="flex gap-3.5 bg-surface border border-fg/8 rounded-xl p-5">
+                <Check size={17} className="text-ok stroke-[3] flex-shrink-0 mt-0.5" />
+                <p className="text-fg/70 text-[14.5px] leading-relaxed">{t}</p>
               </div>
             ))}
           </div>
 
-          <p className="text-white/45 text-[14.5px] leading-relaxed mt-7 text-center" data-reveal>
+          <p className="text-fg/45 text-[14.5px] leading-relaxed mt-7 text-center" data-reveal>
             Wer hinter dem Gutachten steht, welche Zertifizierung dahintersteckt und wie wir arbeiten, lesen Sie
             auf der Seite{" "}
-            <Link href="/ueber-uns" className="text-[#E11D2F] hover:underline font-semibold">
+            <Link href="/ueber-uns" className="text-brand hover:underline font-semibold">
               Über uns
             </Link>
             .
@@ -366,11 +366,11 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ 05 · FAQ ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">05</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">05</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-12"
@@ -379,9 +379,9 @@ export default function KfzGutachtenBerlin() {
             Häufige Fragen zum Kfz-Gutachten.
           </h2>
           <FaqListe faqs={faqs} />
-          <p className="text-white/40 text-[14px] text-center mt-8" data-reveal>
+          <p className="text-fg/40 text-[14px] text-center mt-8" data-reveal>
             Alle Fragen und Antworten finden Sie auf unserer{" "}
-            <Link href="/faq" className="text-[#E11D2F] hover:underline font-semibold">
+            <Link href="/faq" className="text-brand hover:underline font-semibold">
               FAQ-Seite
             </Link>
             .
@@ -390,9 +390,9 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ WEITERE LEISTUNGEN ============ */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-8" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-8" data-reveal>
             Ebenfalls für Sie
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3" data-reveal>
@@ -405,12 +405,12 @@ export default function KfzGutachtenBerlin() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-[#E11D2F] transition-colors">
+                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-brand transition-colors">
                   {l.label}
                 </p>
-                <p className="text-white/40 text-[12.5px]">{l.sub}</p>
+                <p className="text-fg/40 text-[12.5px]">{l.sub}</p>
               </Link>
             ))}
           </div>
@@ -418,19 +418,19 @@ export default function KfzGutachtenBerlin() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4">
             Ihr Gutachten in 24 Stunden.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Bei unverschuldetem Unfall in der Regel kostenlos. Ein Anruf reicht, den Rest übernehmen wir.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -439,7 +439,7 @@ export default function KfzGutachtenBerlin() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               Kostenlose Ersteinschätzung

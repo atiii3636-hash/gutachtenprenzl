@@ -29,7 +29,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function FaqSeite() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Häufige Fragen", path: PATH }]),
@@ -60,7 +60,7 @@ export default function FaqSeite() {
               <a
                 key={b.id}
                 href={`#${b.id}`}
-                className="bg-white/[0.04] border border-white/10 hover:border-[#E11D2F]/50 hover:text-white text-white/60 text-[13px] font-semibold px-4 py-2 rounded-full transition-colors"
+                className="bg-surface border border-fg/10 hover:border-[#E11D2F]/50 hover:text-fg text-fg/60 text-[13px] font-semibold px-4 py-2 rounded-full transition-colors"
               >
                 {b.titel}
               </a>
@@ -76,14 +76,14 @@ export default function FaqSeite() {
           id={block.id}
           /* scroll-mt: die Navigationsleiste ist fest, ohne den Abstand
              verschwindet die Überschrift beim Sprung darunter */
-          className="px-5 py-16 md:py-20 border-t border-white/6 scroll-mt-20"
+          className="px-5 py-16 md:py-20 border-t border-fg/6 scroll-mt-20"
         >
           <div className="max-w-3xl mx-auto">
             <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-              <span className="font-display font-black text-[#E11D2F] text-[15px]">
+              <span className="font-display font-black text-brand text-[15px]">
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">
+              <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">
                 {block.fragen.length} Fragen
               </span>
             </div>
@@ -93,7 +93,7 @@ export default function FaqSeite() {
             >
               {block.titel}
             </h2>
-            <p className="text-white/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-10" data-reveal>
+            <p className="text-fg/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-10" data-reveal>
               {block.intro}
             </p>
             <FaqListe faqs={block.fragen} />
@@ -102,9 +102,9 @@ export default function FaqSeite() {
       ))}
 
       {/* ============ WEITERFÜHREND ============ */}
-      <section className="px-5 py-16 border-t border-white/6">
+      <section className="px-5 py-16 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-8" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-8" data-reveal>
             Ausführlich nachlesen
           </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3" data-reveal>
@@ -117,12 +117,12 @@ export default function FaqSeite() {
               <Link
                 key={l.href}
                 href={l.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-5 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-[#E11D2F] transition-colors">
+                <p className="font-display font-bold text-[15.5px] mb-1 group-hover:text-brand transition-colors">
                   {l.label}
                 </p>
-                <p className="text-white/40 text-[12.5px]">{l.sub}</p>
+                <p className="text-fg/40 text-[12.5px]">{l.sub}</p>
               </Link>
             ))}
           </div>
@@ -130,19 +130,19 @@ export default function FaqSeite() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4">
             Ihre Frage war nicht dabei?
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Rufen Sie an. Die Ersteinschätzung kostet nichts, auch wenn daraus kein Auftrag wird.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -151,7 +151,7 @@ export default function FaqSeite() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               Kostenlos beraten lassen

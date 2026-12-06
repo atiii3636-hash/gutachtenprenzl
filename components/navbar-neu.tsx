@@ -38,14 +38,14 @@ export default function NavbarNeu() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 pt-[env(safe-area-inset-top)] transition-all duration-300 border-b ${
         scrolled
-          ? "bg-[#050507] border-white/8 shadow-lg shadow-black/40"
-          : "bg-[#050507] border-transparent md:bg-transparent md:bg-gradient-to-b md:from-[#050507]/80 md:to-transparent"
+          ? "bg-page border-fg/8 shadow-lg shadow-black/40"
+          : "bg-page border-transparent md:bg-transparent md:bg-gradient-to-b md:from-page/80 md:to-transparent"
       }`}
     >
       <div className="max-w-[1400px] mx-auto px-5 flex items-center justify-between h-[68px] gap-4">
         <Link href="/" className="flex items-center flex-shrink-0">
           <Image
-            src="/logos/logo-full.png"
+            src="/logos/logo-full-dark.png"
             alt="Kfz Gutachten Prenzl – Kfz Sachverständiger"
             width={473}
             height={118}
@@ -60,7 +60,7 @@ export default function NavbarNeu() {
             <li key={href}>
               <Link
                 href={href}
-                className="text-[13px] font-medium text-white/50 hover:text-white transition-colors duration-200 whitespace-nowrap"
+                className="text-[13px] font-medium text-fg/50 hover:text-fg transition-colors duration-200 whitespace-nowrap"
               >
                 {label}
               </Link>
@@ -74,22 +74,22 @@ export default function NavbarNeu() {
             href={GOOGLE_PROFILE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-2 pr-4 border-r border-white/10 group"
+            className="flex items-center gap-2 pr-4 border-r border-fg/10 group"
           >
             <span className="flex gap-0.5">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} size={11} className="fill-[#FBBC04] text-[#FBBC04]" />
               ))}
             </span>
-            <span className="text-[12px] text-white/45 group-hover:text-white/80 transition-colors whitespace-nowrap">
-              <strong className="text-white font-bold">5,0</strong> · {REVIEW_COUNT}
+            <span className="text-[12px] text-fg/45 group-hover:text-fg/80 transition-colors whitespace-nowrap">
+              <strong className="text-fg font-bold">5,0</strong> · {REVIEW_COUNT}
             </span>
           </a>
 
           <LanguageSwitcher />
           <a
             href={PHONE_HREF}
-            className="flex items-center gap-2 text-[13.5px] font-bold text-white bg-[#E11D2F] hover:bg-[#C11527] px-4 py-2.5 rounded-lg shadow-[0_4px_20px_rgba(225,29,47,0.3)] transition-all duration-200 hover:-translate-y-px whitespace-nowrap"
+            className="flex items-center gap-2 text-[13.5px] font-bold text-fg bg-[#E11D2F] on-dark hover:bg-[#C11527] px-4 py-2.5 rounded-lg shadow-[0_4px_20px_rgba(225,29,47,0.3)] transition-all duration-200 hover:-translate-y-px whitespace-nowrap"
           >
             <Phone size={14} />
             {PHONE_DISPLAY}
@@ -99,7 +99,7 @@ export default function NavbarNeu() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="WhatsApp-Chat starten"
-            className="flex items-center justify-center w-10 h-10 text-white bg-white/[0.06] hover:bg-[#25D366] border border-white/12 hover:border-[#25D366] rounded-lg transition-all duration-200"
+            className="flex items-center justify-center w-10 h-10 text-fg bg-surface hover:bg-[#25D366] border border-fg/12 hover:border-[#25D366] rounded-lg transition-all duration-200"
           >
             <MessageCircle size={16} />
           </a>
@@ -110,7 +110,7 @@ export default function NavbarNeu() {
           <LanguageSwitcher />
           <a
             href={PHONE_HREF}
-            className={`flex items-center gap-1.5 text-[13.5px] font-bold text-white bg-[#E11D2F] px-4 py-2.5 rounded-lg active:scale-[0.98] transition-all duration-300 ${
+            className={`flex items-center gap-1.5 text-[13.5px] font-bold text-fg bg-[#E11D2F] on-dark px-4 py-2.5 rounded-lg active:scale-[0.98] transition-all duration-300 ${
               scrolled ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-1 pointer-events-none"
             }`}
           >
@@ -118,7 +118,7 @@ export default function NavbarNeu() {
             Anrufen
           </a>
           <button
-            className="text-white/70 hover:text-white p-2"
+            className="text-fg/70 hover:text-fg p-2"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Menü"
           >
@@ -131,13 +131,13 @@ export default function NavbarNeu() {
       </div>
 
       {mobileOpen && (
-        <div className="xl:hidden bg-[#050507]/98 backdrop-blur-xl border-t border-white/8 animate-menu-drop">
+        <div className="xl:hidden bg-page/98 backdrop-blur-xl border-t border-fg/8 animate-menu-drop">
           <div className="px-5 py-4 flex flex-col">
             {links.map(({ href, label }) => (
               <Link
                 key={href}
                 href={href}
-                className="text-[15px] font-medium text-white/60 hover:text-white py-3.5 border-b border-white/6"
+                className="text-[15px] font-medium text-fg/60 hover:text-fg py-3.5 border-b border-fg/6"
                 onClick={() => setMobileOpen(false)}
               >
                 {label}
@@ -146,7 +146,7 @@ export default function NavbarNeu() {
             <div className="grid grid-cols-2 gap-2 mt-4">
               <a
                 href={PHONE_HREF}
-                className="flex items-center justify-center gap-2 text-[14px] font-bold text-white bg-[#E11D2F] px-4 py-3.5 rounded-lg active:scale-[0.98] transition-transform"
+                className="flex items-center justify-center gap-2 text-[14px] font-bold text-fg bg-[#E11D2F] on-dark px-4 py-3.5 rounded-lg active:scale-[0.98] transition-transform"
               >
                 <Phone size={15} />
                 Anrufen
@@ -155,7 +155,7 @@ export default function NavbarNeu() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 text-[14px] font-bold text-white bg-[#25D366] px-4 py-3.5 rounded-lg active:scale-[0.98] transition-transform"
+                className="flex items-center justify-center gap-2 text-[14px] font-bold text-fg bg-[#25D366] on-dark px-4 py-3.5 rounded-lg active:scale-[0.98] transition-transform"
               >
                 <MessageCircle size={15} />
                 WhatsApp

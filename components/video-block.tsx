@@ -21,7 +21,7 @@ function Einbettung({ video }: { video: Video }) {
   const [an, setAn] = useState(false);
 
   return (
-    <div className="relative rounded-2xl overflow-hidden bg-[#0d1119] border border-white/10 aspect-[9/16]">
+    <div className="relative rounded-2xl overflow-hidden bg-[#0d1119] on-dark border border-fg/10 aspect-[9/16]">
       {an ? (
         <iframe
           src={`https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`}
@@ -45,16 +45,16 @@ function Einbettung({ video }: { video: Video }) {
             className="absolute inset-0 w-full h-full object-cover opacity-80 transition group-hover:opacity-100 group-hover:scale-[1.02]"
           />
           <span className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-          <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-16 h-16 rounded-full bg-[#E11D2F] shadow-lg transition group-hover:scale-110">
-            <svg viewBox="0 0 24 24" className="w-7 h-7 translate-x-[2px] fill-white">
+          <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-16 h-16 rounded-full bg-[#E11D2F] on-dark shadow-lg transition group-hover:scale-110">
+            <svg viewBox="0 0 24 24" className="w-7 h-7 translate-x-[2px] fill-fg">
               <path d="M8 5v14l11-7z" />
             </svg>
           </span>
           <span className="absolute bottom-0 left-0 right-0 p-4 text-left">
-            <span className="block text-white font-semibold text-sm leading-snug">
+            <span className="block text-fg font-semibold text-sm leading-snug">
               {video.titel}
             </span>
-            <span className="block text-white/60 text-xs mt-1">
+            <span className="block text-fg/60 text-xs mt-1">
               {video.sekunden} Sek. · Kfz Gutachten Prenzl
             </span>
           </span>
@@ -97,17 +97,17 @@ export default function VideoBlock({
   }));
 
   return (
-    <section className="px-5 py-14 bg-[#050507]">
+    <section className="px-5 py-14 bg-page">
       <div className="max-w-5xl mx-auto">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
-        <h2 className="font-display font-black text-2xl md:text-3xl text-white uppercase tracking-tight mb-3">
+        <h2 className="font-display font-black text-2xl md:text-3xl text-fg uppercase tracking-tight mb-3">
           {ueberschrift}
         </h2>
         {einleitung && (
-          <p className="text-white/60 text-sm md:text-base max-w-2xl mb-8">{einleitung}</p>
+          <p className="text-fg/60 text-sm md:text-base max-w-2xl mb-8">{einleitung}</p>
         )}
         <div
           className={`grid gap-5 ${

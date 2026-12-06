@@ -219,7 +219,7 @@ const collectionLd = {
 
 export default function RatgeberNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd data={[breadcrumbLd([{ name: "Ratgeber", path: PATH }]), collectionLd]} />
 
       <NavbarNeu />
@@ -236,11 +236,11 @@ export default function RatgeberNeu() {
       />
 
       {/* ============ 01 · ARTIKEL ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Themen</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Themen</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -254,7 +254,7 @@ export default function RatgeberNeu() {
               <Link
                 key={href}
                 href={href}
-                className={`group flex flex-col bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 hover:bg-white/[0.05] rounded-xl p-6 transition-all hover:-translate-y-1 ${
+                className={`group flex flex-col bg-surface border border-fg/8 hover:border-[#E11D2F]/40 hover:bg-fg/[0.05] rounded-xl p-6 transition-all hover:-translate-y-1 ${
                   prominent ? "md:col-span-2 lg:col-span-1 lg:row-span-1" : ""
                 }`}
                 data-reveal
@@ -262,22 +262,22 @@ export default function RatgeberNeu() {
               >
                 <div className="flex items-start justify-between mb-5">
                   <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center group-hover:bg-[#E11D2F]/20 transition-colors">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                    <Icon size={19} className="text-brand" />
                   </div>
                   {prominent && (
-                    <span className="text-[9.5px] font-black tracking-[0.15em] text-[#E11D2F] bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-2 py-1 rounded">
+                    <span className="text-[9.5px] font-black tracking-[0.15em] text-brand bg-[#E11D2F]/10 border border-[#E11D2F]/25 px-2 py-1 rounded">
                       MEISTGELESEN
                     </span>
                   )}
                 </div>
 
-                <p className="text-[10px] font-bold tracking-[0.2em] text-white/30 uppercase mb-2">{kategorie}</p>
+                <p className="text-[10px] font-bold tracking-[0.2em] text-fg/30 uppercase mb-2">{kategorie}</p>
                 <h3 className="font-display font-bold text-[17px] leading-snug mb-2.5">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5 flex-1">{text}</p>
 
-                <div className="flex items-center justify-between pt-4 border-t border-white/8">
-                  <span className="text-[12px] text-white/30">{dauer}</span>
-                  <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-white/40 group-hover:text-[#E11D2F] transition-colors">
+                <div className="flex items-center justify-between pt-4 border-t border-fg/8">
+                  <span className="text-[12px] text-fg/30">{dauer}</span>
+                  <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-fg/40 group-hover:text-brand transition-colors">
                     Lesen
                     <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
                   </span>
@@ -291,12 +291,12 @@ export default function RatgeberNeu() {
               className="group flex flex-col justify-center items-start bg-gradient-to-br from-[#E11D2F]/12 to-transparent border border-[#E11D2F]/25 hover:border-[#E11D2F]/50 rounded-xl p-6 transition-all hover:-translate-y-1"
               data-reveal
             >
-              <BookOpen size={22} className="text-[#E11D2F] mb-4" />
+              <BookOpen size={22} className="text-brand mb-4" />
               <h3 className="font-display font-bold text-[17px] leading-snug mb-2">Alle Ratgeber-Artikel</h3>
-              <p className="text-white/50 text-[13.5px] leading-relaxed mb-4">
+              <p className="text-fg/50 text-[13.5px] leading-relaxed mb-4">
                 Weitere Beiträge rund um Unfall, Gutachten und Schadensregulierung in Berlin.
               </p>
-              <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-[#E11D2F]">
+              <span className="inline-flex items-center gap-1.5 text-[12.5px] font-bold text-brand">
                 Zum Blog
                 <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
               </span>
@@ -306,11 +306,11 @@ export default function RatgeberNeu() {
       </section>
 
       {/* ============ 02 · IRRTÜMER ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Klarstellung</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Klarstellung</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -318,7 +318,7 @@ export default function RatgeberNeu() {
           >
             Vier Irrtümer, die teuer werden.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Diese Sätze hören wir fast täglich am Telefon — und fast jedes Mal kostet der Irrtum den
             Geschädigten Geld.
           </p>
@@ -327,19 +327,19 @@ export default function RatgeberNeu() {
             {irrtuemer.map(({ num, irrtum, richtig }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 md:p-7"
+                className="bg-surface border border-fg/8 rounded-xl p-6 md:p-7"
                 data-reveal
                 style={{ transitionDelay: `${i * 70}ms` }}
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <span className="font-display font-black text-[#E11D2F]/40 text-[24px] leading-none flex-shrink-0">
+                  <span className="font-display font-black text-brand/40 text-[24px] leading-none flex-shrink-0">
                     {num}
                   </span>
-                  <p className="font-display font-bold text-[17px] leading-snug text-white/70 italic">{irrtum}</p>
+                  <p className="font-display font-bold text-[17px] leading-snug text-fg/70 italic">{irrtum}</p>
                 </div>
                 <div className="flex items-start gap-3 pl-1">
-                  <span className="mt-1.5 w-8 h-px bg-[#E11D2F] flex-shrink-0" />
-                  <p className="text-white/60 text-[14px] leading-relaxed">{richtig}</p>
+                  <span className="mt-1.5 w-8 h-px bg-[#E11D2F] on-dark flex-shrink-0" />
+                  <p className="text-fg/60 text-[14px] leading-relaxed">{richtig}</p>
                 </div>
               </div>
             ))}
@@ -348,19 +348,19 @@ export default function RatgeberNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Ihre Frage steht nicht dabei?
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Rufen Sie an — wir erklären Ihnen Ihren Fall in verständlichem Deutsch. Kostenlos und unverbindlich.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -369,7 +369,7 @@ export default function RatgeberNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp

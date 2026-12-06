@@ -174,23 +174,23 @@ const jsonLd = {
 
 export default function GutachterVergleich() {
   return (
-    <div className="min-h-screen bg-[#050507]">
+    <div className="min-h-screen bg-page">
       <NavbarNeu />
       <Breadcrumb items={[{ name: "Eigener Gutachter oder Versicherungsgutachter", href: "/eigener-gutachter-oder-versicherungsgutachter" }]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <section className="relative px-5 pt-16 pb-14 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0A0A0D] to-[#050507]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-page to-page" />
         <div className="relative max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-[#E11D2F]/10 border border-[#E11D2F]/30 text-[#E11D2F] text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-[#E11D2F]/10 border border-[#E11D2F]/30 text-brand text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
             <Scale size={11} />Vergleich
           </div>
-          <h1 className="font-display font-black text-3xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
+          <h1 className="font-display font-black text-3xl md:text-5xl text-fg uppercase tracking-tight leading-tight mb-5">
             Eigener Gutachter oder Versicherungs&shy;gutachter?
           </h1>
 
           <div className="rounded-2xl border border-[#22c55e]/25 bg-[#22c55e]/[0.06] p-5 md:p-6 mb-8">
-            <p className="text-white text-[16px] md:text-[17px] leading-relaxed">
+            <p className="text-fg text-[16px] md:text-[17px] leading-relaxed">
               <strong>Nach einem unverschuldeten Unfall dürfen Sie Ihren Sachverständigen frei wählen</strong> und
               müssen den Gutachter der gegnerischen Versicherung nicht akzeptieren (BGH VI ZR 67/06). Beide Wege kosten
               Sie in der Regel 0 €. Der Unterschied liegt darin, wer den Auftrag erteilt — und damit, wessen Interessen das
@@ -198,16 +198,16 @@ export default function GutachterVergleich() {
             </p>
           </div>
 
-          <p className="text-white/45 text-[13px] mb-8">
+          <p className="text-fg/45 text-[13px] mb-8">
             Stand: {UPDATED_LABEL} · Verfasst von Atakan Arslan, TÜV Rheinland zertifizierter Kfz-Sachverständiger,
             Berlin
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3">
-            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#B91C1C] text-white font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg shadow-[#E11D2F]/30 transition-all">
+            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#B91C1C] text-fg font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg shadow-[#E11D2F]/30 transition-all">
               <Phone size={18} />0155 60003661
             </a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#128C7E]/15 border border-[#25D366]/30 text-[#4ade80] font-semibold text-[15px] px-8 py-4 rounded-xl transition-all">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2.5 bg-[#128C7E]/15 border border-[#25D366]/30 text-ok font-semibold text-[15px] px-8 py-4 rounded-xl transition-all">
               <MessageCircle size={18} />WhatsApp
             </a>
           </div>
@@ -215,40 +215,40 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Vergleichstabelle */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-4xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase mb-4">
             Der direkte Vergleich
           </h2>
-          <p className="text-white/50 text-[15px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[15px] leading-relaxed mb-8">
             Neun Kriterien, an denen sich die beiden Wege in der Praxis unterscheiden:
           </p>
 
-          <div className="overflow-x-auto rounded-2xl border border-white/8">
+          <div className="overflow-x-auto rounded-2xl border border-fg/8">
             <table className="w-full text-left border-collapse text-[13px] min-w-[640px]">
               <caption className="sr-only">
                 Vergleich eigener Kfz-Sachverständiger und Gutachter der gegnerischen Versicherung
               </caption>
               <thead>
-                <tr className="bg-white/[0.03]">
-                  <th scope="col" className="px-4 py-3 font-bold text-white text-[12px] uppercase tracking-wide">Kriterium</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-[#22c55e] text-[12px] uppercase tracking-wide">Eigener Sachverständiger</th>
-                  <th scope="col" className="px-4 py-3 font-bold text-white/50 text-[12px] uppercase tracking-wide">Gutachter der Versicherung</th>
+                <tr className="bg-surface">
+                  <th scope="col" className="px-4 py-3 font-bold text-fg text-[12px] uppercase tracking-wide">Kriterium</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-ok text-[12px] uppercase tracking-wide">Eigener Sachverständiger</th>
+                  <th scope="col" className="px-4 py-3 font-bold text-fg/50 text-[12px] uppercase tracking-wide">Gutachter der Versicherung</th>
                 </tr>
               </thead>
               <tbody>
                 {vergleich.map(({ kriterium, eigen, versicherung }) => (
-                  <tr key={kriterium} className="border-t border-white/8">
-                    <th scope="row" className="px-4 py-3 font-semibold text-white align-top">{kriterium}</th>
-                    <td className="px-4 py-3 text-white/60 align-top">
+                  <tr key={kriterium} className="border-t border-fg/8">
+                    <th scope="row" className="px-4 py-3 font-semibold text-fg align-top">{kriterium}</th>
+                    <td className="px-4 py-3 text-fg/60 align-top">
                       <span className="inline-flex items-start gap-2">
-                        <Check size={13} className="text-[#22c55e] mt-0.5 flex-shrink-0" />
+                        <Check size={13} className="text-ok mt-0.5 flex-shrink-0" />
                         {eigen}
                       </span>
                     </td>
-                    <td className="px-4 py-3 text-white/50 align-top">
+                    <td className="px-4 py-3 text-fg/50 align-top">
                       <span className="inline-flex items-start gap-2">
-                        <X size={13} className="text-white/35 mt-0.5 flex-shrink-0" />
+                        <X size={13} className="text-fg/35 mt-0.5 flex-shrink-0" />
                         {versicherung}
                       </span>
                     </td>
@@ -258,7 +258,7 @@ export default function GutachterVergleich() {
             </table>
           </div>
 
-          <p className="text-white/40 text-[12px] leading-relaxed mt-4">
+          <p className="text-fg/40 text-[12px] leading-relaxed mt-4">
             Die Angaben beschreiben typische Praxisunterschiede, keine Regel ohne Ausnahme. Auch Versicherungsgutachter
             arbeiten fachlich sauber — sie arbeiten nur nicht in Ihrem Auftrag.
           </p>
@@ -266,12 +266,12 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Drei Positionen */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-4">
             Drei Positionen, bei denen es teuer wird
           </h2>
-          <p className="text-white/50 text-[14px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[14px] leading-relaxed mb-8">
             Die Reparaturkosten sind selten strittig — sie lassen sich kalkulieren. Auseinander gehen die Gutachten
             fast immer an drei anderen Stellen:
           </p>
@@ -293,11 +293,11 @@ export default function GutachterVergleich() {
                 text: "Je nach Fahrzeugklasse liegt der Tagessatz üblicherweise zwischen 23 und 175 €. Ob das Gutachten 8 oder 15 Tage Ausfall begründet, entscheidet über einen mittleren dreistelligen Betrag.",
               },
             ].map(({ nr, title, text }) => (
-              <div key={nr} className="flex gap-5 p-6 rounded-2xl border border-white/8 bg-white/4">
-                <p className="font-display font-black text-[28px] text-[#E11D2F]/30 leading-none flex-shrink-0">{nr}</p>
+              <div key={nr} className="flex gap-5 p-6 rounded-2xl border border-fg/8 bg-surface">
+                <p className="font-display font-black text-[28px] text-brand/30 leading-none flex-shrink-0">{nr}</p>
                 <div>
-                  <p className="font-bold text-white text-[15px] mb-2">{title}</p>
-                  <p className="text-white/50 text-[13px] leading-relaxed">{text}</p>
+                  <p className="font-bold text-fg text-[15px] mb-2">{title}</p>
+                  <p className="text-fg/50 text-[13px] leading-relaxed">{text}</p>
                 </div>
               </div>
             ))}
@@ -306,12 +306,12 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Schadensersatzpositionen (aus dem früheren Blogartikel "Recht auf eigenen Gutachter") */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-4">
             Was Ihr Schadensersatz umfasst
           </h2>
-          <p className="text-white/50 text-[14px] leading-relaxed mb-8">
+          <p className="text-fg/50 text-[14px] leading-relaxed mb-8">
             Das Gutachten ist die Grundlage für alle Positionen, die Ihnen nach einem unverschuldeten Unfall zustehen
             können. Wer sie nicht kennt, lässt schnell Geld liegen:
           </p>
@@ -323,11 +323,11 @@ export default function GutachterVergleich() {
               ["Nutzungsausfall oder Mietwagen", "Entschädigung für jeden Tag ohne Fahrzeug oder die Kosten eines Ersatzwagens"],
               ["Gutachterkosten", "Trägt bei Fremdverschulden in der Regel die gegnerische Versicherung"],
             ].map(([title, desc]) => (
-              <div key={title} className="flex gap-3 p-4 rounded-xl border border-white/8 bg-white/[0.03]">
-                <Check size={15} className="text-[#E11D2F] mt-0.5 flex-shrink-0" />
+              <div key={title} className="flex gap-3 p-4 rounded-xl border border-fg/8 bg-surface">
+                <Check size={15} className="text-brand mt-0.5 flex-shrink-0" />
                 <div>
-                  <p className="font-bold text-white text-[14px]">{title}</p>
-                  <p className="text-white/50 text-[13px] mt-0.5">{desc}</p>
+                  <p className="font-bold text-fg text-[14px]">{title}</p>
+                  <p className="text-fg/50 text-[13px] mt-0.5">{desc}</p>
                 </div>
               </div>
             ))}
@@ -336,9 +336,9 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Rechtsgrundlage */}
-      <section className="bg-[#050507] px-5 py-16">
-        <div className="max-w-3xl mx-auto text-white/55 text-[15px] leading-relaxed">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-4">
+      <section className="bg-page px-5 py-16">
+        <div className="max-w-3xl mx-auto text-fg/55 text-[15px] leading-relaxed">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-4">
             Worauf sich das Recht stützt
           </h2>
           <p className="mb-4">
@@ -354,9 +354,9 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Typische Sätze der Gegenseite */}
-      <section className="bg-[#050507] px-5 py-16">
-        <div className="max-w-3xl mx-auto text-white/55 text-[15px] leading-relaxed">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-4">
+      <section className="bg-page px-5 py-16">
+        <div className="max-w-3xl mx-auto text-fg/55 text-[15px] leading-relaxed">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-4">
             Was Versicherungen am Telefon vorschlagen
           </h2>
           <p className="mb-6">Typische Sätze, die Geschädigte von der Gegenseite hören, und was dahintersteckt:</p>
@@ -368,9 +368,9 @@ export default function GutachterVergleich() {
               ["„Das regeln wir unkompliziert per Pauschale.“", "Eine Pauschale ohne Gutachten enthält häufig weder Wertminderung noch einen angemessenen Nutzungsausfall."],
             ].map(([satz, antwort]) => (
               <li key={satz} className="flex gap-3">
-                <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] mt-2.5" />
+                <span className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#E11D2F] on-dark mt-2.5" />
                 <span>
-                  <strong className="text-white">{satz}</strong>
+                  <strong className="text-fg">{satz}</strong>
                   <br />
                   {antwort}
                 </span>
@@ -381,7 +381,7 @@ export default function GutachterVergleich() {
             Sie müssen dabei nicht diskutieren. Der Hinweis, dass Sie bereits einen eigenen Sachverständigen beauftragt
             haben, beendet das Gespräch in aller Regel. Kürzt die Versicherung später trotzdem, übernehmen wir auf Wunsch
             die Kommunikation. Wie das abläuft, steht unter{" "}
-            <Link href="/versicherung-kuerzt-gutachten" className="text-[#E11D2F] hover:underline">
+            <Link href="/versicherung-kuerzt-gutachten" className="text-brand hover:underline">
               Versicherung kürzt das Gutachten
             </Link>
             .
@@ -390,14 +390,14 @@ export default function GutachterVergleich() {
       </section>
 
       {/* Wann welcher Weg */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase mb-8">
+          <h2 className="font-display font-black text-3xl text-fg uppercase mb-8">
             Wann welcher Weg sinnvoll ist
           </h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="p-6 rounded-2xl border border-[#22c55e]/30 bg-[#22c55e]/[0.04]">
-              <p className="font-bold text-white text-[15px] mb-3">Eigener Sachverständiger</p>
+              <p className="font-bold text-fg text-[15px] mb-3">Eigener Sachverständiger</p>
               <ul className="space-y-2">
                 {[
                   "Unverschuldeter Unfall mit Haftpflichtschaden",
@@ -407,14 +407,14 @@ export default function GutachterVergleich() {
                   "Die Haftungsfrage ist strittig",
                   "Sie wollen fiktiv abrechnen",
                 ].map((t) => (
-                  <li key={t} className="flex items-start gap-2 text-white/55 text-[13px] leading-relaxed">
-                    <Check size={13} className="text-[#22c55e] mt-1 flex-shrink-0" />{t}
+                  <li key={t} className="flex items-start gap-2 text-fg/55 text-[13px] leading-relaxed">
+                    <Check size={13} className="text-ok mt-1 flex-shrink-0" />{t}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="p-6 rounded-2xl border border-white/8 bg-white/[0.03]">
-              <p className="font-bold text-white text-[15px] mb-3">Kostenvoranschlag oder Kaskoweg reicht</p>
+            <div className="p-6 rounded-2xl border border-fg/8 bg-surface">
+              <p className="font-bold text-fg text-[15px] mb-3">Kostenvoranschlag oder Kaskoweg reicht</p>
               <ul className="space-y-2">
                 {[
                   "Echter Bagatellschaden unter rund 750 €",
@@ -422,8 +422,8 @@ export default function GutachterVergleich() {
                   "Selbstverschuldeter Schaden ohne Kaskoschutz",
                   "Reine Lackkratzer ohne Bauteilbeteiligung",
                 ].map((t) => (
-                  <li key={t} className="flex items-start gap-2 text-white/50 text-[13px] leading-relaxed">
-                    <ArrowRight size={13} className="text-white/40 mt-1 flex-shrink-0" />{t}
+                  <li key={t} className="flex items-start gap-2 text-fg/50 text-[13px] leading-relaxed">
+                    <ArrowRight size={13} className="text-fg/40 mt-1 flex-shrink-0" />{t}
                   </li>
                 ))}
               </ul>
@@ -433,25 +433,25 @@ export default function GutachterVergleich() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-[#050507] px-5 py-16">
+      <section className="bg-page px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase text-center mb-10">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase text-center mb-10">
             Häufige Fragen
           </h2>
           <div className="space-y-4">
             {faq.map(({ q, a }) => (
-              <div key={q} className="p-5 rounded-2xl border border-white/8 bg-white/4">
-                <p className="font-bold text-white text-[14px] mb-2">{q}</p>
-                <p className="text-white/50 text-[13px] leading-relaxed">{a}</p>
+              <div key={q} className="p-5 rounded-2xl border border-fg/8 bg-surface">
+                <p className="font-bold text-fg text-[14px] mb-2">{q}</p>
+                <p className="text-fg/50 text-[13px] leading-relaxed">{a}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-[#0A1018] px-5 py-12 border-t border-white/6">
+      <section className="bg-page px-5 py-12 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
-          <p className="text-[11px] font-bold uppercase tracking-widest text-white/25 mb-4 text-center">Weiterlesen</p>
+          <p className="text-[11px] font-bold uppercase tracking-widest text-fg/25 mb-4 text-center">Weiterlesen</p>
           <div className="flex flex-wrap gap-2 justify-center">
             {[
               { href: "/kosten-kfz-gutachten-berlin", label: "Was kostet ein Gutachten?" },
@@ -461,7 +461,7 @@ export default function GutachterVergleich() {
               { href: "/blog/was-tun-nach-unfall-berlin", label: "Was tun nach einem Unfall?" },
               { href: "/ueber-uns", label: "Über den Sachverständigen" },
             ].map(({ href, label }) => (
-              <Link key={href} href={href} className="flex items-center gap-1 text-[12px] text-white/40 hover:text-white/70 transition-colors border border-white/8 hover:border-white/20 rounded-full px-3 py-1.5">
+              <Link key={href} href={href} className="flex items-center gap-1 text-[12px] text-fg/40 hover:text-fg/70 transition-colors border border-fg/8 hover:border-fg/20 rounded-full px-3 py-1.5">
                 <ArrowRight size={10} />{label}
               </Link>
             ))}
@@ -469,19 +469,19 @@ export default function GutachterVergleich() {
         </div>
       </section>
 
-      <section className="bg-[#E11D2F] px-5 py-14 text-center">
+      <section className="bg-[#E11D2F] on-dark px-5 py-14 text-center">
         <div className="max-w-2xl mx-auto">
-          <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase mb-4">
+          <h2 className="font-display font-black text-3xl md:text-4xl text-fg uppercase mb-4">
             Unfall gehabt? Erst anrufen, dann unterschreiben.
           </h2>
-          <p className="text-white/80 text-[15px] mb-8">
+          <p className="text-fg/80 text-[15px] mb-8">
             Wir sehen uns Ihr Fahrzeug in ganz Berlin vor Ort an — bei Fremdverschulden für Sie in der Regel kostenlos.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-white text-[#E11D2F] font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all">
+            <a href="tel:+4915560003661" className="inline-flex items-center justify-center gap-2.5 bg-white on-light text-brand font-display font-black uppercase tracking-wide text-[15px] px-8 py-4 rounded-xl shadow-lg transition-all">
               <Phone size={18} />0155 60003661
             </a>
-            <Link href="/#schaden" className="inline-flex items-center justify-center gap-2.5 border-2 border-white/40 text-white font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-white/10">
+            <Link href="/#schaden" className="inline-flex items-center justify-center gap-2.5 border-2 border-fg/40 text-fg font-bold text-[15px] px-8 py-4 rounded-xl transition-all hover:bg-fg/10">
               Schaden online melden
             </Link>
           </div>

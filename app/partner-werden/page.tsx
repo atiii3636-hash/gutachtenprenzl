@@ -96,7 +96,7 @@ const faqs = [
 
 export default function PartnerWerdenNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd data={[breadcrumbLd([{ name: "Partner werden", path: PATH }]), faqLd(faqs)]} />
 
       <NavbarNeu />
@@ -113,11 +113,11 @@ export default function PartnerWerdenNeu() {
       />
 
       {/* ============ 01 · FÜR WEN ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Für wen</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Für wen</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -130,23 +130,23 @@ export default function PartnerWerdenNeu() {
             {zielgruppen.map(({ num, icon: Icon, title, lead, checks }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                    <Icon size={19} className="text-brand" />
                   </div>
-                  <span className="font-display font-black text-[#E11D2F]/30 text-[24px]">{num}</span>
+                  <span className="font-display font-black text-brand/30 text-[24px]">{num}</span>
                 </div>
                 <h3 className="font-display font-bold text-[18px] mb-2.5">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-5">{lead}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5">{lead}</p>
                 <ul className="space-y-2">
                   {checks.map((c) => (
                     <li key={c} className="flex items-start gap-2">
-                      <Check size={13} className="text-[#22c55e] stroke-[3] mt-1 flex-shrink-0" />
-                      <span className="text-[13px] text-white/60 leading-snug">{c}</span>
+                      <Check size={13} className="text-ok stroke-[3] mt-1 flex-shrink-0" />
+                      <span className="text-[13px] text-fg/60 leading-snug">{c}</span>
                     </li>
                   ))}
                 </ul>
@@ -157,11 +157,11 @@ export default function PartnerWerdenNeu() {
       </section>
 
       {/* ============ 02 · VORTEILE ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Was Sie bekommen</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Was Sie bekommen</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-12"
@@ -174,14 +174,14 @@ export default function PartnerWerdenNeu() {
             {vorteile.map((v, i) => (
               <li
                 key={v}
-                className="flex items-start gap-3.5 bg-white/[0.03] border border-white/8 rounded-lg p-4"
+                className="flex items-start gap-3.5 bg-surface border border-fg/8 rounded-lg p-4"
                 data-reveal
                 style={{ transitionDelay: `${i * 50}ms` }}
               >
                 <span className="w-6 h-6 rounded-full bg-[#22c55e]/15 flex items-center justify-center flex-shrink-0 mt-px">
-                  <Check size={13} className="text-[#22c55e] stroke-[3]" />
+                  <Check size={13} className="text-ok stroke-[3]" />
                 </span>
-                <span className="text-[14.5px] text-white/75 leading-snug">{v}</span>
+                <span className="text-[14.5px] text-fg/75 leading-snug">{v}</span>
               </li>
             ))}
           </ul>
@@ -190,10 +190,10 @@ export default function PartnerWerdenNeu() {
             className="mt-6 flex items-start gap-4 bg-gradient-to-r from-[#E11D2F]/10 to-transparent border border-[#E11D2F]/20 rounded-xl p-5"
             data-reveal
           >
-            <ShieldCheck size={22} className="text-[#E11D2F] flex-shrink-0 mt-0.5" />
+            <ShieldCheck size={22} className="text-brand flex-shrink-0 mt-0.5" />
             <div>
-              <p className="text-[14px] font-bold text-white mb-1">TÜV Rheinland zertifiziert</p>
-              <p className="text-[13px] text-white/50 leading-relaxed">
+              <p className="text-[14px] font-bold text-fg mb-1">TÜV Rheinland zertifiziert</p>
+              <p className="text-[13px] text-fg/50 leading-relaxed">
                 Eine unabhängig geprüfte Qualifikation — Grundlage dafür, dass unsere Gutachten von deutschen
                 Versicherungen im Regelfall anerkannt werden.
               </p>
@@ -203,11 +203,11 @@ export default function PartnerWerdenNeu() {
       </section>
 
       {/* ============ 03 · ABLAUF ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Ablauf</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Ablauf</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -220,11 +220,11 @@ export default function PartnerWerdenNeu() {
             {ablauf.map((a, i) => (
               <div key={a.num} data-reveal style={{ transitionDelay: `${i * 70}ms` }}>
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="font-display font-black text-[#E11D2F] text-[24px] leading-none">{a.num}</span>
-                  <span className="flex-1 h-px bg-white/10" />
+                  <span className="font-display font-black text-brand text-[24px] leading-none">{a.num}</span>
+                  <span className="flex-1 h-px bg-fg/10" />
                 </div>
                 <h3 className="font-display font-bold text-[16px] mb-2.5">{a.title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{a.text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{a.text}</p>
               </div>
             ))}
           </div>
@@ -232,11 +232,11 @@ export default function PartnerWerdenNeu() {
       </section>
 
       {/* ============ 04 · FAQ ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-12"
@@ -249,19 +249,19 @@ export default function PartnerWerdenNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Kurzes Erstgespräch — unverbindlich.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Rufen Sie an oder schreiben Sie kurz per WhatsApp. Alles Weitere klären wir in fünf Minuten.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -270,7 +270,7 @@ export default function PartnerWerdenNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp

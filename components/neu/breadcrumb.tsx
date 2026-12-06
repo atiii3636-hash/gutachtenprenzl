@@ -6,9 +6,9 @@ import Link from "next/link";
 export default function Breadcrumb({ items }: { items: { name: string; href: string }[] }) {
   return (
     <nav aria-label="Brotkrumennavigation" className="max-w-6xl mx-auto px-5 pt-24 pb-2">
-      <ol className="flex flex-wrap items-center gap-2 text-[12px] text-white/30">
+      <ol className="flex flex-wrap items-center gap-2 text-[12px] text-fg/30">
         <li>
-          <Link href="/" className="hover:text-white/70 transition-colors">
+          <Link href="/" className="hover:text-fg/70 transition-colors">
             Startseite
           </Link>
         </li>
@@ -16,11 +16,11 @@ export default function Breadcrumb({ items }: { items: { name: string; href: str
           const last = i === items.length - 1;
           return (
             <li key={item.href} className="flex items-center gap-2">
-              <span aria-hidden="true" className="text-white/15">/</span>
+              <span aria-hidden="true" className="text-fg/15">/</span>
               {last ? (
-                <span className="text-white/55">{item.name}</span>
+                <span className="text-fg/55">{item.name}</span>
               ) : (
-                <Link href={item.href} className="hover:text-white/70 transition-colors">
+                <Link href={item.href} className="hover:text-fg/70 transition-colors">
                   {item.name}
                 </Link>
               )}

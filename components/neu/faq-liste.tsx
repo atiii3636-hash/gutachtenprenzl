@@ -13,8 +13,8 @@ export default function FaqListe({ faqs }: { faqs: { q: string; a: string }[] })
       {faqs.map((faq, i) => (
         <div
           key={faq.q}
-          className={`border rounded-lg transition-all duration-200 overflow-hidden bg-white/[0.03] ${
-            open === i ? "border-[#E11D2F]/40" : "border-white/8 hover:border-white/20"
+          className={`border rounded-lg transition-all duration-200 overflow-hidden bg-surface ${
+            open === i ? "border-[#E11D2F]/40" : "border-fg/8 hover:border-fg/20"
           }`}
         >
           <button
@@ -25,14 +25,14 @@ export default function FaqListe({ faqs }: { faqs: { q: string; a: string }[] })
           >
             <span
               className={`text-[15px] font-semibold leading-snug transition-colors ${
-                open === i ? "text-white" : "text-white/75"
+                open === i ? "text-fg" : "text-fg/75"
               }`}
             >
               {faq.q}
             </span>
             <span
               className={`flex-shrink-0 w-7 h-7 rounded-md flex items-center justify-center transition-all ${
-                open === i ? "bg-[#E11D2F] text-white" : "bg-white/8 text-white/40"
+                open === i ? "bg-[#E11D2F] on-dark text-fg" : "bg-surface text-fg/40"
               }`}
             >
               {open === i ? <Minus size={14} /> : <Plus size={14} />}
@@ -47,7 +47,7 @@ export default function FaqListe({ faqs }: { faqs: { q: string; a: string }[] })
             }`}
           >
             <div className="overflow-hidden">
-              <p className="px-6 pb-5 text-white/50 text-[14px] leading-relaxed">{faq.a}</p>
+              <p className="px-6 pb-5 text-fg/50 text-[14px] leading-relaxed">{faq.a}</p>
             </div>
           </div>
         </div>

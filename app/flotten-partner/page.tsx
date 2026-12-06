@@ -127,7 +127,7 @@ const faqs = [
 
 export default function FlottenPartnerNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Flotten & Gewerbe", path: PATH }]),
@@ -156,7 +156,7 @@ export default function FlottenPartnerNeu() {
       />
 
       {/* Kennzahlen */}
-      <section className="border-y border-white/8 bg-white/[0.02]">
+      <section className="border-y border-fg/8 bg-surface">
         <div className="max-w-5xl mx-auto px-5 py-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6">
             {kennzahlen.map(({ val, label }, i) => (
@@ -164,12 +164,12 @@ export default function FlottenPartnerNeu() {
                 key={label}
                 data-reveal
                 style={{ transitionDelay: `${i * 70}ms` }}
-                className="text-center md:border-l md:border-white/8 md:first:border-l-0 md:px-6"
+                className="text-center md:border-l md:border-fg/8 md:first:border-l-0 md:px-6"
               >
-                <div className="font-display font-black text-white text-[clamp(26px,4vw,38px)] leading-none mb-1.5">
+                <div className="font-display font-black text-fg text-[clamp(26px,4vw,38px)] leading-none mb-1.5">
                   {val}
                 </div>
-                <div className="text-[13px] text-white/40 font-medium">{label}</div>
+                <div className="text-[13px] text-fg/40 font-medium">{label}</div>
               </div>
             ))}
           </div>
@@ -180,8 +180,8 @@ export default function FlottenPartnerNeu() {
       <section className="px-5 py-20">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Zielgruppen</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Zielgruppen</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -189,7 +189,7 @@ export default function FlottenPartnerNeu() {
           >
             Wir kennen Ihre Fahrzeuge.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-14 leading-relaxed" data-reveal>
             Drei Segmente, drei unterschiedliche Anforderungen — vom Rückgabeschaden bis zum Transporter mit Aufbau.
           </p>
 
@@ -197,38 +197,38 @@ export default function FlottenPartnerNeu() {
             {segmente.map(({ num, icon: Icon, title, lead, checks, typisch }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors flex flex-col"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-11 h-11 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={19} className="text-[#E11D2F]" />
+                    <Icon size={19} className="text-brand" />
                   </div>
-                  <span className="font-display font-black text-[#E11D2F]/30 text-[24px]">{num}</span>
+                  <span className="font-display font-black text-brand/30 text-[24px]">{num}</span>
                 </div>
 
                 <h3 className="font-display font-bold text-[18px] mb-2.5">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-5">{lead}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5">{lead}</p>
 
                 <ul className="space-y-2 mb-6 flex-1">
                   {checks.map((c) => (
                     <li key={c} className="flex items-start gap-2">
-                      <Check size={13} className="text-[#22c55e] stroke-[3] mt-1 flex-shrink-0" />
-                      <span className="text-[13px] text-white/60 leading-snug">{c}</span>
+                      <Check size={13} className="text-ok stroke-[3] mt-1 flex-shrink-0" />
+                      <span className="text-[13px] text-fg/60 leading-snug">{c}</span>
                     </li>
                   ))}
                 </ul>
 
-                <div className="pt-5 border-t border-white/8">
-                  <p className="text-[10px] font-bold tracking-[0.2em] text-white/30 uppercase mb-2.5">
+                <div className="pt-5 border-t border-fg/8">
+                  <p className="text-[10px] font-bold tracking-[0.2em] text-fg/30 uppercase mb-2.5">
                     Häufig in diesen Flotten
                   </p>
                   <div className="flex flex-wrap gap-1.5">
                     {typisch.map((t) => (
                       <span
                         key={t}
-                        className="text-[11.5px] font-medium text-white/45 bg-white/[0.05] border border-white/10 px-2 py-1 rounded"
+                        className="text-[11.5px] font-medium text-fg/45 bg-surface border border-fg/10 px-2 py-1 rounded"
                       >
                         {t}
                       </span>
@@ -242,11 +242,11 @@ export default function FlottenPartnerNeu() {
       </section>
 
       {/* ============ 02 · VORTEILE ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Ihre Vorteile</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Ihre Vorteile</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -259,16 +259,16 @@ export default function FlottenPartnerNeu() {
             {vorteile.map(({ icon: Icon, title, text }, i) => (
               <div
                 key={title}
-                className="flex gap-4 bg-white/[0.03] border border-white/8 rounded-xl p-6"
+                className="flex gap-4 bg-surface border border-fg/8 rounded-xl p-6"
                 data-reveal
                 style={{ transitionDelay: `${(i % 2) * 80}ms` }}
               >
                 <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center flex-shrink-0">
-                  <Icon size={18} className="text-[#E11D2F]" />
+                  <Icon size={18} className="text-brand" />
                 </div>
                 <div>
                   <h3 className="font-display font-bold text-[16px] mb-2">{title}</h3>
-                  <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                  <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
                 </div>
               </div>
             ))}
@@ -277,11 +277,11 @@ export default function FlottenPartnerNeu() {
       </section>
 
       {/* ============ 03 · ABLAUF ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Zusammenarbeit</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Zusammenarbeit</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -294,11 +294,11 @@ export default function FlottenPartnerNeu() {
             {ablauf.map((a, i) => (
               <div key={a.num} data-reveal style={{ transitionDelay: `${i * 70}ms` }}>
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="font-display font-black text-[#E11D2F] text-[24px] leading-none">{a.num}</span>
-                  <span className="flex-1 h-px bg-white/10" />
+                  <span className="font-display font-black text-brand text-[24px] leading-none">{a.num}</span>
+                  <span className="flex-1 h-px bg-fg/10" />
                 </div>
                 <h3 className="font-display font-bold text-[16px] mb-2.5">{a.title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{a.text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{a.text}</p>
               </div>
             ))}
           </div>
@@ -306,11 +306,11 @@ export default function FlottenPartnerNeu() {
       </section>
 
       {/* ============ 04 · FAQ ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-3xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">FAQ</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">FAQ</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-12"
@@ -323,19 +323,19 @@ export default function FlottenPartnerNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Flotte anbinden — kurzes Erstgespräch.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Kostenfrei und unverbindlich. Wir schauen uns an, wie viele Fahrzeuge Sie haben und wo der Schuh drückt.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -344,7 +344,7 @@ export default function FlottenPartnerNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp

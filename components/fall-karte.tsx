@@ -19,7 +19,7 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
   const { bilder, monat, ort, fahrzeug, unfallart, schadenbild, ergebnis, fazit, bauteile } = fall;
 
   return (
-    <div className="bg-white/[0.03] border border-white/8 rounded-2xl overflow-hidden">
+    <div className="bg-surface border border-fg/8 rounded-2xl overflow-hidden">
       {/* Erstes Bild groß (die Totale), die Detailaufnahmen darunter als Reihe.
           So sieht man erst das Fahrzeug und dann den Schaden. */}
       {bilder && bilder.length > 0 && (
@@ -35,9 +35,9 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
             />
           </div>
           {bilder.length > 1 && (
-            <div className="grid grid-cols-3 gap-px bg-white/8">
+            <div className="grid grid-cols-3 gap-px bg-surface">
               {bilder.slice(1).map((b) => (
-                <div key={b.src} className="relative aspect-[4/3] bg-[#080D14]">
+                <div key={b.src} className="relative aspect-[4/3] bg-page">
                   <Image
                     src={b.src}
                     alt={b.alt}
@@ -53,7 +53,7 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
       )}
 
       <div className="p-6 md:p-8">
-        <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-4 mb-7 pb-7 border-b border-white/8">
+        <dl className="grid sm:grid-cols-2 gap-x-8 gap-y-4 mb-7 pb-7 border-b border-fg/8">
           {[
             ["Zeitraum", monat],
             ["Ort", ort],
@@ -61,28 +61,28 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
             ["Unfallart", unfallart],
           ].map(([label, wert]) => (
             <div key={label}>
-              <dt className="text-[11px] font-bold uppercase tracking-[0.2em] text-white/55 mb-1">{label}</dt>
-              <dd className="text-white/75 text-[14.5px]">{wert}</dd>
+              <dt className="text-[11px] font-bold uppercase tracking-[0.2em] text-fg/55 mb-1">{label}</dt>
+              <dd className="text-fg/75 text-[14.5px]">{wert}</dd>
             </div>
           ))}
         </dl>
 
-        <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/35 mb-4">
+        <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-fg/35 mb-4">
           Schadenbild
         </h2>
         {schadenbild.map((para, i) => (
-          <p key={i} className="text-white/55 text-[15px] leading-relaxed mb-4">{para}</p>
+          <p key={i} className="text-fg/55 text-[15px] leading-relaxed mb-4">{para}</p>
         ))}
 
         {bauteile && bauteile.length > 0 && (
-          <div className="mt-7 pt-7 border-t border-white/8">
-            <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/35 mb-4">
+          <div className="mt-7 pt-7 border-t border-fg/8">
+            <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-fg/35 mb-4">
               Betroffene Bauteile und Maßnahmen
             </h2>
             <ul className="space-y-2">
               {bauteile.map((b) => (
-                <li key={b} className="text-white/55 text-[14.5px] leading-relaxed pl-4 relative">
-                  <span className="absolute left-0 top-[9px] w-1.5 h-1.5 rounded-full bg-white/25" />
+                <li key={b} className="text-fg/55 text-[14.5px] leading-relaxed pl-4 relative">
+                  <span className="absolute left-0 top-[9px] w-1.5 h-1.5 rounded-full bg-fg/25" />
                   {b}
                 </li>
               ))}
@@ -90,23 +90,23 @@ export default function FallKarte({ fall }: { fall: Praxisfall & { bauteile?: st
           </div>
         )}
 
-        <div className="mt-7 pt-7 border-t border-white/8">
-          <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/35 mb-4">
+        <div className="mt-7 pt-7 border-t border-fg/8">
+          <h2 className="text-[11px] font-bold uppercase tracking-[0.25em] text-fg/35 mb-4">
             Ergebnis im Gutachten
           </h2>
           <dl className="space-y-2.5">
             {ergebnis.map(({ label, wert }) => (
-              <div key={label} className="flex items-baseline justify-between gap-4 border-b border-white/5 pb-2.5">
-                <dt className="text-white/55 text-[14px]">{label}</dt>
-                <dd className="font-display font-bold text-white text-[15px] whitespace-nowrap">{wert}</dd>
+              <div key={label} className="flex items-baseline justify-between gap-4 border-b border-fg/5 pb-2.5">
+                <dt className="text-fg/55 text-[14px]">{label}</dt>
+                <dd className="font-display font-bold text-fg text-[15px] whitespace-nowrap">{wert}</dd>
               </div>
             ))}
           </dl>
         </div>
 
-        {fazit && <p className="text-white/50 text-[14px] leading-relaxed mt-6 italic">{fazit}</p>}
+        {fazit && <p className="text-fg/50 text-[14px] leading-relaxed mt-6 italic">{fazit}</p>}
 
-        <p className="text-white/25 text-[12px] leading-relaxed mt-6">
+        <p className="text-fg/25 text-[12px] leading-relaxed mt-6">
           Eigene Aufnahmen aus dem Gutachten. Anonymisiert: Kennzeichen sind abgedeckt,
           Name und Hausnummer bewusst nicht angegeben.
         </p>

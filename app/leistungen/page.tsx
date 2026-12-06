@@ -246,7 +246,7 @@ const alleFaqs = saeulen.flatMap((s) => s.faqs);
 
 export default function LeistungenNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd
         data={[
           breadcrumbLd([{ name: "Leistungen", path: PATH }]),
@@ -281,12 +281,12 @@ export default function LeistungenNeu() {
             <a
               key={s.num}
               href={`#leistung-${s.num}`}
-              className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 hover:bg-white/[0.05] rounded-xl p-4 transition-all"
+              className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 hover:bg-fg/[0.05] rounded-xl p-4 transition-all"
             >
-              <span className="block font-display font-black text-[#E11D2F]/50 group-hover:text-[#E11D2F] text-[20px] mb-1 transition-colors">
+              <span className="block font-display font-black text-brand/50 group-hover:text-brand text-[20px] mb-1 transition-colors">
                 {s.num}
               </span>
-              <span className="block text-white/70 group-hover:text-white text-[13px] font-semibold leading-snug transition-colors">
+              <span className="block text-fg/70 group-hover:text-fg text-[13px] font-semibold leading-snug transition-colors">
                 {s.title}
               </span>
             </a>
@@ -301,31 +301,31 @@ export default function LeistungenNeu() {
             <article
               key={s.num}
               id={`leistung-${s.num}`}
-              className="scroll-mt-24 border-t border-white/8 pt-10 first:border-0 first:pt-0"
+              className="scroll-mt-24 border-t border-fg/8 pt-10 first:border-0 first:pt-0"
               data-reveal
             >
               <div className="grid lg:grid-cols-[auto,1fr] gap-x-10 gap-y-4">
-                <div className="font-display font-black text-[#E11D2F]/25 text-[64px] lg:text-[88px] leading-none select-none">
+                <div className="font-display font-black text-brand/25 text-[64px] lg:text-[88px] leading-none select-none">
                   {s.num}
                 </div>
 
                 <div>
-                  <p className="text-[10px] font-bold tracking-[0.25em] text-white/35 uppercase mb-2">
+                  <p className="text-[10px] font-bold tracking-[0.25em] text-fg/35 uppercase mb-2">
                     {s.kicker}
                   </p>
                   <h2 className="font-display font-black text-[26px] md:text-[34px] tracking-tight mb-4">
                     {s.title}
                   </h2>
-                  <p className="text-white/55 text-[15px] leading-relaxed mb-7 max-w-2xl">{s.lead}</p>
+                  <p className="text-fg/55 text-[15px] leading-relaxed mb-7 max-w-2xl">{s.lead}</p>
 
                   {/* Kennzahlen */}
-                  <div className="grid grid-cols-3 gap-px bg-white/8 rounded-xl overflow-hidden mb-7 max-w-md">
+                  <div className="grid grid-cols-3 gap-px bg-surface rounded-xl overflow-hidden mb-7 max-w-md">
                     {s.stats.map((st) => (
-                      <div key={st.label} className="bg-[#0A0A0D] px-3 py-4 text-center">
-                        <div className="font-display font-black text-white text-[19px] leading-none mb-1">
+                      <div key={st.label} className="bg-page px-3 py-4 text-center">
+                        <div className="font-display font-black text-fg text-[19px] leading-none mb-1">
                           {st.val}
                         </div>
-                        <div className="text-[10.5px] text-white/40 leading-tight">{st.label}</div>
+                        <div className="text-[10.5px] text-fg/40 leading-tight">{st.label}</div>
                       </div>
                     ))}
                   </div>
@@ -334,8 +334,8 @@ export default function LeistungenNeu() {
                   <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2.5 mb-7 max-w-2xl">
                     {s.checks.map((c) => (
                       <li key={c} className="flex items-start gap-2.5">
-                        <Check size={14} className="text-[#22c55e] stroke-[3] mt-1 flex-shrink-0" />
-                        <span className="text-[14px] text-white/65 leading-snug">{c}</span>
+                        <Check size={14} className="text-ok stroke-[3] mt-1 flex-shrink-0" />
+                        <span className="text-[14px] text-fg/65 leading-snug">{c}</span>
                       </li>
                     ))}
                   </ul>
@@ -343,9 +343,9 @@ export default function LeistungenNeu() {
                   {/* Häufige Frage zu dieser Leistung */}
                   <div className="space-y-2 mb-6 max-w-2xl">
                     {s.faqs.map((f) => (
-                      <div key={f.q} className="bg-white/[0.03] border border-white/8 rounded-lg p-4">
-                        <p className="text-[13.5px] font-semibold text-white mb-1.5">{f.q}</p>
-                        <p className="text-[13px] text-white/50 leading-relaxed">{f.a}</p>
+                      <div key={f.q} className="bg-surface border border-fg/8 rounded-lg p-4">
+                        <p className="text-[13.5px] font-semibold text-fg mb-1.5">{f.q}</p>
+                        <p className="text-[13px] text-fg/50 leading-relaxed">{f.a}</p>
                       </div>
                     ))}
                   </div>
@@ -353,7 +353,7 @@ export default function LeistungenNeu() {
                   {s.href && (
                     <Link
                       href={s.href}
-                      className="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#E11D2F] hover:text-white transition-colors"
+                      className="inline-flex items-center gap-1.5 text-[13px] font-bold text-brand hover:text-fg transition-colors"
                     >
                       Details zu {s.title} →
                     </Link>
@@ -366,11 +366,11 @@ export default function LeistungenNeu() {
       </section>
 
       {/* Eigene Detailseiten je Leistung */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">05</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Im Detail</span>
+            <span className="font-display font-black text-brand text-[15px]">05</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Im Detail</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -378,7 +378,7 @@ export default function LeistungenNeu() {
           >
             Jede Leistung ausführlich erklärt.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Zu jedem Bereich gibt es eine eigene Seite mit Ablauf, Kosten und den häufigsten Fragen.
           </p>
 
@@ -387,16 +387,16 @@ export default function LeistungenNeu() {
               <Link
                 key={href}
                 href={href}
-                className="group flex flex-col bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 hover:bg-white/[0.05] rounded-xl p-6 transition-all hover:-translate-y-1"
+                className="group flex flex-col bg-surface border border-fg/8 hover:border-[#E11D2F]/40 hover:bg-fg/[0.05] rounded-xl p-6 transition-all hover:-translate-y-1"
                 data-reveal
                 style={{ transitionDelay: `${(i % 2) * 80}ms` }}
               >
-                <span className="font-display font-black text-[#E11D2F]/40 group-hover:text-[#E11D2F] text-[22px] mb-3 transition-colors">
+                <span className="font-display font-black text-brand/40 group-hover:text-brand text-[22px] mb-3 transition-colors">
                   {num}
                 </span>
                 <h3 className="font-display font-bold text-[18px] mb-2">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed mb-4 flex-1">{text}</p>
-                <span className="text-[12.5px] font-bold text-white/35 group-hover:text-[#E11D2F] transition-colors">
+                <p className="text-fg/50 text-[13.5px] leading-relaxed mb-4 flex-1">{text}</p>
+                <span className="text-[12.5px] font-bold text-fg/35 group-hover:text-brand transition-colors">
                   Mehr erfahren →
                 </span>
               </Link>
@@ -406,11 +406,11 @@ export default function LeistungenNeu() {
       </section>
 
       {/* Unsere Arbeitsweise */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">06</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">
+            <span className="font-display font-black text-brand text-[15px]">06</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">
               Unsere Arbeitsweise
             </span>
           </div>
@@ -420,7 +420,7 @@ export default function LeistungenNeu() {
           >
             Gründlich statt oberflächlich.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Was ein Gutachten wirklich wert ist, entscheidet sich im Detail — in dem, was dokumentiert
             und sauber hergeleitet wurde.
           </p>
@@ -429,18 +429,18 @@ export default function LeistungenNeu() {
             {qualitaeten.map(({ icon: Icon, num, title, text }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-6 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${(i % 2) * 90}ms` }}
               >
                 <div className="flex items-center justify-between mb-5">
                   <div className="w-10 h-10 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center">
-                    <Icon size={18} className="text-[#E11D2F]" />
+                    <Icon size={18} className="text-brand" />
                   </div>
-                  <span className="font-display font-black text-[#E11D2F]/30 text-[22px]">{num}</span>
+                  <span className="font-display font-black text-brand/30 text-[22px]">{num}</span>
                 </div>
                 <h3 className="font-display font-bold text-[17px] mb-2">{title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -448,7 +448,7 @@ export default function LeistungenNeu() {
       </section>
 
       {/* Ablauf */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(24px,4vw,36px)] leading-[1.1] mb-12"
@@ -460,11 +460,11 @@ export default function LeistungenNeu() {
             {ablauf.map((a, i) => (
               <div key={a.num} data-reveal style={{ transitionDelay: `${i * 70}ms` }}>
                 <div className="flex items-center gap-3 mb-3">
-                  <span className="font-display font-black text-[#E11D2F] text-[22px]">{a.num}</span>
-                  <span className="flex-1 h-px bg-white/10" />
+                  <span className="font-display font-black text-brand text-[22px]">{a.num}</span>
+                  <span className="flex-1 h-px bg-fg/10" />
                 </div>
                 <h3 className="font-display font-bold text-[15px] mb-2">{a.title}</h3>
-                <p className="text-white/50 text-[13px] leading-relaxed">{a.text}</p>
+                <p className="text-fg/50 text-[13px] leading-relaxed">{a.text}</p>
               </div>
             ))}
           </div>
@@ -472,19 +472,19 @@ export default function LeistungenNeu() {
       </section>
 
       {/* Abschluss-CTA */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Unsicher, welches Gutachten Sie brauchen?
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Sagen Sie uns kurz, was passiert ist — wir ordnen den Fall ein. Kostenlos und unverbindlich.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -493,7 +493,7 @@ export default function LeistungenNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp
@@ -503,9 +503,9 @@ export default function LeistungenNeu() {
       </section>
 
       {/* ============ FAHRZEUGKLASSEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-white/6">
+      <section className="px-5 py-20 md:py-24 border-t border-fg/6">
         <div className="max-w-4xl mx-auto">
-          <p className="text-[11px] font-bold tracking-[0.3em] text-white/35 uppercase text-center mb-4" data-reveal>
+          <p className="text-[11px] font-bold tracking-[0.3em] text-fg/35 uppercase text-center mb-4" data-reveal>
             Nach Fahrzeugart
           </p>
           <h2
@@ -514,7 +514,7 @@ export default function LeistungenNeu() {
           >
             Nicht jedes Fahrzeug ist ein Pkw.
           </h2>
-          <p className="text-white/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-10" data-reveal>
+          <p className="text-fg/45 text-[15.5px] leading-relaxed text-center max-w-xl mx-auto mb-10" data-reveal>
             Motorrad, Wohnmobil, Transporter und Oldtimer werden anders bewertet als ein Auto. Für jede Klasse
             gibt es eine eigene Seite mit den Punkten, auf die es dort ankommt.
           </p>
@@ -523,12 +523,12 @@ export default function LeistungenNeu() {
               <Link
                 key={f.href}
                 href={f.href}
-                className="group bg-white/[0.03] border border-white/8 hover:border-[#E11D2F]/40 rounded-xl p-6 transition-all hover:-translate-y-0.5"
+                className="group bg-surface border border-fg/8 hover:border-[#E11D2F]/40 rounded-xl p-6 transition-all hover:-translate-y-0.5"
               >
-                <p className="font-display font-bold text-[16.5px] mb-1.5 group-hover:text-[#E11D2F] transition-colors">
+                <p className="font-display font-bold text-[16.5px] mb-1.5 group-hover:text-brand transition-colors">
                   {f.title}
                 </p>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{f.text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{f.text}</p>
               </Link>
             ))}
           </div>

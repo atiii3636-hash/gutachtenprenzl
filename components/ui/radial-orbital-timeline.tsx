@@ -114,10 +114,10 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
 
   const getStatusStyles = (status: TimelineItem["status"]): string => {
     switch (status) {
-      case "completed": return "text-white bg-[#E11D2F] border-[#E11D2F]";
-      case "in-progress": return "text-white bg-[#1E3A5F] border-[#2563EB]";
-      case "pending": return "text-white/60 bg-white/5 border-white/20";
-      default: return "text-white/60 bg-white/5 border-white/20";
+      case "completed": return "text-fg bg-[#E11D2F] on-dark border-[#E11D2F]";
+      case "in-progress": return "text-fg bg-[#1E3A5F] border-[#2563EB]";
+      case "pending": return "text-fg/60 bg-surface border-fg/20";
+      default: return "text-fg/60 bg-surface border-fg/20";
     }
   };
 
@@ -142,7 +142,7 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
           <div className="absolute w-14 h-14 rounded-full flex items-center justify-center z-10">
             <div className="absolute w-14 h-14 rounded-full border border-[#E11D2F]/30 animate-ping opacity-40" />
             <div className="absolute w-20 h-20 rounded-full border border-[#E11D2F]/15 animate-ping opacity-20" style={{ animationDelay: "0.7s" }} />
-            <div className="w-12 h-12 rounded-full bg-black border-2 border-[#E11D2F]/60 flex items-center justify-center shadow-lg shadow-[#E11D2F]/20 overflow-hidden p-1.5">
+            <div className="w-12 h-12 rounded-full bg-black on-dark border-2 border-[#E11D2F]/60 flex items-center justify-center shadow-lg shadow-[#E11D2F]/20 overflow-hidden p-1.5">
               <Image
                 src="/logos/logo-icon.png"
                 alt="GP"
@@ -154,7 +154,7 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
           </div>
 
           {/* Orbit ring */}
-          <div className="absolute w-[380px] h-[380px] rounded-full border border-white/8" />
+          <div className="absolute w-[380px] h-[380px] rounded-full border border-fg/8" />
 
           {timelineData.map((item, index) => {
             const position = calculateNodePosition(index, timelineData.length);
@@ -194,14 +194,14 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
                   className={`
                     w-10 h-10 rounded-full flex items-center justify-center border-2 transition-all duration-300
                     ${isExpanded
-                      ? "bg-[#E11D2F] border-[#E11D2F] scale-150 shadow-lg shadow-[#E11D2F]/40"
+                      ? "bg-[#E11D2F] on-dark border-[#E11D2F] scale-150 shadow-lg shadow-[#E11D2F]/40"
                       : isRelated
                       ? "bg-[#E11D2F]/20 border-[#E11D2F] animate-pulse"
-                      : "bg-[#0F172A] border-white/25 hover:border-white/50"
+                      : "bg-[#0F172A] border-fg/25 hover:border-fg/50"
                     }
                   `}
                 >
-                  <Icon size={15} className={isExpanded ? "text-white" : "text-white/80"} />
+                  <Icon size={15} className={isExpanded ? "text-fg" : "text-fg/80"} />
                 </div>
 
                 {/* Label */}
@@ -209,7 +209,7 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
                   className={`
                     absolute top-12 left-1/2 -translate-x-1/2 whitespace-nowrap
                     text-sm font-bold tracking-wide transition-all duration-300
-                    ${isExpanded ? "text-white scale-110" : "text-white/75"}
+                    ${isExpanded ? "text-fg scale-110" : "text-fg/75"}
                   `}
                 >
                   {item.date}
@@ -218,7 +218,7 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
                   className={`
                     absolute top-[4.5rem] left-1/2 -translate-x-1/2 whitespace-nowrap
                     text-[11px] font-medium tracking-wide transition-all duration-300
-                    ${isExpanded ? "text-white/90" : "text-white/45"}
+                    ${isExpanded ? "text-fg/90" : "text-fg/45"}
                   `}
                 >
                   {item.title}
@@ -226,28 +226,28 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
 
                 {/* Expanded card */}
                 {isExpanded && (
-                  <Card className="absolute top-16 left-1/2 -translate-x-1/2 w-60 bg-[#0E1520]/95 backdrop-blur-xl border-white/10 shadow-2xl shadow-black/50 overflow-visible">
+                  <Card className="absolute top-16 left-1/2 -translate-x-1/2 w-60 bg-[#0E1520]/95 backdrop-blur-xl border-fg/10 shadow-2xl shadow-black/50 overflow-visible">
                     <div className="absolute -top-2 left-1/2 -translate-x-1/2 w-px h-2 bg-[#E11D2F]/60" />
                     <CardHeader className="pb-2 pt-4 px-4">
                       <div className="flex justify-between items-center gap-2">
                         <Badge className={`px-2 py-0.5 text-[11px] ${getStatusStyles(item.status)}`}>
                           {getStatusLabel(item.status)}
                         </Badge>
-                        <span className="text-[12px] font-bold text-[#E11D2F]">{item.date}</span>
+                        <span className="text-[12px] font-bold text-brand">{item.date}</span>
                       </div>
-                      <CardTitle className="text-base mt-2 text-white">{item.title}</CardTitle>
+                      <CardTitle className="text-base mt-2 text-fg">{item.title}</CardTitle>
                     </CardHeader>
-                    <CardContent className="text-[13px] text-white/75 px-4 pb-4">
+                    <CardContent className="text-[13px] text-fg/75 px-4 pb-4">
                       <p className="leading-relaxed">{item.content}</p>
 
-                      <div className="mt-3 pt-3 border-t border-white/8">
+                      <div className="mt-3 pt-3 border-t border-fg/8">
                         <div className="flex justify-between items-center text-xs mb-1.5">
-                          <span className="flex items-center gap-1 text-white/50">
+                          <span className="flex items-center gap-1 text-fg/50">
                             <Zap size={9} />Priorität
                           </span>
-                          <span className="font-mono text-white/50">{item.energy}%</span>
+                          <span className="font-mono text-fg/50">{item.energy}%</span>
                         </div>
-                        <div className="w-full h-0.5 bg-white/8 rounded-full overflow-hidden">
+                        <div className="w-full h-0.5 bg-surface rounded-full overflow-hidden">
                           <div
                             className="h-full bg-gradient-to-r from-[#E11D2F] to-[#E11D2F]/50 rounded-full"
                             style={{ width: `${item.energy}%` }}
@@ -256,10 +256,10 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
                       </div>
 
                       {item.relatedIds.length > 0 && (
-                        <div className="mt-3 pt-3 border-t border-white/8">
+                        <div className="mt-3 pt-3 border-t border-fg/8">
                           <div className="flex items-center gap-1 mb-2">
-                            <Link size={9} className="text-white/40" />
-                            <span className="text-[10px] uppercase tracking-wider text-white/40">Nächster Schritt</span>
+                            <Link size={9} className="text-fg/40" />
+                            <span className="text-[10px] uppercase tracking-wider text-fg/40">Nächster Schritt</span>
                           </div>
                           <div className="flex flex-wrap gap-1">
                             {item.relatedIds.map((relatedId) => {
@@ -269,11 +269,11 @@ export default function RadialOrbitalTimeline({ timelineData }: RadialOrbitalTim
                                   key={relatedId}
                                   variant="outline"
                                   size="sm"
-                                  className="h-6 px-2 py-0 text-[10px] rounded border-white/15 bg-transparent hover:bg-white/8 text-white/60 hover:text-white transition-all"
+                                  className="h-6 px-2 py-0 text-[10px] rounded border-fg/15 bg-transparent hover:bg-surface text-fg/60 hover:text-fg transition-all"
                                   onClick={(e) => { e.stopPropagation(); toggleItem(relatedId); }}
                                 >
                                   {related?.title}
-                                  <ArrowRight size={8} className="ml-1 text-white/40" />
+                                  <ArrowRight size={8} className="ml-1 text-fg/40" />
                                 </Button>
                               );
                             })}

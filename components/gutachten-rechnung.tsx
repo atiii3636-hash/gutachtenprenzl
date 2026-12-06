@@ -1,0 +1,98 @@
+"use client";
+
+import { useState } from "react";
+import Image from "next/image";
+import { CheckCircle2, MinusCircle } from "lucide-react";
+
+/* Ein echter Fall (Hyundai i10, Spandau, November 2026, anonymisiert) als Rechenblatt
+   mit Umschalter: Was steht im Werkstatt-Angebot, was im Gutachten. */
+
+const posten: { name: string; wert: number | null; imAngebot: boolean }[] = [
+  { name: "Reparaturkosten", wert: 4857.34, imAngebot: true },
+  { name: "Wertminderung", wert: 612, imAngebot: false },
+  { name: "Nutzungsausfall oder Mietwagen", wert: null, imAngebot: false },
+  { name: "Kostenpauschale", wert: null, imAngebot: false },
+];
+
+const eur = (n: number) =>
+  n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
+
+export default function GutachtenRechnung() {
+  const [gutachten, setGutachten] = useState(true);
+  const summe = posten.reduce((s, p) => s + ((gutachten || p.imAngebot) && p.wert ? p.wert : 0), 0);
+
+  return (
+    <figure className="bg-white on-light rounded-[26px] shadow-[var(--sh)] overflow-hidden m-0" aria-labelledby="rechnung-titel">
+      <div className="px-6 pt-5 pb-6">
+        <div className="flex items-center justify-between gap-3 mb-3">
+          <h4 id="rechnung-titel" className="font-display font-bold text-[16.5px] tracking-tight">
+            Hyundai i10, Spandau, November 2026
+          </h4>
+          <Image src="/logos/logo-full-dark.png" alt="" width={453} height={98} className="h-[18px] w-auto" />
+        </div>
+
+        <div className="relative grid grid-cols-2 bg-[#f2f2f5] rounded-[10px] p-0.5" role="radiogroup" aria-label="Abrechnung nach">
+          <i
+            aria-hidden="true"
+            className={`absolute top-0.5 bottom-0.5 left-0.5 w-[calc(50%-2px)] bg-white rounded-lg shadow-[0_1px_3px_rgba(0,0,0,0.16)] transition-transform duration-300 ${gutachten ? "translate-x-full" : ""}`}
+          />
+          {[
+            { label: "Werkstatt-Angebot", v: false },
+            { label: "Gutachten", v: true },
+          ].map((b) => (
+            <button
+              key={b.label}
+              type="button"
+              role="radio"
+              aria-checked={gutachten === b.v}
+              onClick={() => setGutachten(b.v)}
+              className="relative z-10 min-h-[40px] text-[14px] font-bold rounded-lg"
+            >
+              {b.label}
+            </button>
+          ))}
+        </div>
+
+        <ul className="mt-3" aria-live="polite">
+          {posten.map((p) => {
+            const an = gutachten || p.imAngebot;
+            return (
+              <li
+                key={p.name}
+                className={`grid grid-cols-[22px_minmax(0,1fr)_auto] gap-2.5 items-center py-2.5 border-b border-[#e5e5ea] text-[15.5px] ${an ? "" : "text-[#86868b]"}`}
+              >
+                {an ? (
+                  <CheckCircle2 size={20} className="text-ok" aria-label="enthalten" />
+                ) : (
+                  <MinusCircle size={20} aria-label="nicht enthalten" />
+                )}
+                <span>{p.name}</span>
+                <span className={`tabular-nums whitespace-nowrap text-right ${an ? "font-bold" : "font-medium"}`}>
+                  {an ? (p.wert === null ? "wird berechnet" : eur(p.wert)) : "fehlt"}
+                </span>
+              </li>
+            );
+          })}
+          {gutachten && (
+            <li className="grid grid-cols-[22px_minmax(0,1fr)_auto] gap-2.5 items-center py-2.5 text-[15.5px]">
+              <CheckCircle2 size={20} className="text-ok" aria-label="enthalten" />
+              <span>Gutachterhonorar für Sie</span>
+              <span className="tabular-nums font-bold">0 €</span>
+            </li>
+          )}
+        </ul>
+
+        <div className="flex justify-between items-baseline gap-3 mt-1 pt-3 border-t-2 border-ink">
+          <span>Ausgewiesen</span>
+          <b className="font-display text-[27px] tracking-tight tabular-nums whitespace-nowrap">
+            {eur(summe)}
+            {gutachten ? " +" : ""}
+          </b>
+        </div>
+        <p className="text-[13px] text-fg/60 mt-2.5 leading-snug">
+          Zahlen aus einem echten Fall vom November 2026, anonymisiert. Nutzungsausfall und Pauschale hängen vom Einzelfall ab.
+        </p>
+      </div>
+    </figure>
+  );
+}

@@ -79,7 +79,7 @@ const fakten = [
 
 export default function UeberUnsNeu() {
   return (
-    <main className="min-h-screen bg-[#050507] text-white">
+    <main className="min-h-screen bg-page text-fg">
       <JsonLd data={[breadcrumbLd([{ name: "Über uns", path: PATH }]), aboutPageLd(PATH)]} />
 
       <NavbarNeu />
@@ -97,11 +97,11 @@ export default function UeberUnsNeu() {
       />
 
       {/* ============ 01 · DER INHABER ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">01</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Der Inhaber</span>
+            <span className="font-display font-black text-brand text-[15px]">01</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Der Inhaber</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -122,7 +122,7 @@ export default function UeberUnsNeu() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5">
-                <p className="text-[10px] font-bold tracking-[0.25em] text-white/60 mb-1">
+                <p className="text-[10px] font-bold tracking-[0.25em] text-fg/60 mb-1">
                   INHABER · SACHVERSTÄNDIGER
                 </p>
                 <p className="font-display font-black text-[26px] leading-none">Atakan Arslan</p>
@@ -131,11 +131,11 @@ export default function UeberUnsNeu() {
 
             {/* Text */}
             <div data-reveal style={{ transitionDelay: "100ms" }}>
-              <div className="space-y-4 text-white/60 text-[15px] leading-relaxed mb-8">
+              <div className="space-y-4 text-fg/60 text-[15px] leading-relaxed mb-8">
                 <p>
                   Verantwortlicher Sachverständiger ist{" "}
-                  <strong className="text-white font-semibold">Atakan Arslan</strong>. Er ist vom{" "}
-                  <strong className="text-white font-semibold">TÜV Rheinland zertifiziert</strong> und erstellt
+                  <strong className="text-fg font-semibold">Atakan Arslan</strong>. Er ist vom{" "}
+                  <strong className="text-fg font-semibold">TÜV Rheinland zertifiziert</strong> und erstellt
                   Gutachten, die deutsche Versicherungen im Regelfall anerkennen und die vor Gericht verwertbar sind.
                 </p>
                 <p>
@@ -154,14 +154,14 @@ export default function UeberUnsNeu() {
                 {fakten.map(({ icon: Icon, label, value }) => (
                   <div
                     key={label}
-                    className="flex items-start gap-3.5 bg-white/[0.03] border border-white/8 rounded-xl p-4"
+                    className="flex items-start gap-3.5 bg-surface border border-fg/8 rounded-xl p-4"
                   >
                     <div className="w-9 h-9 rounded-lg bg-[#E11D2F]/10 flex items-center justify-center flex-shrink-0">
-                      <Icon size={16} className="text-[#E11D2F]" />
+                      <Icon size={16} className="text-brand" />
                     </div>
                     <div>
-                      <p className="text-[13.5px] font-semibold text-white leading-snug">{label}</p>
-                      <p className="text-[12.5px] text-white/40 leading-snug mt-0.5">{value}</p>
+                      <p className="text-[13.5px] font-semibold text-fg leading-snug">{label}</p>
+                      <p className="text-[12.5px] text-fg/40 leading-snug mt-0.5">{value}</p>
                     </div>
                   </div>
                 ))}
@@ -172,11 +172,11 @@ export default function UeberUnsNeu() {
       </section>
 
       {/* ============ 02 · UNSER WEG ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">02</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Unser Weg</span>
+            <span className="font-display font-black text-brand text-[15px]">02</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Unser Weg</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -189,11 +189,11 @@ export default function UeberUnsNeu() {
             {weg.map((w, i) => (
               <div key={w.num} data-reveal style={{ transitionDelay: `${i * 80}ms` }}>
                 <div className="flex items-center gap-3 mb-4">
-                  <span className="font-display font-black text-[#E11D2F] text-[24px] leading-none">{w.num}</span>
-                  <span className="flex-1 h-px bg-white/10" />
+                  <span className="font-display font-black text-brand text-[24px] leading-none">{w.num}</span>
+                  <span className="flex-1 h-px bg-fg/10" />
                 </div>
                 <h3 className="font-display font-bold text-[16px] mb-2.5">{w.title}</h3>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{w.text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{w.text}</p>
               </div>
             ))}
           </div>
@@ -201,11 +201,11 @@ export default function UeberUnsNeu() {
       </section>
 
       {/* ============ 03 · HALTUNG ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">03</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Was uns trägt</span>
+            <span className="font-display font-black text-brand text-[15px]">03</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Was uns trägt</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-14"
@@ -218,16 +218,16 @@ export default function UeberUnsNeu() {
             {haltung.map(({ num, wort, satz, text }, i) => (
               <div
                 key={num}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
+                className="bg-surface border border-fg/8 rounded-xl p-7 hover:border-[#E11D2F]/30 transition-colors"
                 data-reveal
                 style={{ transitionDelay: `${i * 90}ms` }}
               >
                 <div className="flex items-baseline justify-between mb-6">
-                  <span className="font-display font-black text-[#E11D2F]/40 text-[26px]">{num}</span>
-                  <span className="text-[11px] font-black tracking-[0.3em] text-[#E11D2F] uppercase">{wort}</span>
+                  <span className="font-display font-black text-brand/40 text-[26px]">{num}</span>
+                  <span className="text-[11px] font-black tracking-[0.3em] text-brand uppercase">{wort}</span>
                 </div>
                 <p className="font-display font-bold text-[19px] leading-snug mb-3">{satz}</p>
-                <p className="text-white/50 text-[13.5px] leading-relaxed">{text}</p>
+                <p className="text-fg/50 text-[13.5px] leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -235,11 +235,11 @@ export default function UeberUnsNeu() {
       </section>
 
       {/* ============ 04 · BÜRO & EINSATZGEBIET ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">04</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Das Büro</span>
+            <span className="font-display font-black text-brand text-[15px]">04</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Das Büro</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4"
@@ -247,7 +247,7 @@ export default function UeberUnsNeu() {
           >
             Fester Sitz in Prenzlauer Berg.
           </h2>
-          <p className="text-white/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
+          <p className="text-fg/50 text-[16px] text-center max-w-xl mx-auto mb-12 leading-relaxed" data-reveal>
             Sie müssen nicht zu uns kommen — in den meisten Fällen fahren wir zu Ihnen. Trotzdem gibt es
             eine feste Adresse, an der Sie uns antreffen.
           </p>
@@ -263,23 +263,23 @@ export default function UeberUnsNeu() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
               <div className="absolute bottom-5 left-5">
-                <p className="text-[10px] font-bold tracking-[0.25em] text-white/60 mb-1">
+                <p className="text-[10px] font-bold tracking-[0.25em] text-fg/60 mb-1">
                   PRENZLAUER ALLEE 88 · 10405 BERLIN
                 </p>
                 <p className="font-display font-bold text-[20px]">Unser Anlaufpunkt</p>
               </div>
             </div>
 
-            <div className="bg-white/[0.03] border border-white/8 rounded-xl p-7 flex flex-col justify-center" data-reveal style={{ transitionDelay: "100ms" }}>
-              <MapPin size={22} className="text-[#E11D2F] mb-4" />
+            <div className="bg-surface border border-fg/8 rounded-xl p-7 flex flex-col justify-center" data-reveal style={{ transitionDelay: "100ms" }}>
+              <MapPin size={22} className="text-brand mb-4" />
               <h3 className="font-display font-bold text-[18px] mb-3">Berlinweit unterwegs</h3>
-              <p className="text-white/50 text-[13.5px] leading-relaxed mb-5">
+              <p className="text-fg/50 text-[13.5px] leading-relaxed mb-5">
                 Von Pankow bis Spandau, von Mitte bis Köpenick: Wir begutachten Ihr Fahrzeug dort, wo es
                 steht — zu Hause, in der Werkstatt oder direkt am Unfallort.
               </p>
               <Link
                 href="/standorte"
-                className="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#E11D2F] hover:text-white transition-colors"
+                className="inline-flex items-center gap-1.5 text-[13px] font-bold text-brand hover:text-fg transition-colors"
               >
                 Einsatzgebiet ansehen →
               </Link>
@@ -289,11 +289,11 @@ export default function UeberUnsNeu() {
       </section>
 
       {/* ============ 05 · STIMMEN ============ */}
-      <section className="px-5 py-20 border-t border-white/6">
+      <section className="px-5 py-20 border-t border-fg/6">
         <div className="max-w-5xl mx-auto">
           <div className="flex items-center justify-center gap-3 mb-4" data-reveal>
-            <span className="font-display font-black text-[#E11D2F] text-[15px]">05</span>
-            <span className="text-[11px] font-bold tracking-[0.3em] text-white/40 uppercase">Kundenstimmen</span>
+            <span className="font-display font-black text-brand text-[15px]">05</span>
+            <span className="text-[11px] font-bold tracking-[0.3em] text-fg/40 uppercase">Kundenstimmen</span>
           </div>
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-10"
@@ -308,8 +308,8 @@ export default function UeberUnsNeu() {
                 <Star key={i} size={17} className="fill-[#FBBC04] text-[#FBBC04]" />
               ))}
             </span>
-            <span className="text-white/55 text-[14px]">
-              <strong className="text-white font-bold">5,0</strong> · {REVIEW_COUNT} Bewertungen auf Google
+            <span className="text-fg/55 text-[14px]">
+              <strong className="text-fg font-bold">5,0</strong> · {REVIEW_COUNT} Bewertungen auf Google
             </span>
           </div>
 
@@ -319,7 +319,7 @@ export default function UeberUnsNeu() {
             {REVIEWS.slice(6, 9).map(({ name, text, sterne, monat }, i) => (
               <figure
                 key={name}
-                className="bg-white/[0.03] border border-white/8 rounded-xl p-6 flex flex-col"
+                className="bg-surface border border-fg/8 rounded-xl p-6 flex flex-col"
                 data-reveal
                 style={{ transitionDelay: `${i * 80}ms` }}
               >
@@ -328,12 +328,12 @@ export default function UeberUnsNeu() {
                     <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />
                   ))}
                 </div>
-                <blockquote className="text-white/60 text-[13.5px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
+                <blockquote className="text-fg/60 text-[13.5px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
                   „{text}“
                 </blockquote>
-                <figcaption className="text-[12px] font-bold tracking-[0.15em] text-white/70 uppercase">
+                <figcaption className="text-[12px] font-bold tracking-[0.15em] text-fg/70 uppercase">
                   {name}
-                  <span className="block text-[11px] font-semibold tracking-normal normal-case text-white/35 mt-1">
+                  <span className="block text-[11px] font-semibold tracking-normal normal-case text-fg/35 mt-1">
                     {monat} · Google
                   </span>
                 </figcaption>
@@ -344,19 +344,19 @@ export default function UeberUnsNeu() {
       </section>
 
       {/* ============ CTA ============ */}
-      <section className="relative px-5 py-20 md:py-24 border-t border-white/6 overflow-hidden">
+      <section className="relative px-5 py-20 md:py-24 border-t border-fg/6 overflow-hidden">
         <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#E11D2F]/10 rounded-full blur-[150px] pointer-events-none" />
         <div className="relative max-w-2xl mx-auto text-center" data-reveal>
           <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.5vw,42px)] leading-[1.08] mb-4">
             Lernen Sie uns kennen.
           </h2>
-          <p className="text-white/50 text-[16px] mb-8 leading-relaxed">
+          <p className="text-fg/50 text-[16px] mb-8 leading-relaxed">
             Ein Anruf genügt — Sie sprechen direkt mit Ihrem Sachverständigen, nicht mit einer Zentrale.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href={PHONE_HREF}
-              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] hover:bg-[#C11527] text-white font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.35)] transition-all hover:-translate-y-0.5"
             >
               <Phone size={17} />
               Jetzt anrufen
@@ -365,7 +365,7 @@ export default function UeberUnsNeu() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1FAF54] text-white font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
             >
               <MessageCircle size={17} />
               WhatsApp
