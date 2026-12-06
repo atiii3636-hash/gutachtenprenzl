@@ -742,6 +742,277 @@ export const ratgeberContent: RatgeberContent[] = [
       { href: "/werkstattbindung-versicherung", label: "Werkstattbindung", sub: "Wer die Werkstatt wählt" },
     ],
   },
+  /* ------------------------------------------------------------------ */
+  // Neu 06.12.2026: drei Fragen, die Geschädigte am Telefon am häufigsten
+  // stellen und für die es bisher keine eigene Seite gab. Ich-Form von
+  // Atakan Arslan, nur Angaben, die an anderer Stelle der Seite schon belegt sind.
+  {
+    slug: "wer-zahlt-kfz-gutachter",
+    kicker: "Kosten",
+    title: "Wer zahlt den Gutachter",
+    titleAccent: "nach einem Unfall?",
+    lead: "Die kurze Antwort: Wenn Sie den Unfall nicht verschuldet haben, zahlt die Versicherung des Verursachers. Die längere Antwort hängt an drei Fragen, die ich jedem Anrufer stelle, bevor ich losfahre.",
+    image: "/foto3.jpg",
+    metaTitle: "Wer zahlt den Kfz-Gutachter nach einem Unfall?",
+    metaDescription:
+      "Unverschuldeter Unfall, Teilschuld, Kasko, Parkschaden: wer das Gutachten bezahlt, wann Sie nichts vorstrecken und wann Sie es selbst tragen. Erklärt vom Sachverständigen.",
+    keywords: [
+      "wer zahlt kfz gutachter",
+      "wer bezahlt gutachter nach unfall",
+      "gutachterkosten unverschuldeter unfall",
+      "gutachter kosten versicherung gegner",
+      "gutachter teilschuld wer zahlt",
+    ],
+    stand: "2026-12-06",
+    standLabel: "6. Dezember 2026",
+    direktantwort:
+      "Bei einem unverschuldeten Unfall zahlt die Haftpflichtversicherung des Unfallverursachers das Gutachten. Mein Honorar gehört zum Schaden, genau wie die Reparatur. Ich rechne direkt mit der Versicherung ab, Sie zahlen nichts vor. Ausnahmen sind Teilschuld, eigenes Verschulden, Kaskoschäden und Kleinschäden unter rund 750 Euro.",
+    abschnitte: [
+      {
+        h2: "Der Normalfall: Sie sind unschuldig",
+        absaetze: [
+          "Wer einen Unfall verursacht, muss den Schaden ersetzen, den er angerichtet hat. Dazu gehört nicht nur die Reparatur, sondern alles, was nötig ist, um den Schaden festzustellen. Das Gutachten ist so ein Posten. Die Versicherung des Verursachers muss es deshalb genauso bezahlen wie die Werkstattrechnung.",
+          "In der Praxis läuft das so: Sie beauftragen mich, ich schaue mir das Auto an und schreibe das Gutachten. Das Gutachten und meine Rechnung schicke ich direkt an die gegnerische Versicherung. Sie bekommen eine Kopie, müssen aber nichts überweisen und auf nichts warten.",
+          "Wichtig ist dabei: Den Gutachter wählen Sie aus, nicht die Versicherung. Ruft die gegnerische Versicherung an und bietet Ihnen einen eigenen Gutachter an, dürfen Sie das ablehnen. Dessen Kosten wären übrigens auch nicht Ihre, aber er arbeitet eben in ihrem Auftrag.",
+        ],
+      },
+      {
+        h2: "Wenn die Schuld geteilt wird",
+        absaetze: [
+          "Nicht jeder Unfall ist eindeutig. Bei Spurwechseln, beim Ausparken oder an Kreuzungen ohne Zeugen kommt am Ende oft eine Quote heraus, zum Beispiel 70 zu 30. Dann wird alles nach dieser Quote aufgeteilt, auch mein Honorar. Die Versicherung des Gegners zahlt 70 Prozent, die restlichen 30 Prozent bleiben bei Ihnen.",
+          "Das sage ich am Telefon immer vorher. Bei einem kleinen Schaden mit unklarer Schuldfrage kann es sein, dass ein volles Gutachten sich für Sie nicht rechnet. Dann schauen wir gemeinsam, ob ein Kurzgutachten reicht.",
+        ],
+      },
+      {
+        h2: "Wann Sie das Gutachten selbst bezahlen",
+        absaetze: [
+          "Es gibt Fälle, in denen keine fremde Versicherung einspringt. Das ist kein Grund, auf ein Gutachten zu verzichten, aber Sie sollten es vorher wissen.",
+        ],
+        liste: [
+          "Sie haben den Unfall selbst verursacht. Dann zahlt niemand Ihren eigenen Schaden, außer Ihre Vollkasko.",
+          "Kaskoschaden: Ihre eigene Versicherung zahlt nach ihren Vertragsbedingungen. Einen selbst beauftragten Gutachter übernimmt sie meistens nur, wenn sie vorher zugestimmt hat. Rufen Sie dort also zuerst an.",
+          "Parkschaden oder Fahrerflucht ohne bekannten Verursacher: Dann gibt es niemanden, bei dem man das Gutachten einfordern kann. Ob sich eines über die Vollkasko lohnt, hängt von Ihrer Selbstbeteiligung ab.",
+          "Wertgutachten, etwa vor einem Verkauf oder für eine Erbschaft. Das hat mit einem Unfall nichts zu tun und ist immer privat.",
+        ],
+        hinweis:
+          "Als Selbstzahler liegen Sie bei mir je nach Schadenhöhe ungefähr zwischen 250 und 1.250 Euro. Den genauen Preis sage ich Ihnen vorher am Telefon, nicht erst mit der Rechnung.",
+      },
+      {
+        h2: "Die Grenze bei kleinen Schäden",
+        absaetze: [
+          "Bei ganz kleinen Schäden muss die Versicherung kein vollständiges Gutachten bezahlen. Die Gerichte sehen die Grenze ungefähr bei 750 Euro. Darunter reicht ein Kostenvoranschlag oder ein Kurzgutachten, und mehr wird auch nicht erstattet.",
+          "Das Problem ist, dass man von außen oft nicht sieht, auf welcher Seite der Grenze man liegt. Eine kleine Delle im Stoßfänger kostet schnell mehr, wenn dahinter Halter gebrochen sind oder ein Parksensor sitzt. Schicken Sie mir in so einem Fall ein paar Fotos per WhatsApp. Ich sage Ihnen kostenlos, was ich dazu raten würde.",
+        ],
+      },
+      {
+        h2: "Und wenn die Versicherung mein Honorar kürzt?",
+        absaetze: [
+          "Das kommt vor, bei klarer Haftung aber selten. Rechtlich ist es so: Den Auftrag haben Sie erteilt, also schulden Sie mir das Honorar erst einmal selbst, und die Versicherung muss es Ihnen ersetzen. Gerichte halten ein übliches Honorar regelmäßig für erstattungsfähig, solange es für einen Laien nicht erkennbar überhöht war.",
+          "Wenn eine Versicherung kürzt, kümmere ich mich zuerst selbst darum und schreibe eine Stellungnahme. Reicht das nicht, hilft ein Anwalt für Verkehrsrecht. Auch dessen Kosten muss bei einem unverschuldeten Unfall der Verursacher tragen.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Muss ich das Gutachten vorstrecken?",
+        a: "Bei einem unverschuldeten Unfall nein. Ich rechne direkt mit der gegnerischen Versicherung ab. Sie bekommen das Gutachten, die Versicherung bekommt meine Rechnung.",
+      },
+      {
+        q: "Zahlt die Versicherung auch, wenn ihr eigener Gutachter schon da war?",
+        a: "Ja, solange das Auto noch nicht repariert ist, können Sie trotzdem einen eigenen Gutachter beauftragen. Sie müssen sich mit dem Gutachten der Gegenseite nicht zufriedengeben.",
+      },
+      {
+        q: "Wer zahlt, wenn die Schuldfrage noch offen ist?",
+        a: "Am Ende die Seite, die nach der Haftungsquote verantwortlich ist. Solange das offen ist, bespreche ich mit Ihnen vorher, ob sich ein volles Gutachten lohnt oder ein Kurzgutachten genügt.",
+      },
+      {
+        q: "Zahlt die Versicherung auch die Anfahrt des Gutachters?",
+        a: "Die Anfahrt innerhalb Berlins ist in meinem Honorar schon enthalten. Es kommt also nichts extra dazu, egal ob ich nach Pankow oder nach Spandau fahre.",
+      },
+    ],
+    verwandt: [
+      { href: "/kosten-kfz-gutachten-berlin", label: "Kosten & Honorar", sub: "Honorartabelle 2026" },
+      { href: "/eigener-gutachter-oder-versicherungsgutachter", label: "Eigener Gutachter", sub: "Ihr Recht auf freie Wahl" },
+      { href: "/bagatellschaden-grenze", label: "Bagatellschaden", sub: "Ab wann lohnt es sich" },
+      { href: "/versicherung-kuerzt-gutachten", label: "Kürzung durch Versicherung", sub: "Was Sie dagegen tun" },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "wie-lange-dauert-unfallgutachten",
+    kicker: "Zeitplan",
+    title: "Wie lange dauert",
+    titleAccent: "ein Unfallgutachten?",
+    lead: "Vom Anruf bis zum fertigen Gutachten sind es bei mir meistens ein bis zwei Tage. Was danach bei der Versicherung passiert, dauert länger. Hier steht, womit Sie an welcher Stelle rechnen können.",
+    image: "/foto5.jpg",
+    metaTitle: "Wie lange dauert ein Unfallgutachten? Zeitplan",
+    metaDescription:
+      "Termin, Besichtigung, fertiges Gutachten, Zahlung der Versicherung: wie lange jeder Schritt nach einem Unfall in Berlin dauert und was ihn verzögert.",
+    keywords: [
+      "wie lange dauert ein unfallgutachten",
+      "wie lange dauert kfz gutachten",
+      "dauer gutachten nach unfall",
+      "wann kommt das gutachten",
+      "wie lange dauert regulierung versicherung",
+    ],
+    stand: "2026-12-06",
+    standLabel: "6. Dezember 2026",
+    direktantwort:
+      "Einen Termin bekommen Sie bei mir meistens noch am selben oder am nächsten Tag. Die Besichtigung dauert 30 bis 60 Minuten. Das fertige Gutachten kommt in der Regel innerhalb von 24 Stunden danach als PDF. Die Versicherung hat dann üblicherweise vier bis sechs Wochen Zeit für die Prüfung, viele zahlen schneller.",
+    abschnitte: [
+      {
+        h2: "Schritt für Schritt: was wie lange dauert",
+        absaetze: [
+          "Die meisten Leute rufen mich am Tag nach dem Unfall an, manche noch von der Unfallstelle. Beides ist in Ordnung. Wichtig ist nur, dass bis zur Besichtigung nichts repariert wird.",
+        ],
+        liste: [
+          "Erster Kontakt: Ein Anruf oder eine WhatsApp mit ein paar Fotos. Ich sage Ihnen direkt, ob ein Gutachten sinnvoll ist und wer es bezahlt. Dauer: ein paar Minuten.",
+          "Termin: In den meisten Fällen noch am selben oder am nächsten Tag, auch abends und am Wochenende.",
+          "Besichtigung: 30 bis 60 Minuten am Auto, je nach Schaden. Bei einem Totalschaden oder vielen beschädigten Teilen eher am oberen Ende.",
+          "Gutachten: In der Regel innerhalb von 24 Stunden nach dem Termin als PDF, an Sie und auf Wunsch direkt an die Versicherung.",
+          "Prüfung durch die Versicherung: Üblich sind vier bis sechs Wochen ab dem Zeitpunkt, an dem alle Unterlagen vorliegen.",
+        ],
+      },
+      {
+        h2: "Was das Gutachten verzögern kann",
+        absaetze: [
+          "Manchmal dauert es einen Tag länger, und das sage ich Ihnen dann auch. Die häufigsten Gründe sind diese:",
+        ],
+        liste: [
+          "Ersatzteilpreise müssen beim Hersteller erst angefragt werden, etwa bei seltenen Modellen oder Importfahrzeugen.",
+          "Beim Totalschaden kommen Wiederbeschaffungswert und Restwert dazu. Beide ermittle ich am regionalen Markt, und das braucht etwas Recherche.",
+          "Ein Schaden ist nur in der Werkstatt richtig zu sehen, zum Beispiel hinter dem Stoßfänger. Dann gibt es einen zweiten Blick, sobald die Verkleidung ab ist.",
+          "Es fehlen Angaben zum Unfallgegner. Das hält das Gutachten selbst nicht auf, aber den Versand an die richtige Versicherung.",
+        ],
+      },
+      {
+        h2: "Warum Sie nicht zu lange warten sollten",
+        absaetze: [
+          "Eine feste Frist für das Gutachten gibt es nicht. Trotzdem rate ich, sich in den ersten Tagen zu melden. Der Schaden muss so begutachtet werden, wie er beim Unfall entstanden ist. Je länger das Auto weiter im Alltag unterwegs ist, desto leichter kann die Versicherung behaupten, ein Kratzer oder eine Delle sei später dazugekommen.",
+          "Dazu kommt der Nutzungsausfall. Für jeden Tag, an dem Sie wegen des Unfalls auf Ihr Auto verzichten müssen, steht Ihnen Geld zu. Wie viele Tage das sind, hängt an der Reparaturdauer, und die steht erst im Gutachten. Ohne Gutachten verzögert sich also auch die Reparatur.",
+        ],
+      },
+      {
+        h2: "Wie lange die Versicherung für die Zahlung braucht",
+        absaetze: [
+          "Sobald das Gutachten bei der Versicherung ist, darf sie den Schaden prüfen. Vier bis sechs Wochen gelten dafür als angemessen, das sehen auch die Gerichte so. Viele Versicherungen zahlen in der Praxis deutlich schneller, andere lassen sich bewusst Zeit.",
+          "Ich schicke das Gutachten deshalb direkt an die Versicherung, sobald es fertig ist. So beginnt die Frist so früh wie möglich. Wenn danach nichts passiert, ist ein Anwalt für Verkehrsrecht der nächste Schritt. Bei einem unverschuldeten Unfall trägt auch dessen Kosten die Gegenseite.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Kann ich das Auto direkt nach der Besichtigung reparieren lassen?",
+        a: "Ja. Sobald ich alles aufgenommen und fotografiert habe, kann die Reparatur beginnen. Auf das schriftliche Gutachten müssen Sie dafür nicht warten.",
+      },
+      {
+        q: "Wie schnell sind Sie nach einem Unfall vor Ort?",
+        a: "Meistens am selben oder am nächsten Tag. In Prenzlauer Berg und Pankow bin ich am schnellsten, in die anderen Bezirke fahre ich genauso.",
+      },
+      {
+        q: "Geht es auch am Wochenende?",
+        a: "Ja. Ich bin abends, samstags und sonntags erreichbar und mache auch am Wochenende Termine. Nach einem Unfall am Freitagabend müssen Sie also nicht bis Montag warten.",
+      },
+      {
+        q: "Wie lange ist ein Gutachten gültig?",
+        a: "Ein Ablaufdatum hat es nicht. Es beschreibt den Schaden zum Zeitpunkt der Besichtigung. Wird das Auto danach weiter beschädigt oder lange nicht repariert, kann die Versicherung aber Fragen stellen.",
+      },
+    ],
+    verwandt: [
+      { href: "/ablauf-unfallbegutachtung-vor-ort", label: "Ablauf vor Ort", sub: "So läuft der Termin" },
+      { href: "/nutzungsausfall-tabelle-berlin", label: "Nutzungsausfall", sub: "Tagessätze A bis L" },
+      { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Leistung im Überblick" },
+      { href: "/wer-zahlt-kfz-gutachter", label: "Wer zahlt den Gutachter?", sub: "Kosten nach dem Unfall" },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "ablauf-unfallbegutachtung-vor-ort",
+    kicker: "Ablauf",
+    title: "So läuft die Begutachtung",
+    titleAccent: "direkt vor Ort.",
+    lead: "Sie müssen mit Ihrem Auto nirgendwo hinfahren. Ich komme dahin, wo es steht. Was bei dem Termin passiert, was Sie bereitlegen sollten und was ich mir am Auto genau anschaue.",
+    image: "/foto2.jpg",
+    metaTitle: "Unfallbegutachtung vor Ort: So läuft der Termin ab",
+    metaDescription:
+      "Was beim Gutachtertermin vor Ort passiert: Unterlagen, Fotos, Prüfung am Fahrzeug, Dauer und was danach kommt. Erklärt vom Kfz-Sachverständigen aus Berlin.",
+    keywords: [
+      "ablauf kfz gutachten",
+      "gutachter kommt nach hause",
+      "unfallbegutachtung vor ort",
+      "wie läuft ein gutachtertermin ab",
+      "mobiler kfz gutachter berlin",
+    ],
+    stand: "2026-12-06",
+    standLabel: "6. Dezember 2026",
+    direktantwort:
+      "Ich komme zu Ihrem Auto, egal ob es vor der Haustür, am Arbeitsplatz, in der Werkstatt oder auf einem Abschlepphof steht. Der Termin dauert 30 bis 60 Minuten. Sie brauchen nur den Fahrzeugschein. Ich fotografiere den Schaden vollständig, prüfe das Auto rundherum und schicke das Gutachten meistens innerhalb von 24 Stunden.",
+    abschnitte: [
+      {
+        h2: "Vor dem Termin",
+        absaetze: [
+          "Am Telefon oder per WhatsApp klären wir drei Dinge: was passiert ist, wo das Auto steht und wann es Ihnen passt. Wenn Sie mir vorab ein paar Fotos schicken, kann ich schon einschätzen, ob ein volles Gutachten nötig ist oder ein Kurzgutachten reicht.",
+          "Das Auto muss dafür nicht fahrbereit sein. Wenn Lichter, Spiegel oder Räder beschädigt sind oder etwas schleift, lassen Sie es bitte stehen. Ich komme hin.",
+        ],
+        liste: [
+          "Fahrzeugschein, also die Zulassungsbescheinigung Teil I",
+          "Name, Kennzeichen und Versicherung des Unfallgegners, wenn Sie sie haben",
+          "Die Vorgangsnummer der Polizei, falls sie vor Ort war",
+          "Fotos von der Unfallstelle, falls Sie welche gemacht haben",
+        ],
+        hinweis:
+          "Fehlt etwas davon, ist das kein Grund, den Termin zu verschieben. Die gegnerische Versicherung lässt sich meistens auch über das Kennzeichen herausfinden.",
+      },
+      {
+        h2: "Am Auto: was ich mir anschaue",
+        absaetze: [
+          "Zuerst nehme ich die Fahrzeugdaten auf: Fahrgestellnummer, Kilometerstand, Ausstattung und Zustand. Das ist später wichtig für den Wert des Autos und für die Wertminderung.",
+          "Dann fotografiere ich das Auto von allen Seiten, damit man im Gutachten sieht, um welches Fahrzeug es geht und wie es insgesamt aussieht. Danach kommt der eigentliche Schaden, Teil für Teil und aus mehreren Winkeln. Ich messe nach, wo es nötig ist, und schaue auch hinter Verkleidungen, soweit das ohne Werkstatt geht.",
+          "Ich gehe außerdem einmal um das ganze Auto herum und halte fest, was schon vorher beschädigt war. Das klingt nach einem Nachteil für Sie, ist aber das Gegenteil. Wenn alte Kratzer sauber vom neuen Schaden getrennt sind, nimmt das der Versicherung das häufigste Argument für eine Kürzung.",
+        ],
+      },
+      {
+        h2: "Was Sie während des Termins tun müssen",
+        absaetze: [
+          "Nicht viel. Ich frage Sie, wie der Unfall passiert ist, und lasse mir den Fahrzeugschein zeigen. Den Rest mache ich allein. Sie können dabei sein oder weiterarbeiten, beides ist in Ordnung.",
+          "Am Ende sage ich Ihnen, was ich gesehen habe und womit Sie ungefähr rechnen können: ob es eine Reparatur wird oder ob ein Totalschaden im Raum steht, und wie lange die Reparatur voraussichtlich dauert. Die genauen Zahlen stehen dann im Gutachten.",
+        ],
+      },
+      {
+        h2: "Nach dem Termin",
+        absaetze: [
+          "Das Gutachten kommt in der Regel innerhalb von 24 Stunden als PDF. Darin stehen die Reparaturkosten, die Wertminderung, die Reparaturdauer und der Nutzungsausfall pro Tag. Bei schweren Schäden außerdem Wiederbeschaffungswert und Restwert.",
+          "Bei einem unverschuldeten Unfall schicke ich das Gutachten direkt an die gegnerische Versicherung und rechne mein Honorar mit ihr ab. Sie können das Auto reparieren lassen, sobald ich den Schaden aufgenommen habe. Wenn die Versicherung später Fragen hat oder kürzt, bin ich weiter Ihr Ansprechpartner.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Wohin kommen Sie zur Besichtigung?",
+        a: "Dahin, wo das Auto steht: nach Hause, zum Arbeitsplatz, in die Werkstatt oder auf den Abschlepphof. In ganz Berlin und im angrenzenden Brandenburg.",
+      },
+      {
+        q: "Muss ich beim Termin dabei sein?",
+        a: "Am besten ja, zumindest am Anfang, damit Sie mir den Unfall schildern und den Fahrzeugschein zeigen können. Steht das Auto in der Werkstatt, reicht es oft, wenn die Werkstatt Bescheid weiß.",
+      },
+      {
+        q: "Was kostet die Anfahrt?",
+        a: "Innerhalb Berlins ist die Anfahrt im Honorar enthalten. Bei einem unverschuldeten Unfall zahlt das Honorar ohnehin die Versicherung des Verursachers.",
+      },
+      {
+        q: "Kann ich auch ins Büro kommen?",
+        a: "Ja, gern. Mein Büro ist in der Prenzlauer Allee 88 in Prenzlauer Berg, ein zweites in der Brückenstraße 6 in Schöneweide. Die meisten Termine mache ich aber beim Kunden.",
+      },
+    ],
+    verwandt: [
+      { href: "/wie-lange-dauert-unfallgutachten", label: "Wie lange dauert es?", sub: "Zeitplan nach dem Unfall" },
+      { href: "/vorschaden-altschaden-gutachten", label: "Vorschaden & Altschaden", sub: "Warum ich alles dokumentiere" },
+      { href: "/wer-zahlt-kfz-gutachter", label: "Wer zahlt den Gutachter?", sub: "Kosten nach dem Unfall" },
+      { href: "/standorte", label: "Standorte", sub: "Wo ich unterwegs bin" },
+    ],
+  },
 ];
 
 export const ratgeberSlugs = ratgeberContent.map((r) => r.slug);

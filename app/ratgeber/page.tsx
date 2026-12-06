@@ -142,6 +142,38 @@ const artikel = [
     href: "/kostenvoranschlag-oder-gutachten",
     dauer: "5 Min. Lesezeit",
   },
+  {
+    icon: Euro,
+    kategorie: "Kosten",
+    title: "Wer zahlt den Kfz-Gutachter nach einem Unfall?",
+    text: "Unverschuldet, Teilschuld, Kasko oder Parkschaden: wer das Gutachten trägt, wann Sie nichts vorstrecken und wann Sie selbst zahlen.",
+    href: "/wer-zahlt-kfz-gutachter",
+    dauer: "5 Min. Lesezeit",
+  },
+  {
+    icon: CalendarClock,
+    kategorie: "Zeitplan",
+    title: "Wie lange dauert ein Unfallgutachten?",
+    text: "Vom Anruf bis zum fertigen Gutachten und bis zur Zahlung der Versicherung: womit Sie an welcher Stelle rechnen können.",
+    href: "/wie-lange-dauert-unfallgutachten",
+    dauer: "4 Min. Lesezeit",
+  },
+  {
+    icon: Car,
+    kategorie: "Ablauf",
+    title: "So läuft die Unfallbegutachtung vor Ort ab",
+    text: "Was beim Termin am Auto passiert, welche Unterlagen Sie brauchen und was nach der Besichtigung kommt.",
+    href: "/ablauf-unfallbegutachtung-vor-ort",
+    dauer: "5 Min. Lesezeit",
+  },
+  {
+    icon: Banknote,
+    kategorie: "Entschädigung",
+    title: "Was ist eine merkantile Wertminderung?",
+    text: "Ein Unfallauto ist weniger wert, auch wenn es perfekt repariert ist. Wie der Minderwert berechnet wird und wann er Ihnen zusteht.",
+    href: "/wertminderung",
+    dauer: "5 Min. Lesezeit",
+  },
 ];
 
 /* Die häufigsten Irrtümer — inhaltlicher Mehrwert, der zum Gutachten hinführt. */

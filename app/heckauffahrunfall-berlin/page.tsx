@@ -210,7 +210,7 @@ export default function HeckauffahrunfallBerlin() {
             <div className="grid grid-cols-3 bg-[#050507] px-5 py-3 text-[11px] font-bold uppercase tracking-widest text-white/50">
               <span>Was wird bewertet</span>
               <span className="text-center text-red-400">Versicherungsgutachter</span>
-              <span className="text-center text-[#22c55e]">Gutachten Prenzl</span>
+              <span className="text-center text-[#22c55e]">Kfz Gutachten Prenzl</span>
             </div>
             {[
               ["Sichtbare Schäden", "✓", "✓"],
@@ -233,7 +233,7 @@ export default function HeckauffahrunfallBerlin() {
       {/* Benefits */}
       <section className="bg-[#050507] px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase text-center mb-10">Warum Gutachten Prenzl?</h2>
+          <h2 className="font-display font-black text-3xl text-white uppercase text-center mb-10">Warum Kfz Gutachten Prenzl?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { icon: CheckCircle, title: "In der Regel kostenlos bei Fremdverschulden", text: "Die gegnerische Haftpflicht übernimmt in der Regel das Honorar, wenn der Gegner voll haftet." },

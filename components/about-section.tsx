@@ -35,7 +35,7 @@ export default function AboutSection() {
           <div>
             <div className="inline-flex items-center gap-2 text-[#E11D2F] text-[11px] font-semibold uppercase tracking-widest mb-4">
               <span className="w-5 h-px bg-[#E11D2F]" />
-              Über Gutachten Prenzl
+              Über Kfz Gutachten Prenzl
             </div>
 
             <h2 className="font-display font-black text-3xl md:text-4xl text-white uppercase tracking-tight mb-5 leading-tight">
@@ -45,7 +45,7 @@ export default function AboutSection() {
             </h2>
 
             <p className="text-white/55 text-[15px] leading-relaxed mb-5">
-              Gutachten Prenzl ist ein TÜV Rheinland zertifizierter Kfz Sachverständiger
+              Kfz Gutachten Prenzl ist ein TÜV Rheinland zertifizierter Kfz Sachverständiger
               mit Büro in der{" "}
               <Link href="/kfz-sachverstaendiger-berlin-prenzlauer-berg" className="text-white font-bold hover:text-[#E11D2F] transition-colors underline underline-offset-2 decoration-white/30 hover:decoration-[#E11D2F]/50">
                 Prenzlauer Allee 88, 10405 Berlin

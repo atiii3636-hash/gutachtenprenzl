@@ -9,7 +9,7 @@ import { breadcrumbLd } from "@/lib/seo";
 export const metadata: Metadata = {
   title: { absolute: "Ratgeber: Kfz Gutachten & Unfallrecht Berlin" },
   description:
-    "Ratgeber vom Sachverständigenbüro Gutachten Prenzl, TÜV-zertifizierter Sachverständiger in Berlin. Was tun nach einem Unfall? Welche Rechte haben Sie? Alle Antworten hier.",
+    "Ratgeber vom Sachverständigenbüro Kfz Gutachten Prenzl, TÜV-zertifizierter Sachverständiger in Berlin. Was tun nach einem Unfall? Welche Rechte haben Sie? Alle Antworten hier.",
   alternates: { canonical: "https://gutachtenprenzl.de/blog" },
 };
 
@@ -60,7 +60,7 @@ export default function BlogIndex() {
         <div className="max-w-3xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-[#E11D2F]/10 border border-[#E11D2F]/30 text-[#E11D2F] text-[11px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full mb-6">
             <BookOpen size={12} />
-            Ratgeber von Gutachten Prenzl
+            Ratgeber von Kfz Gutachten Prenzl
           </div>
           <h1 className="font-display font-black text-4xl md:text-5xl text-white uppercase tracking-tight leading-tight mb-5">
             Ratgeber & <br />

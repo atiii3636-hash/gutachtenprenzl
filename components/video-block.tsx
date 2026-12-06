@@ -55,7 +55,7 @@ function Einbettung({ video }: { video: Video }) {
               {video.titel}
             </span>
             <span className="block text-white/60 text-xs mt-1">
-              {video.sekunden} Sek. · Gutachten Prenzl
+              {video.sekunden} Sek. · Kfz Gutachten Prenzl
             </span>
           </span>
         </button>
@@ -91,7 +91,7 @@ export default function VideoBlock({
     embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`,
     publisher: {
       "@type": "Organization",
-      name: "Gutachten Prenzl",
+      name: "Kfz Gutachten Prenzl",
       url: "https://gutachtenprenzl.de",
     },
   }));

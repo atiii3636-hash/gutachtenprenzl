@@ -137,7 +137,7 @@ export default function UnfallLeadForm() {
       >
         {status === "sending" ? <><Loader2 size={18} className="animate-spin" aria-hidden /> Wird gesendet …</> : "Rückruf anfordern"}
       </button>
-      <p id="form-hinweis" className="text-[12px] text-white/45">* Pflichtfeld. Ihre Angaben gehen nur an Gutachten Prenzl.</p>
+      <p id="form-hinweis" className="text-[12px] text-white/45">* Pflichtfeld. Ihre Angaben gehen nur an Kfz Gutachten Prenzl.</p>
     </form>
   );
 }

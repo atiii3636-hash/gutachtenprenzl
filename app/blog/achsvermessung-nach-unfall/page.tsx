@@ -29,7 +29,7 @@ const articleJsonLd = {
   image: ARTICLE_IMAGE,
   publisher: {
     "@type": "LocalBusiness",
-    name: "Gutachten Prenzl",
+    name: "Kfz Gutachten Prenzl",
     url: "https://gutachtenprenzl.de",
     logo: { "@type": "ImageObject", url: "https://gutachtenprenzl.de/logos/logo-512.png" },
   },

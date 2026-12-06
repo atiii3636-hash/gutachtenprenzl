@@ -48,8 +48,8 @@ export default function StandortKarte({ bezirk, minuten, variant = "dark" }: Pro
           <ConsentMap
             title={
               bezirk
-                ? `Anfahrt von Gutachten Prenzl nach ${bezirk}`
-                : "Standort Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
+                ? `Anfahrt von Kfz Gutachten Prenzl nach ${bezirk}`
+                : "Standort Kfz Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
             }
             src="https://www.google.com/maps?q=Prenzlauer%20Allee%2088,%2010405%20Berlin&output=embed"
             className="h-[300px] w-full"

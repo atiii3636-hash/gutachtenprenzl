@@ -25,12 +25,12 @@ const PATH = "/kontakt";
 export const metadata: Metadata = pageMetadata({
   title: "Kontakt – Sachverständigenbüro Prenzlauer Allee 88",
   description:
-    "So erreichen Sie Gutachten Prenzl: Prenzlauer Allee 88, 10405 Berlin. Rund um die Uhr telefonisch oder per WhatsApp. ☎ 0155 60003661",
+    "So erreichen Sie Kfz Gutachten Prenzl: Prenzlauer Allee 88, 10405 Berlin. Rund um die Uhr telefonisch oder per WhatsApp. ☎ 0155 60003661",
   path: PATH,
   keywords: [
     "Kfz Gutachter Berlin Kontakt",
     "Sachverständigenbüro Berlin Telefon",
-    "Gutachten Prenzl Kontakt",
+    "Kfz Gutachten Prenzl Kontakt",
   ],
 });
 
@@ -205,7 +205,7 @@ export default function KontaktNeu() {
 
           <div className="rounded-xl overflow-hidden border border-white/10" data-reveal>
             <ConsentMap
-              title="Standort Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
+              title="Standort Kfz Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
               src="https://www.google.com/maps?q=Prenzlauer%20Allee%2088,%2010405%20Berlin&output=embed"
               className="h-[380px] w-full"
             />

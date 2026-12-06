@@ -64,11 +64,11 @@ const schritte = [
 ];
 
 const galerie = [
-  { src: "/foto5.jpg", alt: "Beschädigte Fahrzeugtür eines Mercedes, davor der Ausrüstungskoffer von Gutachten Prenzl", label: "Schadenaufnahme vor Ort", gross: true },
+  { src: "/foto5.jpg", alt: "Beschädigte Fahrzeugtür eines Mercedes, davor der Ausrüstungskoffer von Kfz Gutachten Prenzl", label: "Schadenaufnahme vor Ort", gross: true },
   { src: "/Lackmessung.JPG", alt: "Lackschichtdickenmessung an einer Fahrzeugtür", label: "Lackschichtmessung" },
   { src: "/foto7.jpg", alt: "Weißer BMW mit geöffneter Motorhaube und freigelegtem Frontbereich in der Werkstatt", label: "Verdeckte Schäden" },
   { src: "/foto10.jpg", alt: "Fahrzeug mit Frontschaden und geöffneter Motorhaube in der Werkstatt", label: "Frontschaden" },
-  { src: "/foto6.jpg", alt: "Ladengeschäft von Gutachten Prenzl an der Prenzlauer Allee in Berlin", label: "Unser Büro" },
+  { src: "/foto6.jpg", alt: "Ladengeschäft von Kfz Gutachten Prenzl an der Prenzlauer Allee in Berlin", label: "Unser Büro" },
 ];
 
 const hinweise = [
@@ -446,7 +446,7 @@ export default function UnfallgutachtenBerlin() {
                 Name und Telefonnummer reichen. Wir rufen zurück und besprechen kurz, ob und wie wir helfen können.
               </p>
               <div className="relative hidden md:block aspect-[4/3] rounded-xl overflow-hidden border border-white/10 mb-6">
-                <Image src="/foto6.jpg" alt="Büro von Gutachten Prenzl an der Prenzlauer Allee" fill className="object-cover" sizes="40vw" />
+                <Image src="/foto6.jpg" alt="Büro von Kfz Gutachten Prenzl an der Prenzlauer Allee" fill className="object-cover" sizes="40vw" />
               </div>
               <p className="text-white/60 text-[14px] mb-3">Lieber direkt?</p>
               <div className="flex flex-col sm:flex-row md:flex-col gap-3">

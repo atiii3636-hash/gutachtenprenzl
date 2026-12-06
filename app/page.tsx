@@ -96,21 +96,21 @@ const schritte = [
 ];
 
 const galerie = [
-  { src: "/foto6.jpg", alt: "Ladengeschäft von Gutachten Prenzl an der Prenzlauer Allee in Berlin", label: "Unser Büro", ort: "Prenzlauer Berg", gross: true },
-  { src: "/foto5.jpg", alt: "Beschädigte Fahrzeugtür eines Mercedes, davor der Ausrüstungskoffer von Gutachten Prenzl", label: "Schadenaufnahme", ort: "Vor Ort" },
+  { src: "/foto6.jpg", alt: "Ladengeschäft von Kfz Gutachten Prenzl an der Prenzlauer Allee in Berlin", label: "Unser Büro", ort: "Prenzlauer Berg", gross: true },
+  { src: "/foto5.jpg", alt: "Beschädigte Fahrzeugtür eines Mercedes, davor der Ausrüstungskoffer von Kfz Gutachten Prenzl", label: "Schadenaufnahme", ort: "Vor Ort" },
   { src: "/inhaber2.jpg", alt: "Atakan Arslan fotografiert einen Fahrzeugschaden bei der Begutachtung", label: "Dokumentation", ort: "Jeder Schaden" },
   { src: "/foto7.jpg", alt: "Weißer BMW mit geöffneter Motorhaube und freigelegtem Frontbereich in der Werkstatt", label: "Verdeckte Schäden", ort: "Werkstatt" },
   { src: "/foto4.jpg", alt: "Fahrzeugflotte auf einem Betriebshof in Berlin am Abend", label: "Flotten", ort: "Gewerbe" },
-  { src: "/foto3.jpg", alt: "Arbeitsplatz im Büro von Gutachten Prenzl mit Blick auf die Prenzlauer Allee", label: "Auswertung", ort: "Im Büro" },
+  { src: "/foto3.jpg", alt: "Arbeitsplatz im Büro von Kfz Gutachten Prenzl mit Blick auf die Prenzlauer Allee", label: "Auswertung", ort: "Im Büro" },
 ];
 
 const leistungBild: Record<string, { src: string; alt: string }> = {
   "Unfallgutachten": { src: "/foto10.jpg", alt: "Fahrzeug mit Frontschaden und geöffneter Motorhaube in der Werkstatt" },
   "Meist kostenfrei für Sie": { src: "/foto2.jpg", alt: "Dunkle Limousine, die zur Begutachtung bereitsteht" },
-  "Heckaufprall": { src: "/foto5.jpg", alt: "Messkoffer von Gutachten Prenzl neben einem Fahrzeugrad" },
+  "Heckaufprall": { src: "/foto5.jpg", alt: "Messkoffer von Kfz Gutachten Prenzl neben einem Fahrzeugrad" },
   "Parkschaden": { src: "/Lackmessung.JPG", alt: "Lackschichtdickenmessung an einer Fahrzeugtür" },
   "Totalschaden": { src: "/unfall-stock.jpg", alt: "Stark beschädigtes Fahrzeug nach einem Frontalunfall" },
-  "Schadensregulierung": { src: "/foto3.jpg", alt: "Büro von Gutachten Prenzl mit Arbeitsplätzen" },
+  "Schadensregulierung": { src: "/foto3.jpg", alt: "Büro von Kfz Gutachten Prenzl mit Arbeitsplätzen" },
 };
 
 const leistungen = [
@@ -181,7 +181,7 @@ export default function NeuPage() {
           <div className="absolute inset-y-0 right-0 w-full lg:w-[46%] opacity-[0.6] lg:opacity-[0.72] hero-fade-bottom lg:hero-fade-right">
             <Image
               src="/inhaber2.jpg"
-              alt="Atakan Arslan, Kfz-Sachverständiger bei Gutachten Prenzl"
+              alt="Atakan Arslan, Kfz-Sachverständiger bei Kfz Gutachten Prenzl"
               fill
               priority
               className="object-cover object-[center_22%] blur-[3px] scale-110"

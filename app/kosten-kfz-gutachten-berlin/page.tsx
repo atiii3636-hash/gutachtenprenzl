@@ -337,7 +337,7 @@ export default function KostenKfzGutachtenBerlin() {
             </table>
           </div>
           <p className="text-white/35 text-[12px] mt-3">
-            Die Anfahrt innerhalb Berlins ist bei Gutachten Prenzl im Honorar enthalten.
+            Die Anfahrt innerhalb Berlins ist bei Kfz Gutachten Prenzl im Honorar enthalten.
           </p>
         </div>
       </section>

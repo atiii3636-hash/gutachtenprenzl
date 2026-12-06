@@ -130,7 +130,7 @@ export default function StandorteNeu() {
         titleAccent="Ganz Berlin."
         lead="Fester Sitz in Prenzlauer Berg, unterwegs in allen zwölf Bezirken. In den meisten Fällen kommen wir zu Ihnen — nicht umgekehrt."
         image="/buero.jpg"
-        imageAlt="Sachverständigenbüro Gutachten Prenzl, Prenzlauer Allee 88 in Berlin Prenzlauer Berg"
+        imageAlt="Sachverständigenbüro Kfz Gutachten Prenzl, Prenzlauer Allee 88 in Berlin Prenzlauer Berg"
         ctaLabel="Jetzt anrufen"
       />
 
@@ -152,7 +152,7 @@ export default function StandorteNeu() {
             <div className="relative rounded-xl overflow-hidden min-h-[320px] group" data-reveal>
               <Image
                 src="/buero.jpg"
-                alt="Sachverständigenbüro Gutachten Prenzl, Prenzlauer Allee 88 in Berlin Prenzlauer Berg"
+                alt="Sachverständigenbüro Kfz Gutachten Prenzl, Prenzlauer Allee 88 in Berlin Prenzlauer Berg"
                 fill
                 className="object-cover group-hover:scale-[1.03] transition-transform duration-700"
                 sizes="(max-width: 1024px) 100vw, 50vw"
@@ -384,7 +384,7 @@ export default function StandorteNeu() {
 
           <div className="rounded-xl overflow-hidden border border-white/10" data-reveal>
             <ConsentMap
-              title="Standort Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
+              title="Standort Kfz Gutachten Prenzl, Prenzlauer Allee 88, 10405 Berlin"
               src="https://www.google.com/maps?q=Prenzlauer%20Allee%2088,%2010405%20Berlin&output=embed"
               className="h-[380px] w-full"
             />

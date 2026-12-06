@@ -20,7 +20,7 @@ const breadcrumb = breadcrumbLd([{ name: "Videos", path: "/videos" }]);
 const listeLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  name: "Videos von Gutachten Prenzl",
+  name: "Videos von Kfz Gutachten Prenzl",
   url: `${SITE_URL}/videos`,
   mainEntity: {
     "@type": "ItemList",
@@ -41,7 +41,7 @@ const listeLd = {
         embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`,
         publisher: {
           "@type": "Organization",
-          name: "Gutachten Prenzl",
+          name: "Kfz Gutachten Prenzl",
           url: SITE_URL,
         },
       },

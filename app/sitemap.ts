@@ -100,6 +100,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/bagatellschaden-grenze",
     "/wiederbeschaffungswert-berechnen",
     "/kostenvoranschlag-oder-gutachten",
+    // Neu 06.12.2026: Ratgeber zu Kosten, Dauer und Ablauf.
+    "/wer-zahlt-kfz-gutachter",
+    "/wie-lange-dauert-unfallgutachten",
+    "/ablauf-unfallbegutachtung-vor-ort",
   ];
 
   return [

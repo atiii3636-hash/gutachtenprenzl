@@ -237,7 +237,7 @@ export const faqKatalog: FaqBlock[] = [
 
   {
     id: "ueber-uns",
-    titel: "Über Gutachten Prenzl",
+    titel: "Über Kfz Gutachten Prenzl",
     intro: "Wer wir sind, wie wir arbeiten und wo Sie uns erreichen.",
     fragen: [
       {

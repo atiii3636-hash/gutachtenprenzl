@@ -14,27 +14,27 @@ const PATH = "/qualifikationen";
 
 export const metadata = pageMetadata({
   title: "Qualifikationen, Referenzen & Bewertungen",
-  description: `Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifizierter Kfz-Sachverständiger, über 1.000 Gutachten seit 2023 und ${REVIEW_COUNT} Google-Bewertungen mit 5,0 Sternen. Gutachten Prenzl, Berlin.`,
+  description: `Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifizierter Kfz-Sachverständiger, über 1.000 Gutachten seit 2023 und ${REVIEW_COUNT} Google-Bewertungen mit 5,0 Sternen. Kfz Gutachten Prenzl, Berlin.`,
   path: PATH,
   keywords: [
     "TÜV zertifizierter Kfz Sachverständiger Berlin",
     "Kfz Gutachter Berlin Bewertungen",
     "Kfz Gutachter Berlin Qualifikation",
-    "Gutachten Prenzl Referenzen",
+    "Kfz Gutachten Prenzl Referenzen",
   ],
 });
 
 const faqs = [
   {
-    q: "Welche Qualifikationen hat der Sachverständige von Gutachten Prenzl?",
+    q: "Welche Qualifikationen hat der Sachverständige von Kfz Gutachten Prenzl?",
     a: `Atakan Arslan hat einen Master in Fahrzeugtechnik von der TU Berlin, ist vom TÜV Rheinland als Kfz-Sachverständiger zertifiziert (Zertifikat-ID 0217466029, gültig bis 18.12.2028) und hat seit der Gründung des Büros 2023 über 1.000 Gutachten erstellt.`,
   },
   {
-    q: "Wie wird Gutachten Prenzl bewertet?",
-    a: `Gutachten Prenzl hat ${REVIEW_COUNT} Google-Bewertungen mit durchschnittlich ${String(REVIEW_RATING).replace(".", ",")} von 5 Sternen. Die Bewertungen kamen in kurzer Zeit zusammen und stammen von Kunden aus ganz Berlin.`,
+    q: "Wie wird Kfz Gutachten Prenzl bewertet?",
+    a: `Kfz Gutachten Prenzl hat ${REVIEW_COUNT} Google-Bewertungen mit durchschnittlich ${String(REVIEW_RATING).replace(".", ",")} von 5 Sternen. Die Bewertungen kamen in kurzer Zeit zusammen und stammen von Kunden aus ganz Berlin.`,
   },
   {
-    q: "Ist ein Gutachten von Gutachten Prenzl bei Versicherungen anerkannt?",
+    q: "Ist ein Gutachten von Kfz Gutachten Prenzl bei Versicherungen anerkannt?",
     a: "Die Gutachten werden von einem TÜV Rheinland zertifizierten Sachverständigen erstellt. Deutsche Versicherungen erkennen sie im Regelfall an, und sie sind vor Gericht verwertbar.",
   },
   {
@@ -42,7 +42,7 @@ const faqs = [
     a: "Für Geschädigte 0 €. Das Sachverständigenhonorar trägt die Haftpflichtversicherung des Unfallverursachers.",
   },
   {
-    q: "Wo sitzt Gutachten Prenzl und wie schnell ist der Sachverständige vor Ort?",
+    q: "Wo sitzt Kfz Gutachten Prenzl und wie schnell ist der Sachverständige vor Ort?",
     a: "Büros in Prenzlauer Allee 88 (10405 Berlin) und Brückenstraße 6 (12439 Berlin). Der Sachverständige kommt mobil zum Fahrzeug, in ganz Berlin in der Regel innerhalb von 24 Stunden.",
   },
 ];
@@ -63,7 +63,7 @@ export default function Qualifikationen() {
           {
             "@context": "https://schema.org",
             "@type": "ProfilePage",
-            name: "Qualifikationen, Referenzen und Bewertungen – Gutachten Prenzl",
+            name: "Qualifikationen, Referenzen und Bewertungen – Kfz Gutachten Prenzl",
             url: `${SITE_URL}${PATH}`,
             mainEntity: { "@id": PERSON_ID },
             about: { "@id": BUSINESS_ID },
@@ -80,7 +80,7 @@ export default function Qualifikationen() {
         kicker="Qualifikationen & Bewertungen"
         title="Geprüft, erfahren,"
         titleAccent="empfohlen."
-        lead={`Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifiziert, über 1.000 Gutachten seit 2023. ${REVIEW_COUNT} Kunden bewerten Gutachten Prenzl bei Google mit 5,0 Sternen.`}
+        lead={`Atakan Arslan: Master Fahrzeugtechnik (TU Berlin), TÜV Rheinland zertifiziert, über 1.000 Gutachten seit 2023. ${REVIEW_COUNT} Kunden bewerten Kfz Gutachten Prenzl bei Google mit 5,0 Sternen.`}
         image="/inhaber.jpg"
         imageAlt="Atakan Arslan, TÜV Rheinland zertifizierter Kfz-Sachverständiger in Berlin"
         ctaLabel="Jetzt anrufen"
@@ -90,7 +90,7 @@ export default function Qualifikationen() {
       <section className="px-5 py-16 border-t border-white/6">
         <div className="max-w-3xl mx-auto">
           <p className="text-white/70 text-[17px] leading-relaxed" data-reveal>
-            <strong className="text-white">Gutachten Prenzl</strong> ist ein unabhängiges Kfz-Sachverständigenbüro
+            <strong className="text-white">Kfz Gutachten Prenzl</strong> ist ein unabhängiges Kfz-Sachverständigenbüro
             in Berlin. Verantwortlicher Sachverständiger ist <strong className="text-white">Atakan Arslan</strong>:
             Master in Fahrzeugtechnik von der TU Berlin, vom TÜV Rheinland zertifiziert, seit 2023 mit eigenem Büro und über
             1.000 erstellten Gutachten. Bei

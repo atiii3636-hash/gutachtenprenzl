@@ -339,7 +339,7 @@ export default function ParkshadenBerlin() {
       {/* Benefits */}
       <section className="bg-[#050507] px-5 py-16">
         <div className="max-w-3xl mx-auto">
-          <h2 className="font-display font-black text-3xl text-white uppercase text-center mb-10">Warum Gutachten Prenzl?</h2>
+          <h2 className="font-display font-black text-3xl text-white uppercase text-center mb-10">Warum Kfz Gutachten Prenzl?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { icon: CheckCircle, title: "Meist kostenlos bei bekanntem Verursacher", text: "Die Haftpflichtversicherung des Verursachers übernimmt in der Regel die Gutachterkosten." },

@@ -30,7 +30,7 @@ export const ARTICLE_IMAGE = `${SITE_URL}/og-image.jpg`;
 export const DRAFT_MODE = false;
 
 type PageSeoInput = {
-  /** Titel ohne Suffix – das Template in layout.tsx hängt "| Gutachten Prenzl" an. */
+  /** Titel ohne Suffix – das Template in layout.tsx hängt "| Kfz Gutachten Prenzl" an. */
   title: string;
   description: string;
   /** Finaler Pfad nach dem Livegang, z. B. "/leistungen". Bestimmt das Canonical. */
@@ -41,7 +41,7 @@ type PageSeoInput = {
 };
 
 /**
- * Das Template in layout.tsx hängt " | Gutachten Prenzl" an — 19 Zeichen.
+ * Das Template in layout.tsx hängt " | Kfz Gutachten Prenzl" an — 23 Zeichen.
  * Google schneidet Titel nach Pixelbreite ab, praktisch bei rund 60 Zeichen. Statt
  * die Titel selbst zu kürzen und dabei Keywords anzufassen, fällt hier nur die
  * Marke weg, sobald sie nicht mehr passt (`absolute` umgeht das Template). Der
@@ -49,7 +49,7 @@ type PageSeoInput = {
  * Grenze am 19.09.2026 von 65 auf 60 gesenkt: bei 65 wurden /faq, /vorschaden-
  * altschaden-gutachten und /blog/parkschaden-was-tun in der Suche abgeschnitten.
  */
-const TITEL_SUFFIX_LAENGE = " | Gutachten Prenzl".length;
+const TITEL_SUFFIX_LAENGE = " | Kfz Gutachten Prenzl".length;
 const TITEL_MAXLAENGE = 60;
 
 export function pageMetadata({
@@ -220,7 +220,7 @@ export function contactPageLd(path: string) {
   return {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    name: "Kontakt – Gutachten Prenzl",
+    name: "Kontakt – Kfz Gutachten Prenzl",
     url: `${SITE_URL}${path}`,
     mainEntity: { "@id": BUSINESS_ID },
   };
@@ -231,7 +231,7 @@ export function aboutPageLd(path: string) {
   return {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    name: "Über Gutachten Prenzl",
+    name: "Über Kfz Gutachten Prenzl",
     url: `${SITE_URL}${path}`,
     mainEntity: { "@id": PERSON_ID },
   };

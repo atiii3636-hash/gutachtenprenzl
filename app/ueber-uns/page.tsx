@@ -86,13 +86,13 @@ export default function UeberUnsNeu() {
       <Breadcrumb items={[{ name: "Über uns", href: "/ueber-uns" }]} />
 
       <PageHero
-        keyword="Über Gutachten Prenzl"
+        keyword="Über Kfz Gutachten Prenzl"
         kicker="Über uns"
         title="Der Mensch hinter"
         titleAccent="dem Gutachten."
-        lead="Gutachten Prenzl ist ein unabhängiges Sachverständigenbüro in Berlin Prenzlauer Berg — geführt von einem, der jeden Schaden selbst begutachtet."
+        lead="Kfz Gutachten Prenzl ist ein unabhängiges Sachverständigenbüro in Berlin Prenzlauer Berg — geführt von einem, der jeden Schaden selbst begutachtet."
         image="/inhaber.jpg"
-        imageAlt="Kfz-Sachverständiger von Gutachten Prenzl fotografiert einen Frontschaden an einem Pkw"
+        imageAlt="Kfz-Sachverständiger von Kfz Gutachten Prenzl fotografiert einen Frontschaden an einem Pkw"
         ctaLabel="Jetzt anrufen"
       />
 
@@ -256,7 +256,7 @@ export default function UeberUnsNeu() {
             <div className="relative rounded-xl overflow-hidden h-[320px] md:col-span-2 group" data-reveal>
               <Image
                 src="/buero.jpg"
-                alt="Sachverständigenbüro Gutachten Prenzl in der Prenzlauer Allee 88 in Berlin"
+                alt="Sachverständigenbüro Kfz Gutachten Prenzl in der Prenzlauer Allee 88 in Berlin"
                 fill
                 className="object-cover group-hover:scale-[1.03] transition-transform duration-700"
                 sizes="(max-width: 768px) 100vw, 66vw"

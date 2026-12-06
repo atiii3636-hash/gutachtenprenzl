@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: "Unfallgutachten Berlin – in 24 Std., bei Fremdverschulden meist 0 €",
-    template: "%s | Gutachten Prenzl",
+    template: "%s | Kfz Gutachten Prenzl",
   },
   description:
     "Unfall gehabt? Gutachten in 24h, bei Fremdverschulden trägt meist die Gegenseite die Kosten. Sachverständiger TÜV-zertifiziert, alle Berliner Bezirke. ☎ 0155 60003661",
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     "Sachverständiger Haftpflichtschaden Berlin",
     "Gutachten Prenzl",
   ],
-  authors: [{ name: "Gutachten Prenzl", url: siteUrl }],
-  creator: "Gutachten Prenzl",
-  publisher: "Gutachten Prenzl",
+  authors: [{ name: "Kfz Gutachten Prenzl", url: siteUrl }],
+  creator: "Kfz Gutachten Prenzl",
+  publisher: "Kfz Gutachten Prenzl",
   robots: {
     index: true,
     follow: true,
@@ -241,6 +241,11 @@ const jsonLd = {
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Parkschaden Gutachten Berlin", url: `${siteUrl}/parkschaden-gutachten-berlin` } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Totalschaden Gutachten Berlin", url: `${siteUrl}/totalschaden-gutachten-berlin` } },
           { "@type": "Offer", itemOffered: { "@type": "Service", name: "Schadensregulierung Berlin" } },
+          // Ergänzt 06.12.2026: Wert- und Kurzgutachten fehlten im Katalog.
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wertgutachten und Fahrzeugbewertung Berlin", url: `${siteUrl}/wertgutachten` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wertminderung berechnen", url: `${siteUrl}/wertminderung` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Kurzgutachten Berlin", url: `${siteUrl}/kurzgutachten-berlin` } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Restwertermittlung", url: `${siteUrl}/restwertermittlung` } },
         ],
       },
       // Bewusst kein aggregateRating und kein review: Google spielt für selbst

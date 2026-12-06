@@ -229,7 +229,7 @@ export const bezirkContent: BezirkContent[] = [
     ],
     distanceMin: 5,
     faqs: [
-      { q: "Ist Gutachten Prenzl wirklich in Prenzlauer Berg ansässig?", a: "Ja. Unser Büro befindet sich in der Prenzlauer Allee 88, 10405 Berlin — mitten im Bezirk. Wir sind innerhalb weniger Minuten bei Ihnen." },
+      { q: "Ist Kfz Gutachten Prenzl wirklich in Prenzlauer Berg ansässig?", a: "Ja. Unser Büro befindet sich in der Prenzlauer Allee 88, 10405 Berlin — mitten im Bezirk. Wir sind innerhalb weniger Minuten bei Ihnen." },
       { q: "Ich hatte einen Parkschaden am Helmholtzplatz. Was tue ich jetzt?", a: "Fotografieren Sie den Schaden, notieren Sie falls vorhanden das Kennzeichen des Verursachers und rufen Sie uns an: 0155 60003661. Wir kommen zum Fahrzeug und dokumentieren alles belastbar." },
       { q: "Kann ich das Gutachten auch für die gegnerische Versicherung nutzen?", a: "Ja. Unser TÜV Rheinland-Gutachten wird von deutschen Versicherungen im Regelfall anerkannt und ist gerichtsverwertbar. Die Gegenseite kann es nicht pauschal ablehnen." },
     ],
@@ -1332,7 +1332,7 @@ export const bezirkContent: BezirkContent[] = [
     faqs: [
       { q: "Kommen Sie auch nach Hohenschönhausen?", a: "Ja. Wir decken den gesamten Bezirk Lichtenberg ab — von Fennpfuhl über Karlshorst bis nach Neu-Hohenschönhausen. Anfahrtszeit ca. 20–30 Minuten." },
       { q: "Ich hatte auf der Landsberger Allee einen Auffahrunfall. Was sind meine Ansprüche?", a: "Bei einem Auffahrunfall von hinten steht Ihnen zu: volle Reparaturkosten oder Wiederbeschaffungswert, Nutzungsausfall für jeden Tag ohne Fahrzeug, Mietwagenkosten und der Minderwert des Fahrzeugs. Wir dokumentieren alles." },
-      { q: "Ist Gutachten Prenzl wirklich in der Nähe von Lichtenberg?", a: "Unser Büro liegt in der Prenzlauer Allee 88, keine zehn Minuten von der Bezirksgrenze am Fennpfuhl. Über die Storkower Straße oder die Landsberger Allee sind wir in 15 bis 20 Minuten im Bezirkskern, nach Karlshorst brauchen wir etwa 25." },
+      { q: "Ist Kfz Gutachten Prenzl wirklich in der Nähe von Lichtenberg?", a: "Unser Büro liegt in der Prenzlauer Allee 88, keine zehn Minuten von der Bezirksgrenze am Fennpfuhl. Über die Storkower Straße oder die Landsberger Allee sind wir in 15 bis 20 Minuten im Bezirkskern, nach Karlshorst brauchen wir etwa 25." },
       { q: "Der Unfall passierte an einer Kreuzung ohne Ampel in Karlshorst. Wie wird die Schuld geklärt?", a: "Über die Technik. Wo genau das Fahrzeug getroffen wurde, sagt viel darüber aus, wer sich zuerst in der Kreuzung befand. Ein Anstoß an der vorderen Seitentür spricht für eine andere Konstellation als ein Anstoß am Heck. Wir halten Anstoßstelle, Deformationsrichtung und Eindringtiefe fest, damit die Haftungsquote nicht allein von den Aussagen abhängt." },
     ],
     neighborSlugs: ["kfz-sachverstaendiger-berlin-pankow", "kfz-sachverstaendiger-berlin-marzahn", "kfz-sachverstaendiger-berlin-weissensee", "kfz-sachverstaendiger-berlin-friedrichshain"],

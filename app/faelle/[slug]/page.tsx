@@ -44,10 +44,10 @@ export default function FallSeite({ params }: { params: { slug: string } }) {
     datePublished: fall.veroeffentlicht,
     dateModified: fall.veroeffentlicht,
     ...(fall.bilder?.length ? { image: fall.bilder.map((b) => `${SITE_URL}${b.src}`) } : {}),
-    author: { "@type": "Organization", name: "Gutachten Prenzl", url: SITE_URL },
+    author: { "@type": "Organization", name: "Kfz Gutachten Prenzl", url: SITE_URL },
     publisher: {
       "@type": "LocalBusiness",
-      name: "Gutachten Prenzl",
+      name: "Kfz Gutachten Prenzl",
       url: SITE_URL,
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logos/logo-512.png` },
     },
