@@ -38,18 +38,18 @@ export default function NavbarNeu() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 pt-[env(safe-area-inset-top)] transition-all duration-300 border-b ${
         scrolled
-          ? "bg-page border-fg/8 shadow-lg shadow-black/40"
+          ? "bg-page border-fg/8 shadow-[0_6px_24px_rgba(27,29,36,0.06)]"
           : "bg-page border-transparent md:bg-transparent md:bg-gradient-to-b md:from-page/80 md:to-transparent"
       }`}
     >
-      <div className="max-w-[1400px] mx-auto px-5 flex items-center justify-between h-[68px] gap-4">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-5 flex items-center justify-between h-[68px] gap-2 sm:gap-4">
         <Link href="/" className="flex items-center flex-shrink-0">
           <Image
             src="/logos/logo-full-dark.png"
             alt="Kfz Gutachten Prenzl – Kfz Sachverständiger"
-            width={473}
-            height={118}
-            className="h-11 w-auto object-contain"
+            width={453}
+            height={98}
+            className="h-7 min-[380px]:h-8 sm:h-9 w-auto object-contain"
             priority
           />
         </Link>
@@ -110,7 +110,7 @@ export default function NavbarNeu() {
           <LanguageSwitcher />
           <a
             href={PHONE_HREF}
-            className={`flex items-center gap-1.5 text-[13.5px] font-bold text-fg bg-[#E11D2F] on-dark px-4 py-2.5 rounded-lg active:scale-[0.98] transition-all duration-300 ${
+            className={`flex items-center gap-1.5 text-[13.5px] font-bold text-fg bg-[#E11D2F] on-dark px-3 min-[380px]:px-4 py-2.5 rounded-lg active:scale-[0.98] transition-all duration-300 ${
               scrolled ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-1 pointer-events-none"
             }`}
           >

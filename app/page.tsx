@@ -206,7 +206,7 @@ export default function NeuPage() {
             className="font-display font-black tracking-tight leading-[1.03] text-[clamp(42px,7.6vw,78px)] mb-8 animate-fade-up"
           >
             Kfz Gutachter Berlin{" "}
-            <span className="block text-brand font-extrabold text-[0.36em] leading-[1.35] mt-5">
+            <span className="block text-brand font-extrabold text-[clamp(22px,0.36em,30px)] leading-[1.3] mt-5">
               Jetzt kostenlos beraten lassen.
             </span>
           </h1>
@@ -214,12 +214,12 @@ export default function NeuPage() {
           {/* Mobil untereinander, ab sm als ausgewogenes 2x2-Raster.
               Einreihig würden vier Punkte 3+1 umbrechen und unruhig wirken. */}
           <div
-            className="grid grid-cols-1 sm:grid-cols-2 justify-items-start w-fit mx-auto gap-x-9 gap-y-3 mb-9 animate-fade-up"
+            className="grid grid-cols-1 sm:grid-cols-2 justify-items-start w-fit max-w-full mx-auto gap-x-9 gap-y-3 mb-9 text-left animate-fade-up"
             style={{ animationDelay: "110ms" }}
           >
             {heroChecks.map((t) => (
-              <span key={t} className="flex items-center gap-2.5 text-[15.5px] font-medium text-fg/80">
-                <Check size={18} className="text-ok stroke-[3] flex-shrink-0" />
+              <span key={t} className="flex items-start gap-2 sm:gap-2.5 text-[13.5px] min-[400px]:text-[14.5px] sm:text-[15.5px] tracking-tight sm:tracking-normal leading-snug font-medium text-fg/80">
+                <Check size={18} className="text-ok stroke-[3] flex-shrink-0 mt-[1px]" />
                 {t}
               </span>
             ))}
@@ -274,11 +274,13 @@ export default function NeuPage() {
           </div>
         </div>
 
-        {/* Scroll-Hinweis: führt zum Formular direkt darunter */}
+        {/* Scroll-Hinweis: führt zum Ablauf direkt darunter. Zentriert über den Rahmen,
+            weil die Einblend-Animation des Links sein eigenes transform überschreibt. */}
+        <div className="absolute bottom-6 inset-x-0 flex justify-center">
         <a
-          href="#schaden"
-          aria-label="Weiter zum Schadenformular"
-          className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-fg/65 hover:text-fg/80 transition-colors animate-fade-up"
+          href="#vertrauen"
+          aria-label="Weiter zum Ablauf"
+          className="flex flex-col items-center gap-2 text-fg/65 hover:text-fg/80 transition-colors animate-fade-up"
           style={{ animationDelay: "400ms" }}
         >
           <span className="text-[11.5px] font-bold tracking-[0.25em] uppercase">Weiter</span>
@@ -288,95 +290,13 @@ export default function NeuPage() {
             </svg>
           </span>
         </a>
-      </section>
-
-      {/* Farbverlauf vom dunklen Hero in den hellen Formularbereich, damit die
-          Kante zwischen den beiden Flächen nicht hart abbricht. */}
-      <div
-        aria-hidden="true"
-        className="h-28 md:h-36 bg-gradient-to-b from-page to-page"
-      />
-
-      {/* ============ SCHADEN MELDEN ============ */}
-      <DamageFormSection />
-
-      {/* ============ 01 · BEWERTUNGEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
-        <div className="max-w-5xl mx-auto">
-          <Kapitel num="01" label="Google Bewertungen" />
-          <h2
-            className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
-            data-reveal
-          >
-            Berlin vertraut uns. <span className="text-brand">{REVIEW_COUNT} Mal belegt.</span>
-          </h2>
-
-          <div className="flex flex-col items-center mb-12" data-reveal>
-            <div className="flex items-end gap-2 mb-2">
-              <span className="font-display font-black text-[64px] leading-none">5,0</span>
-              <span className="text-fg/65 text-[15px] mb-2">von 5,0</span>
-            </div>
-            <div className="flex gap-1 mb-3">
-              {[...Array(5)].map((_, i) => <Star key={i} size={20} className="fill-[#FBBC04] text-[#FBBC04]" />)}
-            </div>
-            <p className="text-[12px] font-bold tracking-[0.25em] text-fg/60 uppercase mb-5">
-              Aus {REVIEW_COUNT} echten Google Bewertungen
-            </p>
-            <div className="flex flex-wrap gap-2 justify-center">
-              {reviewChips.map((c) => (
-                <span key={c} className="text-[13px] font-semibold text-fg/85 bg-surface border border-fg/10 px-3 py-1.5 rounded-lg">
-                  „{c}“
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* Sechs Bewertungen, Volltext. line-clamp kappt nur die Anzeige, der ganze
-              Text steht im HTML — Crawler und KI-Systeme lesen ihn vollständig. */}
-          <div className="grid md:grid-cols-3 gap-4">
-            {REVIEWS.slice(0, 6).map(({ name, text, sterne, monat }, i) => (
-              <figure
-                key={name}
-                className="bg-surface border border-fg/12 rounded-xl p-6 flex flex-col"
-                data-reveal
-                style={{ transitionDelay: `${(i % 3) * 80}ms` }}
-              >
-                <div className="flex gap-0.5 mb-4">
-                  {[...Array(sterne)].map((_, j) => <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
-                </div>
-                <blockquote className="text-fg/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
-                  „{text}“
-                </blockquote>
-                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-fg/90 uppercase">
-                  {name}
-                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-fg/60 mt-1">
-                    {monat} · Google
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-
-          <div className="text-center mt-8" data-reveal>
-            <a
-              href={GOOGLE_PROFILE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-fg/65 hover:text-fg transition-colors underline underline-offset-4"
-            >
-              Alle {REVIEW_COUNT} Bewertungen auf Google lesen →
-            </a>
-          </div>
         </div>
       </section>
 
-      {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
-      <FallbeispieleSection />
-
-      {/* ============ 02 · ABLAUF ============ */}
-      <section id="vertrauen" className="px-5 py-20 md:py-24 border-t border-fg/10">
+      {/* ============ 01 · ABLAUF ============ */}
+      <section id="vertrauen" className="px-5 pt-6 pb-20 md:pt-10 md:pb-24">
         <div className="max-w-6xl mx-auto">
-          <Kapitel num="02" label="So läuft es ab" />
+          <Kapitel num="01" label="So läuft es ab" />
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
@@ -453,7 +373,7 @@ export default function NeuPage() {
           </div>
           </div>
 
-          <div className="text-center mt-10" data-reveal>
+          <div className="flex flex-col sm:flex-row gap-3 justify-center mt-10" data-reveal>
             <a
               href={PHONE_HREF}
               className="inline-flex items-center justify-center gap-2.5 bg-[#E11D2F] on-dark hover:bg-[#C11527] text-fg font-bold text-[15px] px-7 py-3.5 rounded-lg shadow-[0_10px_40px_rgba(225,29,47,0.3)] transition-all hover:-translate-y-0.5"
@@ -461,9 +381,89 @@ export default function NeuPage() {
               <Phone size={16} />
               Mit Schritt 1 anfangen
             </a>
+            <a
+              href="#schaden"
+              className="inline-flex items-center justify-center gap-2.5 bg-surface hover:bg-fg/[0.06] border border-fg/15 text-fg font-bold text-[15px] px-7 py-3.5 rounded-lg transition-all hover:-translate-y-0.5"
+            >
+              Jetzt online melden
+            </a>
           </div>
         </div>
       </section>
+
+      {/* ============ SCHADEN MELDEN ============ */}
+      <DamageFormSection />
+
+      {/* ============ 02 · BEWERTUNGEN ============ */}
+      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
+        <div className="max-w-5xl mx-auto">
+          <Kapitel num="02" label="Google Bewertungen" />
+          <h2
+            className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
+            data-reveal
+          >
+            Berlin vertraut uns. <span className="text-brand">{REVIEW_COUNT} Mal belegt.</span>
+          </h2>
+
+          <div className="flex flex-col items-center mb-12" data-reveal>
+            <div className="flex items-end gap-2 mb-2">
+              <span className="font-display font-black text-[64px] leading-none">5,0</span>
+              <span className="text-fg/65 text-[15px] mb-2">von 5,0</span>
+            </div>
+            <div className="flex gap-1 mb-3">
+              {[...Array(5)].map((_, i) => <Star key={i} size={20} className="fill-[#FBBC04] text-[#FBBC04]" />)}
+            </div>
+            <p className="text-[12px] font-bold tracking-[0.25em] text-fg/60 uppercase mb-5">
+              Aus {REVIEW_COUNT} echten Google Bewertungen
+            </p>
+            <div className="flex flex-wrap gap-2 justify-center">
+              {reviewChips.map((c) => (
+                <span key={c} className="text-[13px] font-semibold text-fg/85 bg-surface border border-fg/10 px-3 py-1.5 rounded-lg">
+                  „{c}“
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* Sechs Bewertungen, Volltext. line-clamp kappt nur die Anzeige, der ganze
+              Text steht im HTML — Crawler und KI-Systeme lesen ihn vollständig. */}
+          <div className="flex md:grid md:grid-cols-3 gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-5 px-5 md:mx-0 md:px-0 pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {REVIEWS.slice(0, 6).map(({ name, text, sterne, monat }, i) => (
+              <figure
+                key={name}
+                className="bg-surface border border-fg/12 rounded-xl p-6 flex flex-col flex-none w-[84%] sm:w-[60%] md:w-auto snap-center"
+              >
+                <div className="flex gap-0.5 mb-4">
+                  {[...Array(sterne)].map((_, j) => <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
+                </div>
+                <blockquote className="text-fg/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
+                  „{text}“
+                </blockquote>
+                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-fg/90 uppercase">
+                  {name}
+                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-fg/60 mt-1">
+                    {monat} · Google
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="text-center mt-8" data-reveal>
+            <a
+              href={GOOGLE_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-fg/65 hover:text-fg transition-colors underline underline-offset-4"
+            >
+              Alle {REVIEW_COUNT} Bewertungen auf Google lesen →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
+      <FallbeispieleSection />
 
       {/* ============ 03 · EINBLICKE ============ */}
       <section className="px-5 py-20 md:py-24 border-t border-fg/10">

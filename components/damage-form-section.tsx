@@ -134,7 +134,7 @@ export default function DamageFormSection() {
                 onClick={() => setUnfallart(typ)}
                 className={`flex-1 py-4 rounded-2xl text-[15px] font-bold transition-all ${
                   unfallart === typ
-                    ? "bg-page text-fg"
+                    ? "bg-ink on-dark text-fg"
                     : "bg-white on-light border border-gray-200 text-gray-500 hover:border-gray-300"
                 }`}
               >

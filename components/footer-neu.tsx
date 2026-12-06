@@ -92,9 +92,9 @@ export default function FooterNeu() {
               <Image
                 src="/logos/logo-full-dark.png"
                 alt="Kfz Gutachten Prenzl – Kfz Sachverständiger"
-                width={473}
-                height={118}
-                className="h-12 w-auto object-contain"
+                width={453}
+                height={98}
+                className="h-10 w-auto object-contain"
               />
             </div>
             <p className="text-[15px] text-fg/60 leading-relaxed max-w-xs mb-5">
