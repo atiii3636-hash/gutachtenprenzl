@@ -36,7 +36,7 @@ export default function NavbarNeu() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 pt-[env(safe-area-inset-top)] transition-all duration-300 border-b ${
+      className={`fixed top-0 left-0 right-0 z-50 pt-[env(safe-area-inset-top)] transition-all duration-300 border-b before:content-[''] before:absolute before:inset-x-0 before:bottom-full before:h-[50vh] before:bg-page ${
         scrolled
           ? "bg-page border-fg/8 shadow-[0_6px_24px_rgba(27,29,36,0.06)]"
           : "bg-page border-transparent md:bg-transparent md:bg-gradient-to-b md:from-page/80 md:to-transparent"

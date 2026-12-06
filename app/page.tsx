@@ -56,8 +56,7 @@ const schritte = [
     icon: Phone,
     title: "Sie melden sich",
     zeit: "Sofort, rund um die Uhr",
-    text: "Ein Anruf oder eine Nachricht bei WhatsApp genügt. Sie schildern in zwei Minuten, was passiert ist. Wir sagen Ihnen direkt, welche Ansprüche Sie haben und ob sich ein Gutachten für Sie lohnt.",
-    chips: ["Telefon", "WhatsApp", "Onlineformular"],
+    text: "Anruf oder WhatsApp genügt. Wir sagen Ihnen direkt, ob sich ein Gutachten lohnt.",
   },
   {
     num: "02",
@@ -65,8 +64,7 @@ const schritte = [
     icon: CalendarCheck,
     title: "Wir machen einen Termin",
     zeit: "Meist binnen 24 Stunden",
-    text: "Sie sagen uns, wo Ihr Fahrzeug steht und wann es Ihnen passt. In den meisten Fällen sind wir noch am selben oder am nächsten Werktag bei Ihnen, auch am Wochenende.",
-    chips: ["Auch samstags und sonntags"],
+    text: "Meist am selben oder nächsten Werktag, auch am Wochenende.",
   },
   {
     num: "03",
@@ -74,8 +72,7 @@ const schritte = [
     icon: Camera,
     title: "Wir kommen zu Ihnen",
     zeit: "Etwa 30 bis 60 Minuten",
-    text: "Zu Hause, in der Werkstatt oder direkt am Unfallort. Jede Delle, jeder Kratzer und jeder verdeckte Schaden wird fotografiert und aufgenommen. Ihr Auto muss dafür nicht fahrbereit sein.",
-    chips: ["Zu Hause", "Werkstatt", "Unfallort"],
+    text: "Zu Hause, in der Werkstatt oder am Unfallort. Ihr Auto muss nicht fahrbereit sein.",
   },
   {
     num: "04",
@@ -83,8 +80,7 @@ const schritte = [
     icon: FileText,
     title: "Sie bekommen Ihr Gutachten",
     zeit: "In der Regel in 24 Stunden",
-    text: "Reparaturkosten, Wertminderung und Nutzungsausfall werden einzeln berechnet und belegt. Das Ergebnis ist belastbar, wird von Versicherungen im Regelfall anerkannt und ist vor Gericht verwertbar.",
-    chips: ["Digital und per Post"],
+    text: "Reparaturkosten, Wertminderung und Nutzungsausfall, einzeln berechnet und belegt.",
   },
   {
     num: "05",
@@ -92,8 +88,7 @@ const schritte = [
     icon: Send,
     title: "Wir bleiben dran",
     zeit: "Bis Ihr Geld da ist",
-    text: "Das Gutachten geht direkt an die Versicherung. Bei Rückfragen antworten wir, bei Kürzungen halten wir dagegen. Sie müssen nicht selbst mit der Versicherung verhandeln.",
-    chips: ["Kommunikation übernehmen wir"],
+    text: "Das Gutachten geht direkt an die Versicherung. Bei Kürzungen halten wir dagegen.",
   },
 ];
 
@@ -237,9 +232,9 @@ export default function NeuPage() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 bg-surface hover:bg-fg/[0.12] border border-fg/15 text-fg font-bold text-[16px] px-8 py-4 rounded-lg transition-all hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2.5 bg-[#25D366] on-dark hover:bg-[#1FAF54] text-fg font-bold text-[16px] px-8 py-4 rounded-lg shadow-[0_10px_30px_rgba(37,211,102,0.3)] transition-all hover:-translate-y-0.5"
             >
-              <MessageCircle size={17} className="text-ok" />
+              <MessageCircle size={17} />
               Kostenlos beraten lassen
             </a>
           </div>
@@ -335,8 +330,8 @@ export default function NeuPage() {
               className="hidden sm:block absolute left-[27px] top-8 bottom-8 w-px bg-fg/10"
               aria-hidden="true"
             />
-            <ol className="space-y-4">
-              {schritte.map(({ num, icon: Icon, title, zeit, text, chips }, i) => (
+            <ol className="space-y-3">
+              {schritte.map(({ num, icon: Icon, title, zeit, text }, i) => (
                 <li
                   key={num}
                   className="relative flex gap-5 sm:gap-6"
@@ -347,25 +342,15 @@ export default function NeuPage() {
                     <Icon size={19} className="text-brand" />
                   </div>
 
-                  <div className="flex-1 bg-surface border border-fg/12 rounded-xl p-6 md:p-7 hover:border-fg/20 transition-colors">
-                    <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1.5 mb-3">
+                  <div className="flex-1 bg-surface border border-fg/12 rounded-xl px-5 py-4 md:px-6 md:py-5 hover:border-fg/20 transition-colors">
+                    <div className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 mb-2">
                       <span className="font-display font-black text-brand text-[20px] leading-none">{num}</span>
                       <h3 className="font-display font-bold text-[19px] leading-none">{title}</h3>
                       <span className="text-[10.5px] font-bold tracking-[0.18em] text-fg/60 uppercase">
                         {zeit}
                       </span>
                     </div>
-                    <p className="text-fg/80 text-[15.5px] leading-relaxed mb-4">{text}</p>
-                    <div className="flex flex-wrap gap-1.5">
-                      {chips.map((c) => (
-                        <span
-                          key={c}
-                          className="text-[11.5px] font-semibold text-fg/70 bg-surface border border-fg/10 px-2.5 py-1 rounded"
-                        >
-                          {c}
-                        </span>
-                      ))}
-                    </div>
+                    <p className="text-fg/80 text-[15.5px] leading-snug">{text}</p>
                   </div>
                 </li>
               ))}
@@ -390,9 +375,6 @@ export default function NeuPage() {
           </div>
         </div>
       </section>
-
-      {/* ============ SCHADEN MELDEN ============ */}
-      <DamageFormSection />
 
       {/* ============ 02 · BEWERTUNGEN ============ */}
       <section className="px-5 py-20 md:py-24 border-t border-fg/10">
@@ -461,6 +443,9 @@ export default function NeuPage() {
           </div>
         </div>
       </section>
+
+      {/* ============ SCHADEN MELDEN ============ */}
+      <DamageFormSection />
 
       {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
       <FallbeispieleSection />
