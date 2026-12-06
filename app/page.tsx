@@ -49,9 +49,6 @@ const heroChecks = [
   "Jetzt ohne Termin",
 ];
 
-// Eigene Farbe je Schritt, damit die fünf Karten klar voneinander getrennt sind
-const schrittFarben = ["#E11D2F", "#EA580C", "#D97706", "#2563EB", "#16A34A"];
-
 const schritte = [
   {
     num: "01",
@@ -292,7 +289,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 01 · ABLAUF ============ */}
-      <section id="vertrauen" className="px-5 pt-6 pb-20 md:pt-10 md:pb-24">
+      <section id="vertrauen" className="band-dark px-5 py-16 md:py-24">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="01" label="So läuft es ab" />
           <h2
@@ -310,10 +307,7 @@ export default function NeuPage() {
             {schritte.map((s, i) => (
               <Fragment key={s.num}>
                 <div className="flex flex-col items-center gap-2.5 w-[76px]">
-                  <div
-                    className="w-10 h-10 rounded-full flex items-center justify-center font-display font-black text-white text-[15px]"
-                    style={{ backgroundColor: schrittFarben[i] }}
-                  >
+                  <div className="w-10 h-10 rounded-full bg-[#E11D2F] flex items-center justify-center font-display font-black text-white text-[15px]">
                     {s.num}
                   </div>
                   <span className="text-[10.5px] font-bold tracking-[0.12em] text-fg/70 uppercase text-center leading-tight">
@@ -344,25 +338,18 @@ export default function NeuPage() {
                   data-reveal
                   style={{ transitionDelay: `${i * 70}ms` }}
                 >
-                  <div
-                    className="hidden sm:flex w-14 h-14 rounded-full items-center justify-center flex-shrink-0 relative z-10"
-                    style={{ backgroundColor: schrittFarben[i] }}
-                  >
-                    <Icon size={20} color="#ffffff" />
+                  <div className="hidden sm:flex w-14 h-14 rounded-full bg-page border border-[#E11D2F]/50 items-center justify-center flex-shrink-0 relative z-10">
+                    <Icon size={19} className="text-brand" />
                   </div>
 
                   <div
-                    className="flex-1 bg-surface border border-fg/12 border-l-[5px] rounded-xl px-5 py-4 md:px-6 md:py-5 transition-colors"
-                    style={{
-                      borderLeftColor: schrittFarben[i],
-                      backgroundImage: `linear-gradient(90deg, ${schrittFarben[i]}1F, ${schrittFarben[i]}08 70%)`,
-                    }}
+                    className={`flex-1 border border-fg/12 rounded-xl px-5 py-4 md:px-6 md:py-5 ${
+                      // Karten wechseln sich ab: eine etwas heller, eine etwas dunkler
+                      i % 2 === 0 ? "bg-fg/[0.11]" : "bg-fg/[0.05]"
+                    }`}
                   >
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 mb-2">
-                      <span
-                        className="inline-flex items-center justify-center w-8 h-8 rounded-full font-display font-black text-white text-[13.5px] leading-none"
-                        style={{ backgroundColor: schrittFarben[i] }}
-                      >
+                      <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E11D2F] font-display font-black text-white text-[13.5px] leading-none">
                         {num}
                       </span>
                       <h3 className="font-display font-bold text-[19px] leading-none">{title}</h3>
@@ -465,13 +452,15 @@ export default function NeuPage() {
       </section>
 
       {/* ============ SCHADEN MELDEN ============ */}
-      <DamageFormSection />
+      <div className="band-grey">
+        <DamageFormSection />
+      </div>
 
       {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
       <FallbeispieleSection />
 
       {/* ============ 03 · EINBLICKE ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
+      <section className="band-grey px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="03" label="Einblicke" />
           <h2
@@ -597,7 +586,7 @@ export default function NeuPage() {
       </section>
 
       {/* ============ 05 · WAS UNS TRÄGT ============ */}
-      <section id="vorteile" className="px-5 py-20 md:py-24 border-t border-fg/10">
+      <section id="vorteile" className="band-grey px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-6xl mx-auto">
           <Kapitel num="05" label="Was uns trägt" />
           <h2
@@ -674,7 +663,7 @@ export default function NeuPage() {
           Fragen, die Google bei „Kfz Gutachter Berlin“ unter „Ähnliche Fragen“
           zeigt, aus Sicht des Sachverständigen. Nur Aussagen, die für den Betrieb
           stimmen; keine erfundenen Zahlen oder Fälle. */}
-      <section id="nach-dem-unfall" className="px-5 py-20 md:py-24 border-t border-fg/10">
+      <section id="nach-dem-unfall" className="band-grey px-5 py-20 md:py-24 border-t border-fg/10">
         <div className="max-w-3xl mx-auto">
           <Kapitel num="07" label="Nach dem Unfall" />
           <h2

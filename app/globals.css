@@ -42,6 +42,20 @@
     --surface: 255 255 255;
     color: rgb(var(--fg));
   }
+  /* Bänder: Abschnitte wechseln zwischen hell, grau und einem dunklen Band */
+  .band-dark {
+    --fg: 255 255 255;
+    --fg-boost: 1;
+    --brand-text: 255 122 133;
+    --ok-text: 74 222 128;
+    --page: 12 14 20;
+    color: rgb(var(--fg));
+    background-color: rgb(var(--page));
+  }
+  .band-grey {
+    --page: 236 235 233;
+    background-color: rgb(var(--page));
+  }
   .on-light {
     --fg: 27 29 36;
     --fg-boost: 1.6;
@@ -55,6 +69,7 @@
   .bg-surface {
     box-shadow: var(--sh);
   }
+  .band-dark .bg-surface,
   .on-dark .bg-surface,
   .on-dark.bg-surface {
     background-color: rgb(255 255 255 / 0.12);
