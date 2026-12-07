@@ -120,6 +120,44 @@ export default function RatgeberPageTemplate({ content }: { content: RatgeberCon
               </div>
             )}
 
+            {abschnitt.tabelle && (
+              <div className="mt-7" data-reveal>
+                <div className="overflow-x-auto rounded-xl border border-fg/8 bg-surface">
+                  <table className="w-full text-left text-[14px]">
+                    <thead>
+                      <tr className="border-b border-fg/8">
+                        {abschnitt.tabelle.kopf.map((k) => (
+                          <th key={k} scope="col" className="px-4 py-3 font-semibold text-fg/80 whitespace-nowrap">
+                            {k}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {abschnitt.tabelle.zeilen.map((z) => (
+                        <tr key={z.zellen[0]} className="border-b border-fg/6 last:border-0">
+                          {z.zellen.map((c, n) => (
+                            <td key={n} className="px-4 py-3 text-fg/65 align-top">
+                              {n === 0 && z.href ? (
+                                <Link href={z.href} className="text-brand hover:underline font-semibold">
+                                  {c}
+                                </Link>
+                              ) : (
+                                c
+                              )}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {abschnitt.tabelle.fussnote && (
+                  <p className="text-fg/40 text-[12.5px] mt-3 leading-relaxed">{abschnitt.tabelle.fussnote}</p>
+                )}
+              </div>
+            )}
+
             {abschnitt.hinweis && (
               <div
                 className="mt-7 rounded-xl border border-[#E11D2F]/25 bg-[#E11D2F]/[0.06] p-6 flex gap-4"

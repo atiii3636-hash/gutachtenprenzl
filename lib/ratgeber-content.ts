@@ -15,6 +15,15 @@ export type RatgeberAbschnitt = {
   liste?: string[];
   /** Optionaler Hinweiskasten am Ende des Abschnitts. */
   hinweis?: string;
+  /**
+   * Optionale Tabelle unter den Absätzen. Nur echte Zahlen, z. B. aus
+   * lib/faelle.ts. Erste Zelle jeder Zeile darf auf die Quelle verlinken.
+   */
+  tabelle?: {
+    kopf: string[];
+    zeilen: { zellen: string[]; href?: string }[];
+    fussnote?: string;
+  };
 };
 
 export type RatgeberContent = {
@@ -856,10 +865,10 @@ export const ratgeberContent: RatgeberContent[] = [
       "wann kommt das gutachten",
       "wie lange dauert regulierung versicherung",
     ],
-    stand: "2026-12-06",
-    standLabel: "6. Dezember 2026",
+    stand: "2026-12-07",
+    standLabel: "7. Dezember 2026",
     direktantwort:
-      "Einen Termin bekommen Sie bei mir meistens noch am selben oder am nächsten Tag. Die Besichtigung dauert 30 bis 60 Minuten. Das fertige Gutachten kommt in der Regel innerhalb von 24 Stunden danach als PDF. Die Versicherung hat dann üblicherweise vier bis sechs Wochen Zeit für die Prüfung, viele zahlen schneller.",
+      "Einen Termin bekommen Sie bei mir meistens noch am selben oder am nächsten Tag. Die Besichtigung dauert 30 bis 60 Minuten. Das fertige Gutachten kommt in der Regel innerhalb von 24 Stunden danach als PDF. Die Reparatur dauerte in meinen veröffentlichten Fällen 2 bis 9 Arbeitstage. Die Versicherung hat üblicherweise vier bis sechs Wochen Zeit für die Prüfung, viele zahlen schneller.",
     abschnitte: [
       {
         h2: "Schritt für Schritt: was wie lange dauert",
@@ -882,9 +891,32 @@ export const ratgeberContent: RatgeberContent[] = [
         liste: [
           "Ersatzteilpreise müssen beim Hersteller erst angefragt werden, etwa bei seltenen Modellen oder Importfahrzeugen.",
           "Beim Totalschaden kommen Wiederbeschaffungswert und Restwert dazu. Beide ermittle ich am regionalen Markt, und das braucht etwas Recherche.",
-          "Ein Schaden ist nur in der Werkstatt richtig zu sehen, zum Beispiel hinter dem Stoßfänger. Dann gibt es einen zweiten Blick, sobald die Verkleidung ab ist.",
+          "Ein Schaden ist nur in der Werkstatt richtig zu sehen, zum Beispiel hinter dem Stoßfänger. Dann gibt es einen zweiten Blick, sobald die Verkleidung ab ist. Beim Tesla aus meinem Fallarchiv sah es außen nach einem Kratzer aus, erst die Achsvermessung hat den Schaden an der Hinterachse gezeigt.",
           "Es fehlen Angaben zum Unfallgegner. Das hält das Gutachten selbst nicht auf, aber den Versand an die richtige Versicherung.",
         ],
+      },
+      {
+        h2: "Wie lange die Reparatur in echten Fällen gedauert hat",
+        absaetze: [
+          "Auf allgemeinen Ratgeberseiten steht meistens „ein paar Tage“. Das hilft Ihnen wenig, wenn Sie wissen wollen, wie lange Sie ohne Auto sind. Deshalb hier die Zahlen aus meinen eigenen Gutachten, die ich anonymisiert im Fallarchiv veröffentlicht habe. Die Reparaturdauer steht in jedem Gutachten, weil sich danach der Nutzungsausfall richtet.",
+          "Was man an der Tabelle sieht: Die Dauer hängt weniger an der Summe als an der Art der Arbeit. Der Hyundai i10 und der Tesla liegen beide bei etwa 2 Arbeitstagen, obwohl beim Tesla die Hinterachse betroffen war. Teile tauschen und Achse vermessen geht schnell. Beim Mercedes C 300 T dagegen kamen eine geklebte Seitenwand, Radträger und fast alle Lenker hinten links sowie rund 30 Stunden Karosseriearbeit zusammen. Das sind dann 9 Arbeitstage.",
+          "Grob kann man sagen: Wo viel lackiert, geschweißt oder geklebt werden muss, dauert es länger. Wo vor allem Teile getauscht werden, geht es schneller. Und die Zeit, bis Ersatzteile da sind, kommt in der Praxis oft noch dazu.",
+        ],
+        tabelle: {
+          kopf: ["Fall", "Reparaturkosten netto", "Reparaturdauer", "Nutzungsausfall pro Tag"],
+          zeilen: [
+            { zellen: ["Hyundai i10, Auffahrunfall, Spandau", "4.857,34 €", "ca. 2 Arbeitstage", "27 €"], href: "/faelle/auffahrunfall-hyundai-i10-spandau" },
+            { zellen: ["Tesla Model Y, Achsschaden, Mitte", "6.040,34 €", "ca. 2 Arbeitstage", "59 €"], href: "/faelle/achsschaden-tesla-model-y-mitte" },
+            { zellen: ["Audi A7, Seitenschaden, Prenzlauer Berg", "7.905,19 €", "ca. 4 Arbeitstage", "59 €"], href: "/faelle/seitenschaden-audi-a7-prenzlauer-berg" },
+            { zellen: ["BMW 118i, Seitenschaden, Wilmersdorf", "8.786,05 €", "ca. 3 Arbeitstage", "43 €"], href: "/faelle/seitenschaden-bmw-118i-wilmersdorf" },
+            { zellen: ["Audi S6 Avant, Seitenwand, Kreuzberg", "19.255,44 €", "ca. 7 Arbeitstage", "79 €"], href: "/faelle/seitenwand-audi-s6-avant-kreuzberg" },
+            { zellen: ["Mercedes C 300 T, Achsschaden, A10", "24.944,41 €", "ca. 9 Arbeitstage", "79 €"], href: "/faelle/achsschaden-mercedes-c-300-t-a10" },
+          ],
+          fussnote:
+            "Zahlen so, wie sie im jeweiligen Gutachten stehen. Die beiden Totalschäden aus dem Fallarchiv (Audi A3, VW Polo) fehlen hier, weil dort nicht repariert, sondern ein Ersatzfahrzeug gesucht wird.",
+        },
+        hinweis:
+          "Rechenbeispiel Audi A7: Im Gutachten stehen ca. 4 Arbeitstage und 59 € pro Tag. Liegt ein Wochenende dazwischen, sind Sie schnell sechs Tage ohne Auto. Erstattet werden die Tage, an denen Sie tatsächlich auf das Auto verzichten mussten, wenn Sie keinen Mietwagen genommen haben. Die Reparaturdauer im Gutachten ist dafür der Maßstab.",
       },
       {
         h2: "Warum Sie nicht zu lange warten sollten",
@@ -915,6 +947,10 @@ export const ratgeberContent: RatgeberContent[] = [
         a: "Ja. Ich bin abends, samstags und sonntags erreichbar und mache auch am Wochenende Termine. Nach einem Unfall am Freitagabend müssen Sie also nicht bis Montag warten.",
       },
       {
+        q: "Wie lange dauert die Reparatur nach einem Unfall?",
+        a: "In meinen veröffentlichten Fällen zwischen 2 und 9 Arbeitstagen. Ein Auffahrschaden am Kleinwagen war nach etwa 2 Tagen fertig, ein Seiten- und Achsschaden am Mercedes C-Klasse T-Modell brauchte etwa 9. Die genaue Dauer für Ihr Auto steht im Gutachten.",
+      },
+      {
         q: "Wie lange ist ein Gutachten gültig?",
         a: "Ein Ablaufdatum hat es nicht. Es beschreibt den Schaden zum Zeitpunkt der Besichtigung. Wird das Auto danach weiter beschädigt oder lange nicht repariert, kann die Versicherung aber Fragen stellen.",
       },
@@ -922,7 +958,7 @@ export const ratgeberContent: RatgeberContent[] = [
     verwandt: [
       { href: "/ablauf-unfallbegutachtung-vor-ort", label: "Ablauf vor Ort", sub: "So läuft der Termin" },
       { href: "/nutzungsausfall-tabelle-berlin", label: "Nutzungsausfall", sub: "Tagessätze A bis L" },
-      { href: "/unfallgutachten-berlin", label: "Unfallgutachten", sub: "Leistung im Überblick" },
+      { href: "/faelle", label: "Fallarchiv", sub: "Echte Gutachten, anonymisiert" },
       { href: "/wer-zahlt-kfz-gutachter", label: "Wer zahlt den Gutachter?", sub: "Kosten nach dem Unfall" },
     ],
   },
