@@ -13,6 +13,7 @@ import JsonLd from "@/components/neu/json-ld";
 import DamageFormSection from "@/components/damage-form-section";
 import FallbeispieleSection from "@/components/fallbeispiele-section";
 import AblaufChat from "@/components/ablauf-chat";
+import SiegelHero from "@/components/siegel-hero";
 import { PHONE_HREF, WHATSAPP_URL, REVIEW_COUNT } from "@/lib/contact";
 import { REVIEWS } from "@/lib/reviews";
 import { faqs } from "@/lib/faqs";
@@ -292,9 +293,7 @@ export default function NeuPage() {
                 {REVIEW_COUNT} Google Bewertungen
               </span>
             </a>
-            <span className="text-[12px] font-bold tracking-[0.2em] text-fg/60 uppercase">
-              TÜV Rheinland zertifiziert
-            </span>
+            <SiegelHero />
           </div>
         </div>
 
