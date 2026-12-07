@@ -1,8 +1,8 @@
 import Image from "next/image";
 import GutachtenRechnung from "@/components/gutachten-rechnung";
 
-/* Startseite, Abschnitt nach den Bewertungen: begutachtete Autos als Bildkacheln
-   und darunter ein echter Fall vorgerechnet (Werkstatt-Angebot gegen Gutachten).
+/* Startseite, Abschnitt direkt nach dem Hero: zuerst ein echter Fall vorgerechnet
+   (BMW 118i, Werkstatt-Angebot gegen Gutachten), darunter weitere begutachtete Autos.
    Kennzeichen sind auf allen Fotos abgedeckt. */
 
 const autos = [
@@ -16,7 +16,31 @@ export default function FallbeispieleSection() {
   return (
     <section id="fallbeispiele" className="px-5 py-20 md:py-24 border-t border-fg/10">
       <div className="max-w-6xl mx-auto">
-        <div className="text-center" data-reveal>
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-16 items-center">
+          <div data-reveal>
+            <span className="inline-block font-display font-bold text-brand bg-[#E11D2F]/10 text-[13px] px-3.5 py-1.5 rounded-full mb-4">
+              Gutachten oder Werkstatt-Angebot?
+            </span>
+            <h2 className="font-display font-black tracking-tight text-[clamp(26px,4.2vw,42px)] leading-[1.08] mb-4">
+              Was Ihnen wirklich zusteht.
+            </h2>
+            <p className="text-fg/75 text-[16.5px] leading-relaxed max-w-lg">
+              Ein Kostenvoranschlag zeigt nur die Reparatur. Mein Gutachten weist alles aus, was die Versicherung zahlen muss.
+            </p>
+            <ul className="mt-6 grid gap-3">
+              {["Reparaturkosten nach Herstellervorgaben", "Wertminderung, auch bei jungen Gebrauchten", "Nutzungsausfall oder Mietwagen"].map((t, i) => (
+                <li key={t} className="flex items-start gap-3 text-[16px]">
+                  <b className="flex-none w-[30px] h-[30px] rounded-full bg-[#E11D2F]/10 text-brand grid place-items-center text-[13.5px]">{i + 1}</b>
+                  <span className="pt-0.5">{t}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div data-reveal>
+            <GutachtenRechnung />
+          </div>
+        </div>
+        <div className="text-center mt-20 md:mt-24" data-reveal>
           <span className="inline-block font-display font-bold text-brand bg-[#E11D2F]/10 text-[13px] px-3.5 py-1.5 rounded-full mb-4">
             Aus meinen Gutachten
           </span>
@@ -43,30 +67,6 @@ export default function FallbeispieleSection() {
           ))}
         </div>
 
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-16 items-center mt-16 md:mt-20">
-          <div data-reveal>
-            <span className="inline-block font-display font-bold text-brand bg-[#E11D2F]/10 text-[13px] px-3.5 py-1.5 rounded-full mb-4">
-              Gutachten oder Werkstatt-Angebot?
-            </span>
-            <h3 className="font-display font-black tracking-tight text-[clamp(24px,3.6vw,38px)] leading-[1.08] mb-4">
-              Was Ihnen wirklich zusteht.
-            </h3>
-            <p className="text-fg/75 text-[16.5px] leading-relaxed max-w-lg">
-              Ein Kostenvoranschlag zeigt nur die Reparatur. Mein Gutachten weist alles aus, was die Versicherung zahlen muss.
-            </p>
-            <ul className="mt-6 grid gap-3">
-              {["Reparaturkosten nach Herstellervorgaben", "Wertminderung, auch bei jungen Gebrauchten", "Nutzungsausfall oder Mietwagen"].map((t, i) => (
-                <li key={t} className="flex items-start gap-3 text-[16px]">
-                  <b className="flex-none w-[30px] h-[30px] rounded-full bg-[#E11D2F]/10 text-brand grid place-items-center text-[13.5px]">{i + 1}</b>
-                  <span className="pt-0.5">{t}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div data-reveal>
-            <GutachtenRechnung />
-          </div>
-        </div>
       </div>
     </section>
   );

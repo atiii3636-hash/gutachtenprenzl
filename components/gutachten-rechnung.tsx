@@ -2,14 +2,16 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { CheckCircle2, MinusCircle } from "lucide-react";
 
-/* Ein echter Fall (Hyundai i10, Spandau, November 2026, anonymisiert) als Rechenblatt
-   mit Umschalter: Was steht im Werkstatt-Angebot, was im Gutachten. */
+/* Ein echter Fall (BMW 118i, Wilmersdorf, November 2026, GA-2611-024, anonymisiert) als
+   Rechenblatt mit Foto und Umschalter: Was steht im Werkstatt-Angebot, was im Gutachten.
+   Zahlen wie in lib/faelle.ts (seitenschaden-bmw-118i-wilmersdorf). */
 
 const posten: { name: string; wert: number | null; imAngebot: boolean }[] = [
-  { name: "Reparaturkosten", wert: 4857.34, imAngebot: true },
-  { name: "Wertminderung", wert: 612, imAngebot: false },
+  { name: "Reparaturkosten", wert: 8786.05, imAngebot: true },
+  { name: "Wertminderung", wert: 179, imAngebot: false },
   { name: "Nutzungsausfall oder Mietwagen", wert: null, imAngebot: false },
   { name: "Kostenpauschale", wert: null, imAngebot: false },
 ];
@@ -23,11 +25,24 @@ export default function GutachtenRechnung() {
 
   return (
     <figure className="bg-white on-light rounded-[26px] shadow-[var(--sh)] overflow-hidden m-0" aria-labelledby="rechnung-titel">
+      <div className="relative aspect-[16/10] bg-secondary">
+        <Image
+          src="/redesign/fall-bmw-118i.webp"
+          alt="Grauer BMW 118i von rechts mit eingedrückten und zerkratzten Türen nach einem Unfall in Wilmersdorf"
+          fill
+          sizes="(max-width: 1024px) 100vw, 560px"
+          quality={72}
+          className="object-cover object-[50%_60%]"
+        />
+        <span className="absolute left-3 bottom-3 px-3 py-1.5 rounded-full bg-white/95 text-[13px] font-semibold shadow-[0_4px_14px_rgba(0,0,0,0.14)]">
+          Beide Türen rechts und Felge hinten: Ersatz
+        </span>
+      </div>
       <div className="px-6 pt-5 pb-6">
         <div className="flex items-center justify-between gap-3 mb-3">
-          <h4 id="rechnung-titel" className="font-display font-bold text-[16.5px] tracking-tight">
-            Hyundai i10, Spandau, November 2026
-          </h4>
+          <h3 id="rechnung-titel" className="font-display font-bold text-[16.5px] tracking-tight">
+            BMW 118i, Wilmersdorf, November 2026
+          </h3>
           <Image src="/logos/logo-full-dark.png" alt="" width={453} height={98} className="h-[18px] w-auto" />
         </div>
 
@@ -90,7 +105,10 @@ export default function GutachtenRechnung() {
           </b>
         </div>
         <p className="text-[13px] text-fg/60 mt-2.5 leading-snug">
-          Zahlen aus einem echten Fall vom November 2026, anonymisiert. Nutzungsausfall und Pauschale hängen vom Einzelfall ab.
+          Zahlen aus einem echten Fall vom November 2026, anonymisiert. Nutzungsausfall (hier 43 € pro Tag) und Pauschale hängen vom Einzelfall ab.{" "}
+          <Link href="/faelle/seitenschaden-bmw-118i-wilmersdorf" className="underline underline-offset-2 hover:text-brand">
+            Ganzen Fall lesen
+          </Link>
         </p>
       </div>
     </figure>

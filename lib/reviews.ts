@@ -8,7 +8,8 @@
 // SKU "Place Details Enterprise + Atmosphere" und ist im Google-Cloud-Projekt nicht
 // freigeschaltet. Solange das so ist, ist diese Datei die Quelle.
 //
-// Stand der Auswahl: 19.09.2026, aus dem Maps-Profil gelesen.
+// Stand der Auswahl: 19.09.2026, aus dem Maps-Profil gelesen. Ergänzt am 07.12.2026
+// um die neuesten Bewertungen (Sortierung "Neueste" im Maps-Profil).
 // Die Monatsangaben sind aus Googles relativen Angaben ("vor 2 Monaten") abgeleitet
 // und deshalb auf den Monat genau, nicht auf den Tag.
 
@@ -65,6 +66,30 @@ export function reviewsLd() {
 // Startseite die ersten sechs zeigt und /ueber-uns die drei danach. So steht auf
 // jeder Seite anderer Text, statt dreimal derselbe.
 export const REVIEWS: Review[] = [
+  {
+    name: "Talip Aksakalli",
+    monat: "Dezember 2026",
+    sterne: 5,
+    text: "Nach einem Unfall mit meiner Mercedes S-Klasse hatte ich einen Frontschaden, bei dem unter anderem der Kühlergrill und die Frontkamera beschädigt wurden. Der Gutachter war innerhalb weniger Minuten vor Ort und hat das Unfallgutachten sehr schnell erstellt. Die Schadensregulierung verlief problemlos und mein Geld wurde schnell ausgezahlt. Bei  Fragen war er jederzeit erreichbar und hat mich sehr gut beraten. Wer einen kompetenten und zuverlässigen Kfz-Gutachter in Berlin sucht, ist hier bestens aufgehoben! Herzensempfehlung!!!!!!",
+  },
+  {
+    name: "Hande Nur",
+    monat: "Dezember 2026",
+    sterne: 5,
+    text: "Ich hätte nicht gedacht, dass nach einem Unfall alles so unkompliziert ablaufen kann. Der Kfz-Gutachter war sofort zur Stelle und hat mich bestens beraten und das Gutachten schnell erstellt. Mein Geld war auch schneller auf dem Konto als gedacht. Vielen vielen Dank nochmal!",
+  },
+  {
+    name: "Ensar Aksakalli",
+    monat: "Dezember 2026",
+    sterne: 5,
+    text: "Sehr kompetenter Kfz-Sachverständiger, immer erreichbar und super freundlich. Schnelle Bearbeitung des Gutachtens und wirklich gute Beratung. Würde mich jederzeit wieder für ihn entscheiden. Menschlich und fachlich einfach top!",
+  },
+  {
+    name: "Florian Zühlke",
+    monat: "November 2026",
+    sterne: 5,
+    text: "Super! Kann ich nur weiterempfehlen.\nSchnelle Rückmeldung und Termin am nächsten Tag.\nFreundlich, schnell und kompetent.\nSollte ich noch einmal in die Situation kommen und ein Gutachten benötigen,  würde ich wieder zu Kfz-Gutachten Prenzl gehen.",
+  },
   {
     name: "Valerie Menzel",
     monat: "Juli 2026",
@@ -124,5 +149,17 @@ export const REVIEWS: Review[] = [
     monat: "Juli 2026",
     sterne: 5,
     text: "Ein äußerst professioneller Sachverständiger.\nMan merkt sofort, dass er sich in seinem Fachgebiet bestens auskennt und sich wirklich Zeit nimmt. Er widmet seinen Kunden genau die Aufmerksamkeit, die sie verdienen. Vielen Dank ❤️",
+  },
+  {
+    name: "Julian Schleiminger",
+    monat: "Dezember 2026",
+    sterne: 5,
+    text: "Super fix, super freundlich, super gründlich, absolute Empfehlung.",
+  },
+  {
+    name: "SADI",
+    monat: "Dezember 2026",
+    sterne: 5,
+    text: "Schnell, verlässlich & kompetent :)",
   },
 ];
