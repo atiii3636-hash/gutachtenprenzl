@@ -5,16 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { CheckCircle2, MinusCircle } from "lucide-react";
 
-/* Ein echter Fall (BMW 118i, Wilmersdorf, November 2026, GA-2611-024, anonymisiert) als
-   Rechenblatt mit Foto und Umschalter: Was steht im Werkstatt-Angebot, was im Gutachten.
-   Zahlen wie in lib/faelle.ts (seitenschaden-bmw-118i-wilmersdorf). */
+/* Rechenbeispiel mit gerundeten Werten (Foto: BMW 118i aus Wilmersdorf) als Rechenblatt mit
+   Umschalter: Was steht im Werkstatt-Angebot, was im Gutachten. Die Zahlen sind bewusst NICHT
+   die des echten Falls (lib/faelle.ts) und werden auf der Seite als Beispiel gekennzeichnet,
+   damit sie nicht als echte Fallzahlen gelesen werden. */
 
 const posten: { name: string; wert: number | null; imAngebot: boolean }[] = [
-  { name: "Reparaturkosten", wert: 8786.05, imAngebot: true },
-  { name: "Wertminderung", wert: 179, imAngebot: false },
-  { name: "Nutzungsausfall oder Mietwagen", wert: null, imAngebot: false },
-  { name: "Kostenpauschale", wert: null, imAngebot: false },
+  { name: "Reparaturkosten", wert: 8200, imAngebot: true },
+  { name: "Verdeckte Schäden und Vermessung", wert: 640, imAngebot: false },
+  { name: "Wertminderung", wert: 650, imAngebot: false },
+  { name: "Nutzungsausfall, 4 Tage", wert: 172, imAngebot: false },
+  { name: "Kostenpauschale", wert: 25, imAngebot: false },
 ];
+const angebot = posten.reduce((s, p) => s + (p.imAngebot && p.wert ? p.wert : 0), 0);
 
 const eur = (n: number) =>
   n.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + " €";
@@ -41,7 +44,7 @@ export default function GutachtenRechnung() {
       <div className="px-6 pt-5 pb-6">
         <div className="flex items-center justify-between gap-3 mb-3">
           <h3 id="rechnung-titel" className="font-display font-bold text-[16.5px] tracking-tight">
-            BMW 118i, Wilmersdorf, November 2026
+            Rechenbeispiel BMW 118i
           </h3>
           <Image src="/logos/logo-full-dark.png" alt="" width={453} height={98} className="h-[18px] w-auto" />
         </div>
@@ -101,13 +104,15 @@ export default function GutachtenRechnung() {
           <span>Ausgewiesen</span>
           <b className="font-display text-[27px] tracking-tight tabular-nums whitespace-nowrap">
             {eur(summe)}
-            {gutachten ? " +" : ""}
           </b>
         </div>
+        {gutachten && (
+          <p className="mt-2 text-[15px] font-semibold text-ok">{eur(summe - angebot)} mehr als im Werkstatt-Angebot</p>
+        )}
         <p className="text-[13px] text-fg/60 mt-2.5 leading-snug">
-          Zahlen aus einem echten Fall vom November 2026, anonymisiert. Nutzungsausfall (hier 43 € pro Tag) und Pauschale hängen vom Einzelfall ab.{" "}
+          Rechenbeispiel mit gerundeten Werten. Welche Posten Ihnen zustehen und in welcher Höhe, hängt vom Einzelfall ab.{" "}
           <Link href="/faelle/seitenschaden-bmw-118i-wilmersdorf" className="underline underline-offset-2 hover:text-brand">
-            Ganzen Fall lesen
+            Echten BMW-Fall lesen
           </Link>
         </p>
       </div>
