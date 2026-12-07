@@ -301,8 +301,8 @@ export default function NeuPage() {
             weil die Einblend-Animation des Links sein eigenes transform überschreibt. */}
         <div className="absolute bottom-6 inset-x-0 flex justify-center">
         <a
-          href="#vertrauen"
-          aria-label="Weiter zum Ablauf"
+          href="#fallbeispiele"
+          aria-label="Weiter zu den Fallbeispielen"
           className="flex flex-col items-center gap-2 text-fg/65 hover:text-fg/80 transition-colors animate-fade-up"
           style={{ animationDelay: "400ms" }}
         >
@@ -316,10 +316,84 @@ export default function NeuPage() {
         </div>
       </section>
 
-      {/* ============ 01 · ABLAUF ============ */}
+      {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
+      <FallbeispieleSection />
+
+      {/* ============ 01 · BEWERTUNGEN ============ */}
+      <section className="band-grey px-5 py-20 md:py-24 border-t border-fg/10">
+        <div className="max-w-5xl mx-auto">
+          <Kapitel num="01" label="Google Bewertungen" />
+          <h2
+            className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
+            data-reveal
+          >
+            Berlin vertraut uns. <span className="text-brand">{REVIEW_COUNT} Mal belegt.</span>
+          </h2>
+
+          <div className="flex flex-col items-center mb-12" data-reveal>
+            <div className="flex items-end gap-2 mb-2">
+              <span className="font-display font-black text-[64px] leading-none">5,0</span>
+              <span className="text-fg/65 text-[15px] mb-2">von 5,0</span>
+            </div>
+            <div className="flex gap-1 mb-3">
+              {[...Array(5)].map((_, i) => <Star key={i} size={20} className="fill-[#FBBC04] text-[#FBBC04]" />)}
+            </div>
+            <p className="text-[12px] font-bold tracking-[0.25em] text-fg/60 uppercase mb-5">
+              Aus {REVIEW_COUNT} echten Google Bewertungen
+            </p>
+            <div className="flex flex-wrap gap-2 justify-center">
+              {reviewChips.map((c) => (
+                <span key={c} className="text-[13px] font-semibold text-fg/85 bg-surface border border-fg/10 px-3 py-1.5 rounded-lg">
+                  „{c}“
+                </span>
+              ))}
+            </div>
+          </div>
+
+          {/* Sechs Bewertungen, Volltext. line-clamp kappt nur die Anzeige, der ganze
+              Text steht im HTML — Crawler und KI-Systeme lesen ihn vollständig. */}
+          <div className="flex md:grid md:grid-cols-3 gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-5 px-5 md:mx-0 md:px-0 pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            {REVIEWS.slice(0, 6).map(({ name, text, sterne, monat }, i) => (
+              <figure
+                key={name}
+                className="bg-surface border border-fg/12 rounded-xl p-6 flex flex-col flex-none w-[84%] sm:w-[60%] md:w-auto snap-center"
+              >
+                <div className="flex gap-0.5 mb-4">
+                  {[...Array(sterne)].map((_, j) => <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
+                </div>
+                <blockquote className="text-fg/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
+                  „{text}“
+                </blockquote>
+                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-fg/90 uppercase">
+                  {name}
+                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-fg/60 mt-1">
+                    {monat} · Google
+                  </span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="text-center mt-8" data-reveal>
+            <a
+              href={GOOGLE_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-fg/65 hover:text-fg transition-colors underline underline-offset-4"
+            >
+              Alle {REVIEW_COUNT} Bewertungen auf Google lesen →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ============ SCHADEN MELDEN ============ */}
+      <DamageFormSection />
+
+      {/* ============ 02 · ABLAUF ============ */}
       <section id="vertrauen" className="band-dark px-5 py-16 md:py-24">
         <div className="max-w-6xl mx-auto">
-          <Kapitel num="01" label="So läuft es ab" />
+          <Kapitel num="02" label="So läuft es ab" />
           <h2
             className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-4"
             data-reveal
@@ -406,82 +480,6 @@ export default function NeuPage() {
           </div>
         </div>
       </section>
-
-      {/* ============ 02 · BEWERTUNGEN ============ */}
-      <section className="px-5 py-20 md:py-24 border-t border-fg/10">
-        <div className="max-w-5xl mx-auto">
-          <Kapitel num="02" label="Google Bewertungen" />
-          <h2
-            className="font-display font-black tracking-tight text-center text-[clamp(26px,4.5vw,44px)] leading-[1.08] mb-10"
-            data-reveal
-          >
-            Berlin vertraut uns. <span className="text-brand">{REVIEW_COUNT} Mal belegt.</span>
-          </h2>
-
-          <div className="flex flex-col items-center mb-12" data-reveal>
-            <div className="flex items-end gap-2 mb-2">
-              <span className="font-display font-black text-[64px] leading-none">5,0</span>
-              <span className="text-fg/65 text-[15px] mb-2">von 5,0</span>
-            </div>
-            <div className="flex gap-1 mb-3">
-              {[...Array(5)].map((_, i) => <Star key={i} size={20} className="fill-[#FBBC04] text-[#FBBC04]" />)}
-            </div>
-            <p className="text-[12px] font-bold tracking-[0.25em] text-fg/60 uppercase mb-5">
-              Aus {REVIEW_COUNT} echten Google Bewertungen
-            </p>
-            <div className="flex flex-wrap gap-2 justify-center">
-              {reviewChips.map((c) => (
-                <span key={c} className="text-[13px] font-semibold text-fg/85 bg-surface border border-fg/10 px-3 py-1.5 rounded-lg">
-                  „{c}“
-                </span>
-              ))}
-            </div>
-          </div>
-
-          {/* Sechs Bewertungen, Volltext. line-clamp kappt nur die Anzeige, der ganze
-              Text steht im HTML — Crawler und KI-Systeme lesen ihn vollständig. */}
-          <div className="flex md:grid md:grid-cols-3 gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-5 px-5 md:mx-0 md:px-0 pb-4 md:pb-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-            {REVIEWS.slice(0, 6).map(({ name, text, sterne, monat }, i) => (
-              <figure
-                key={name}
-                className="bg-surface border border-fg/12 rounded-xl p-6 flex flex-col flex-none w-[84%] sm:w-[60%] md:w-auto snap-center"
-              >
-                <div className="flex gap-0.5 mb-4">
-                  {[...Array(sterne)].map((_, j) => <Star key={j} size={13} className="fill-[#FBBC04] text-[#FBBC04]" />)}
-                </div>
-                <blockquote className="text-fg/85 text-[15px] leading-relaxed mb-5 flex-1 whitespace-pre-line line-clamp-[9]">
-                  „{text}“
-                </blockquote>
-                <figcaption className="text-[13px] font-bold tracking-[0.15em] text-fg/90 uppercase">
-                  {name}
-                  <span className="block text-[12px] font-semibold tracking-normal normal-case text-fg/60 mt-1">
-                    {monat} · Google
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-
-          <div className="text-center mt-8" data-reveal>
-            <a
-              href={GOOGLE_PROFILE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-fg/65 hover:text-fg transition-colors underline underline-offset-4"
-            >
-              Alle {REVIEW_COUNT} Bewertungen auf Google lesen →
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* ============ SCHADEN MELDEN ============ */}
-      <div className="band-grey">
-        <DamageFormSection />
-      </div>
-
-      {/* ============ FALLBEISPIELE: Autos und ein Fall vorgerechnet ============ */}
-      <FallbeispieleSection />
 
       {/* ============ 03 · EINBLICKE ============ */}
       <section className="band-grey px-5 py-20 md:py-24 border-t border-fg/10">
