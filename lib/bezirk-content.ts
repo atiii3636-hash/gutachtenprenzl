@@ -90,6 +90,13 @@ export interface BezirkContent {
     p?: string[];
     items?: { h: string; p: string; linkVor?: string; link?: { href: string; label: string } }[];
   }[];
+  /**
+   * Optionale Kurzantwort direkt unter dem Hero: wer, wo, was, in ganzen Sätzen.
+   * Gedacht für Leser, die nur den Anfang lesen, und für KI-Suchen, die genau
+   * so einen Absatz zitieren. Platzhalter {bewertungen} wird durch REVIEW_COUNT
+   * ersetzt, damit die Zahl nicht veraltet.
+   */
+  kurzantwort?: string;
   /** Einzelne Hinweisabsätze mit Link unter dem Fließtext. Text, Link, optional Nachsatz. */
   verweise?: { text: string; linkLabel: string; href: string; nach?: string }[];
 }
@@ -99,11 +106,12 @@ export const bezirkContent: BezirkContent[] = [
     slug: "kfz-sachverstaendiger-berlin-pankow",
     name: "Berlin Pankow",
     nameShort: "Pankow",
-    title: "Kfz-Gutachter Pankow: 24 Std. vor Ort, meist 0 €",
-    metaDescription: "Unfall in Pankow? Unabhängiger Kfz-Sachverständiger vor Ort. Gutachten in 24h, bei Fremdverschulden zahlt die Gegenseite. ☎ 0155 60003661",
-    keywords: ["kfz sachverständiger pankow", "kfz gutachter pankow berlin", "unfallgutachten pankow", "gutachter berlin pankow weißensee", "kfz gutachten karow"],
+    title: "Kfz-Gutachter Pankow: Büro im Bezirk, 24h | Kfz Gutachten Prenzl",
+    metaDescription: "Kfz-Gutachter mit Büro im Bezirk Pankow (Prenzlauer Allee 88). TÜV-zertifiziert, 5,0 Sterne bei Google, vor Ort in ganz Pankow, Gutachten in 24h. ☎ 0155 60003661",
+    keywords: ["kfz gutachter pankow", "kfz sachverständiger pankow", "kfz gutachter pankow berlin", "unfallgutachten pankow", "gutachter berlin pankow weißensee", "kfz gutachten karow"],
     canonical: "https://gutachtenprenzl.de/kfz-sachverstaendiger-berlin-pankow",
-    intro: "Pankow ist Berlins einwohnerreichster Bezirk — mit Prenzlauer Berg, Weißensee, Karow und Französisch Buchholz. Unfall auf der Berliner Allee, der Blankenburger Straße oder am S-Bahnhof Pankow? Wir sind in 15–20 Minuten bei Ihnen.",
+    intro: "Unser Büro liegt selbst im Bezirk Pankow, an der Prenzlauer Allee 88. Unfall auf der Berliner Allee, der Blankenburger Straße oder am S-Bahnhof Pankow? Wir kommen zu Ihrem Fahrzeug, ins Zentrum von Pankow meist in 15 bis 20 Minuten.",
+    kurzantwort: "Kfz Gutachten Prenzl ist ein unabhängiges Kfz-Sachverständigenbüro mit Sitz im Bezirk Pankow: Prenzlauer Allee 88, 10405 Berlin. Gutachter ist Atakan Arslan, Master Fahrzeugtechnik (TU Berlin) und TÜV Rheinland zertifiziert, seit 2023 über 1.000 Gutachten, {bewertungen} Google-Bewertungen mit 5,0 Sternen. Besichtigt wird dort, wo das Fahrzeug steht, in allen Ortsteilen von Pankow: Pankow-Zentrum, Niederschönhausen, Heinersdorf, Weißensee, Blankenburg, Karow, Buch, Französisch Buchholz, Rosenthal und Prenzlauer Berg. Das Gutachten kommt in der Regel innerhalb von 24 Stunden. Bei einem unverschuldeten Unfall trägt meist die gegnerische Versicherung die Kosten.",
     localText: [
       "Der Bezirk Pankow erstreckt sich vom Prenzlauer Berg im Süden bis nach Buch im Norden — ein Gebiet mit stark unterschiedlichem Verkehrsaufkommen. Während die Schönhauser Allee und Berliner Straße täglich von Zehntausenden Fahrzeugen genutzt werden, sind Karow und Französisch Buchholz eher durch Pendlerverkehr geprägt. Als Kfz Sachverständiger kennen wir die lokalen Besonderheiten: enge Hinterhofzufahrten in Prenzlauer Berg, unübersichtliche Kreuzungen in Weißensee und den dichten Pendelverkehr auf der B2.",
       "Unser Büro an der Prenzlauer Allee 88 liegt nur wenige Fahrminuten vom Bezirkszentrum Pankow entfernt. Wir kommen zu Ihnen — ob in Buch, Heinersdorf, Blankenburg, Niederschönhausen oder direkt ins Zentrum von Pankow. Rufen Sie uns an, wir sind in 15 bis 25 Minuten vor Ort.",
@@ -116,6 +124,8 @@ export const bezirkContent: BezirkContent[] = [
     ],
     distanceMin: 15,
     faqs: [
+      { q: "Gibt es einen Kfz-Gutachter mit Büro direkt in Pankow?", a: "Ja. Unser Büro an der Prenzlauer Allee 88, 10405 Berlin, liegt im Bezirk Pankow, im Ortsteil Prenzlauer Berg. Von dort fahren wir in jeden Ortsteil des Bezirks. Sie müssen nicht zu uns kommen, wir begutachten Ihr Fahrzeug vor Ort." },
+      { q: "Was kostet ein Kfz-Gutachten in Pankow?", a: "Bei einem unverschuldeten Unfall in der Regel nichts: Die Haftpflichtversicherung des Verursachers zahlt das Gutachten, unabhängig davon, in welchem Ortsteil es passiert ist. Wer selbst zahlt, etwa für ein Wertgutachten, liegt je nach Umfang meist zwischen 250 und 1.250 Euro." },
       { q: "Kommt der Gutachter auch nach Buch oder Karow?", a: "Ja, wir sind in ganz Pankow vor Ort — von Prenzlauer Berg bis nach Buch und Französisch Buchholz. Die Anfahrt beträgt maximal 25 Minuten." },
       { q: "Ich hatte einen Unfall auf der Berliner Allee. Was soll ich jetzt tun?", a: "Rufen Sie uns direkt an: 0155 60003661. Wir kommen zum Unfallort oder zu Ihrem Fahrzeug und erstellen das Gutachten innerhalb von 24 Stunden. Bei Fremdverschulden entstehen Ihnen keine Kosten." },
       { q: "Gilt das Gutachten auch für Unfälle in Weißensee?", a: "Ja. Unser Gutachten gilt für den gesamten Bezirk Pankow inklusive Weißensee, Heinersdorf und Niederschönhausen — und wird von deutschen Versicherungen im Regelfall anerkannt." },

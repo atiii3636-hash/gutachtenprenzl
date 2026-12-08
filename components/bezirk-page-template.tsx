@@ -9,7 +9,7 @@ import FaqListe from "@/components/neu/faq-liste";
 import type { BezirkContent } from "@/lib/bezirk-content";
 import { faelle } from "@/lib/faelle";
 import { bezirkContent } from "@/lib/bezirk-content";
-import { WHATSAPP_URL, PHONE_DISPLAY } from "@/lib/contact";
+import { WHATSAPP_URL, PHONE_DISPLAY, REVIEW_COUNT } from "@/lib/contact";
 import DamageFormSection from "@/components/damage-form-section";
 import { serviceLd, SCHONEWEIDE_ID } from "@/lib/seo";
 
@@ -28,7 +28,7 @@ function Kapitel({ num, label }: { num: string; label: string }) {
 }
 
 export default function BezirkPageTemplate({ content }: Props) {
-  const { standort, name, nameShort, intro, localText, subdistricts, hotspots, distanceMin, faqs, neighborSlugs, slug, deepDive, h1Ort, praxisfall, deepDiveH2, abschnitte, verweise } = content;
+  const { standort, name, nameShort, intro, localText, subdistricts, hotspots, distanceMin, faqs, neighborSlugs, slug, deepDive, h1Ort, praxisfall, deepDiveH2, abschnitte, verweise, kurzantwort } = content;
 
   // "Kfz Gutachter <Ort>" statt "Kfz Sachverständiger <Ort>": Beide Begriffe
   // meinen dasselbe, gesucht wird aber fast doppelt so oft nach "Gutachter".
@@ -207,6 +207,18 @@ export default function BezirkPageTemplate({ content }: Props) {
           </div>
         </section>
 
+        {/* Kurzantwort: ein Absatz, der die Seite auf den Punkt bringt */}
+        {kurzantwort && (
+          <section className="px-5 pb-10">
+            <div className="max-w-3xl mx-auto bg-surface border border-fg/12 rounded-2xl p-6 md:p-7">
+              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-fg/60 mb-3">Kurz gesagt</p>
+              <p className="text-fg/85 text-[15.5px] leading-relaxed">
+                {kurzantwort.replace("{bewertungen}", String(REVIEW_COUNT))}
+              </p>
+            </div>
+          </section>
+        )}
+
         {/* Kennzahlen */}
         <section className="border-y border-fg/8 bg-surface">
           <div className="max-w-5xl mx-auto px-5 py-10">
@@ -215,7 +227,7 @@ export default function BezirkPageTemplate({ content }: Props) {
                 ["24 h", "bis zum Gutachten"],
                 ["0 €", "i. d. R. bei Fremdverschulden"],
                 ["TÜV", "zertifiziert"],
-                ["5,0 ★", "Google Bewertung"],
+                ["5,0 ★", `${REVIEW_COUNT} Google-Bewertungen`],
               ].map(([val, label], i) => (
                 <div
                   key={label}
@@ -467,7 +479,7 @@ export default function BezirkPageTemplate({ content }: Props) {
           <section className="px-5 py-14 border-t border-fg/10">
             <div className="max-w-3xl mx-auto">
               <h2 className="font-display font-black tracking-tight text-[clamp(22px,3.4vw,32px)] leading-[1.15] mb-6" data-reveal>
-                Aus der Praxis: Fall aus {nameShort}
+                Weitere Fälle aus {nameShort} im Fallarchiv
               </h2>
               <div className="space-y-3" data-reveal>
                 {bezirkFaelle.map((f) => (

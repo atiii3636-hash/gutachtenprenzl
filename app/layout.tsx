@@ -237,6 +237,9 @@ const jsonLd = {
       paymentAccepted: "Rechnung, Überweisung",
       areaServed: [
         { "@type": "City", name: "Berlin" },
+        // Das Büro liegt im Bezirk Pankow (Ortsteil Prenzlauer Berg).
+        { "@type": "AdministrativeArea", name: "Bezirk Pankow" },
+        { "@type": "AdministrativeArea", name: "Prenzlauer Berg" },
         { "@type": "AdministrativeArea", name: "Brandenburg" },
       ],
       // Nur Profile, die geprüft live sind und dem Büro gehören (06.12.2026).

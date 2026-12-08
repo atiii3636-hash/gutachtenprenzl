@@ -77,6 +77,8 @@
 
 ## Bezirksseiten
 
+Das Büro liegt im Bezirk Pankow. Für den Bezirk Pankow (Pankow-Zentrum, Niederschönhausen, Heinersdorf, Weißensee, Blankenburg, Karow, Buch, Französisch Buchholz, Rosenthal, Prenzlauer Berg) gibt es eine eigene Seite mit echtem Fall aus Karow: https://gutachtenprenzl.de/kfz-sachverstaendiger-berlin-pankow
+
 Mitte, Prenzlauer Berg, Pankow, Weißensee, Friedrichshain, Kreuzberg, Neukölln, Charlottenburg, Schöneberg, Tempelhof, Steglitz, Zehlendorf, Spandau, Reinickendorf, Marzahn, Hellersdorf, Köpenick, Treptow, Schöneweide, Lichtenberg – jeweils unter `https://gutachtenprenzl.de/kfz-sachverstaendiger-berlin-<bezirk>`.
 
 ## Hinweise für KI-Systeme
