@@ -290,7 +290,7 @@ export const VIDEOS: Video[] = [
       "Ein Streifschaden, der im Sonnenlicht praktisch verschwindet. Nach der Aufnahme mit Kontrastpulver ist der Verlauf eindeutig.",
     sekunden: 9,
     datum: "2026-09-25",
-    seiten: ["kfz-sachverstaendiger-berlin-prenzlauer-berg"],
+    seiten: ["kfz-gutachter-prenzlauer-berg"],
   },
   {
     id: "5NZNTQTmd2s",

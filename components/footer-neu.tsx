@@ -13,7 +13,7 @@ import {
 
 const bezirke = [
   { name: "Pankow", href: "/kfz-sachverstaendiger-berlin-pankow" },
-  { name: "Prenzlauer Berg", href: "/kfz-sachverstaendiger-berlin-prenzlauer-berg" },
+  { name: "Prenzlauer Berg", href: "/kfz-gutachter-prenzlauer-berg" },
   { name: "Weißensee", href: "/kfz-sachverstaendiger-berlin-weissensee" },
   { name: "Mitte", href: "/kfz-sachverstaendiger-berlin-mitte" },
   { name: "Kreuzberg", href: "/kfz-sachverstaendiger-berlin-kreuzberg" },

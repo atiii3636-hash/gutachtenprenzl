@@ -30,7 +30,7 @@ import { faelle, faelleSortiert } from "@/lib/faelle";
  * Startseite ist. Meta-Title, Description und Canonical unverändert.
  * Änderungen am Startseiten-Design hier bei Bedarf nachziehen.
  */
-const SLUG = "kfz-sachverstaendiger-berlin-prenzlauer-berg";
+const SLUG = "kfz-gutachter-prenzlauer-berg";
 const content = getBezirkBySlug(SLUG)!;
 
 export const metadata: Metadata = {

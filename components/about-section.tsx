@@ -47,7 +47,7 @@ export default function AboutSection() {
             <p className="text-fg/55 text-[15px] leading-relaxed mb-5">
               Kfz Gutachten Prenzl ist ein TÜV Rheinland zertifizierter Kfz Sachverständiger
               mit Büro in der{" "}
-              <Link href="/kfz-sachverstaendiger-berlin-prenzlauer-berg" className="text-fg font-bold hover:text-brand transition-colors underline underline-offset-2 decoration-fg/30 hover:decoration-[#E11D2F]/50">
+              <Link href="/kfz-gutachter-prenzlauer-berg" className="text-fg font-bold hover:text-brand transition-colors underline underline-offset-2 decoration-fg/30 hover:decoration-[#E11D2F]/50">
                 Prenzlauer Allee 88, 10405 Berlin
               </Link>{" "}
               und in der Brückenstraße 6, 12439 Berlin (Schöneweide).

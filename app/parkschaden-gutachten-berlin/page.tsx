@@ -316,7 +316,7 @@ export default function ParkshadenBerlin() {
           </p>
           <div className="grid sm:grid-cols-2 gap-3">
             {[
-              { bezirk: "Prenzlauer Berg", details: "Schönhauser Allee, Kastanienallee, Kollwitzplatz — extremer Parkdruck", href: "/kfz-sachverstaendiger-berlin-prenzlauer-berg" },
+              { bezirk: "Prenzlauer Berg", details: "Schönhauser Allee, Kastanienallee, Kollwitzplatz — extremer Parkdruck", href: "/kfz-gutachter-prenzlauer-berg" },
               { bezirk: "Pankow", details: "Breite Straße, Berliner Straße, Florastraße", href: "/kfz-sachverstaendiger-berlin-pankow" },
               { bezirk: "Mitte", details: "Hackescher Markt, Rosenthaler Platz, Torstraße", href: "/kfz-sachverstaendiger-berlin-mitte" },
               { bezirk: "Friedrichshain", details: "Frankfurter Allee, Warschauer Straße, Revaler Str.", href: "/kfz-sachverstaendiger-berlin-friedrichshain" },

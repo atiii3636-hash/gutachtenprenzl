@@ -866,7 +866,7 @@ export default function NeuPage() {
             Prenzlauer Allee 88, 10405 Berlin — wenige Minuten vom S-Bahnhof Prenzlauer Allee. Zweites Büro: Brückenstraße 6, 12439 Berlin (Schöneweide). Mehr zu
             Ihrem{" "}
             <Link
-              href="/kfz-sachverstaendiger-berlin-prenzlauer-berg"
+              href="/kfz-gutachter-prenzlauer-berg"
               className="text-fg/80 underline underline-offset-2 decoration-fg/30 hover:decoration-fg"
             >
               Kfz Gutachter in Prenzlauer Berg

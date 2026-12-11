@@ -230,7 +230,7 @@ export default function ZuverlaessigenGutachterFinden() {
               ].map(([slug, name]) => (
                 <Link
                   key={slug}
-                  href={`/kfz-sachverstaendiger-berlin-${slug}`}
+                  href={slug === "prenzlauer-berg" ? "/kfz-gutachter-prenzlauer-berg" : `/kfz-sachverstaendiger-berlin-${slug}`}
                   className="text-[13px] font-semibold text-fg/70 hover:text-fg bg-surface border border-fg/8 hover:border-[#E11D2F]/40 px-3.5 py-2 rounded-lg transition-all"
                 >
                   Kfz-Gutachter {name}

@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/kfz-sachverstaendiger-berlin-marzahn",
     "/kfz-sachverstaendiger-berlin-koepenick",
     "/kfz-sachverstaendiger-berlin-pankow",
-    "/kfz-sachverstaendiger-berlin-prenzlauer-berg",
+    "/kfz-gutachter-prenzlauer-berg",
     // Lichtenberg lief bis 21.08.2026 auf /kfz-gutachter-lichtenberg (301 steht).
     "/kfz-sachverstaendiger-berlin-lichtenberg",
     // Neu 21.08.2026: Bezirke mit Nachfrage in der Search Console, aber ohne Zielseite.

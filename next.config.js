@@ -77,8 +77,14 @@ const nextConfig = {
       // Neuer Bezirk in lib/bezirk-content.ts: Slug hier ergänzen.
       {
         source:
-          '/kfz-gutachter-:bezirk(mitte|charlottenburg|friedrichshain|kreuzberg|neukoelln|schoeneberg|tempelhof|steglitz|spandau|reinickendorf|marzahn|koepenick|pankow|prenzlauer-berg|lichtenberg|hellersdorf|treptow|schoeneweide|zehlendorf|weissensee)',
+          '/kfz-gutachter-:bezirk(mitte|charlottenburg|friedrichshain|kreuzberg|neukoelln|schoeneberg|tempelhof|steglitz|spandau|reinickendorf|marzahn|koepenick|pankow|lichtenberg|hellersdorf|treptow|schoeneweide|zehlendorf|weissensee)',
         destination: '/kfz-sachverstaendiger-berlin-:bezirk',
+        permanent: true,
+      },
+      // Prenzlauer Berg liegt seit 11.12.2026 unter der kurzen Adresse (Wunsch von Atakan).
+      {
+        source: '/kfz-sachverstaendiger-berlin-prenzlauer-berg',
+        destination: '/kfz-gutachter-prenzlauer-berg',
         permanent: true,
       },
       // Sonderfall: Treptow-Köpenick hat keine eigene Seite, die Nachfrage liegt

@@ -291,7 +291,7 @@ export default function TotalschadenBerlin() {
           </p>
           <div className="flex flex-wrap gap-2 justify-center">
             {[
-              { href: "/kfz-sachverstaendiger-berlin-prenzlauer-berg", label: "Prenzlauer Berg" },
+              { href: "/kfz-gutachter-prenzlauer-berg", label: "Prenzlauer Berg" },
               { href: "/kfz-sachverstaendiger-berlin-pankow", label: "Pankow" },
               { href: "/kfz-sachverstaendiger-berlin-mitte", label: "Mitte" },
               { href: "/kfz-sachverstaendiger-berlin-friedrichshain", label: "Friedrichshain" },

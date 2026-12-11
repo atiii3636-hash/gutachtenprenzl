@@ -120,7 +120,7 @@ export const bezirkContent: BezirkContent[] = [
       { q: "Ich hatte einen Unfall auf der Berliner Allee. Was soll ich jetzt tun?", a: "Rufen Sie uns direkt an: 0155 60003661. Wir kommen zum Unfallort oder zu Ihrem Fahrzeug und erstellen das Gutachten innerhalb von 24 Stunden. Bei Fremdverschulden entstehen Ihnen keine Kosten." },
       { q: "Gilt das Gutachten auch für Unfälle in Weißensee?", a: "Ja. Unser Gutachten gilt für den gesamten Bezirk Pankow inklusive Weißensee, Heinersdorf und Niederschönhausen — und wird von deutschen Versicherungen im Regelfall anerkannt." },
     ],
-    neighborSlugs: ["kfz-sachverstaendiger-berlin-prenzlauer-berg", "kfz-sachverstaendiger-berlin-weissensee", "kfz-sachverstaendiger-berlin-mitte", "kfz-sachverstaendiger-berlin-reinickendorf"],
+    neighborSlugs: ["kfz-gutachter-prenzlauer-berg", "kfz-sachverstaendiger-berlin-weissensee", "kfz-sachverstaendiger-berlin-mitte", "kfz-sachverstaendiger-berlin-reinickendorf"],
     abschnitte: [
       {
         h2: "Kfz-Gutachter in allen Ortsteilen des Bezirks Pankow",
@@ -209,13 +209,13 @@ export const bezirkContent: BezirkContent[] = [
     ],
   },
   {
-    slug: "kfz-sachverstaendiger-berlin-prenzlauer-berg",
+    slug: "kfz-gutachter-prenzlauer-berg",
     name: "Berlin Prenzlauer Berg",
     nameShort: "Prenzlauer Berg",
     title: "Unfallgutachter & Kfz-Gutachter Prenzlauer Berg | Im Kiez",
     metaDescription: "Unfall in Prenzlauer Berg? Wir sitzen direkt im Kiez, Gutachten in 24h, Kosten trägt meist die Gegenseite. ☎ 0155 60003661",
     keywords: ["kfz sachverständiger prenzlauer berg", "kfz gutachter prenzlauer berg", "unfallgutachten prenzlauer berg", "gutachter schönhauser allee", "kfz gutachten kollwitzplatz"],
-    canonical: "https://gutachtenprenzl.de/kfz-sachverstaendiger-berlin-prenzlauer-berg",
+    canonical: "https://gutachtenprenzl.de/kfz-gutachter-prenzlauer-berg",
     intro: "Prenzlauer Berg ist unser Heimatbezirk — unser Büro steht direkt an der Prenzlauer Allee 88. Unfall am Kollwitzplatz, auf der Kastanienallee oder an der Schönhauser Allee? Wir sind in Minuten bei Ihnen.",
     localText: [
       "Mit unserem Büro in der Prenzlauer Allee 88 sitzen wir buchstäblich im Bezirk. Prenzlauer Berg ist mit seiner hohen Fahraddichte, engen Altbaustraßen und stark frequentierten Magistralen wie der Schönhauser Allee, Greifswalder Straße und Danziger Straße unfallträchtig — besonders an Kreuzungen mit Straßenbahn-Vorrang und zugeparkten Einmündungen.",
@@ -324,7 +324,7 @@ export const bezirkContent: BezirkContent[] = [
       { q: "Ein Tourist hat mein Auto in Mitte beschädigt. Was nun?", a: "Fotografieren Sie den Schaden und notieren Sie Kennzeichen und ggf. Kontaktdaten. Rufen Sie uns an: 0155 60003661. Wir erstellen ein gerichtsverwertbares Gutachten — auch bei ausländischen Versicherungen anerkannt." },
       { q: "Ich parkte in einer Tiefgarage am Alexanderplatz und jemand hat mein Auto gerammt. Hilft ein Gutachten?", a: "Ja. Wir dokumentieren Parkschadensfälle vollständig — inklusive Kostenvoranschlag und Minderwert. Das Gutachten ist die Grundlage für Ihre Schadensforderung gegenüber dem Verursacher oder seiner Versicherung." },
     ],
-    neighborSlugs: ["kfz-sachverstaendiger-berlin-prenzlauer-berg", "kfz-sachverstaendiger-berlin-friedrichshain", "kfz-sachverstaendiger-berlin-kreuzberg"],
+    neighborSlugs: ["kfz-gutachter-prenzlauer-berg", "kfz-sachverstaendiger-berlin-friedrichshain", "kfz-sachverstaendiger-berlin-kreuzberg"],
     abschnitte: [
       {
         h2: "Kfz-Gutachter in Wedding und Gesundbrunnen",
@@ -505,7 +505,7 @@ export const bezirkContent: BezirkContent[] = [
       { q: "Ich habe einen Radfahrer leicht touchiert. Braucht er ein Gutachten?", a: "Ja, auch der Geschädigte hat Anspruch auf ein unabhängiges Gutachten. Bei Fremdverschulden trägt Ihre Haftpflichtversicherung die Kosten des Gutachters." },
       { q: "Wie schnell erhalte ich das Gutachten?", a: "Innerhalb von 24 Stunden nach der Fahrzeugbesichtigung. Das Gutachten wird digital übermittelt und kann sofort für die Versicherung verwendet werden." },
     ],
-    neighborSlugs: ["kfz-sachverstaendiger-berlin-prenzlauer-berg", "kfz-sachverstaendiger-berlin-mitte", "kfz-sachverstaendiger-berlin-kreuzberg"],
+    neighborSlugs: ["kfz-gutachter-prenzlauer-berg", "kfz-sachverstaendiger-berlin-mitte", "kfz-sachverstaendiger-berlin-kreuzberg"],
     // Quelle: eigenes Gutachten, Unfall 20.01.2026. Anonymisiert.
     praxisfall: {
       monat: "Januar 2026",
@@ -1420,7 +1420,7 @@ export const bezirkContent: BezirkContent[] = [
       { q: "Mein Auto wurde beim Parken beschädigt und der Verursacher ist weg. Lohnt sich ein Gutachten?", a: "Wenn der Schaden über der Bagatellgrenze von rund 750 Euro liegt, ja. Wir dokumentieren das Schadensbild so, dass es gegenüber Ihrer Kaskoversicherung Bestand hat, und prüfen, ob die Anstoßspuren zu einer Fahrerflucht passen. Das ist für die Anzeige relevant." },
       { q: "Gehört Weißensee nicht zu Pankow?", a: "Ja, seit der Bezirksreform 2001 ist Weißensee ein Ortsteil des Bezirks Pankow. Für Ihr Gutachten spielt das keine Rolle. Wir sind in beiden Gebieten vor Ort, und der Ortsteil ist von unserem Büro aus sogar schneller erreichbar als Pankow-Zentrum." },
     ],
-    neighborSlugs: ["kfz-sachverstaendiger-berlin-pankow", "kfz-sachverstaendiger-berlin-prenzlauer-berg", "kfz-sachverstaendiger-berlin-lichtenberg"],
+    neighborSlugs: ["kfz-sachverstaendiger-berlin-pankow", "kfz-gutachter-prenzlauer-berg", "kfz-sachverstaendiger-berlin-lichtenberg"],
     // Quelle: eigenes Gutachten, Unfall 04.07.2026. Anonymisiert.
     praxisfall: {
       monat: "Juli 2026",

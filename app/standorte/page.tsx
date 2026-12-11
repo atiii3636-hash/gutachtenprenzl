@@ -38,7 +38,7 @@ export const metadata: Metadata = pageMetadata({
 /* Bezirke mit Ortsteilen — trägt die lokale Sichtbarkeit und verlinkt die Bezirksseiten. */
 const bezirke = [
   { name: "Pankow", href: "/kfz-sachverstaendiger-berlin-pankow", orte: "Niederschönhausen, Karow, Buch", heimat: true },
-  { name: "Prenzlauer Berg", href: "/kfz-sachverstaendiger-berlin-prenzlauer-berg", orte: "Schönhauser Allee, Helmholtzplatz", heimat: true },
+  { name: "Prenzlauer Berg", href: "/kfz-gutachter-prenzlauer-berg", orte: "Schönhauser Allee, Helmholtzplatz", heimat: true },
   { name: "Weißensee", href: "/kfz-sachverstaendiger-berlin-weissensee", orte: "Antonplatz, Berliner Allee, Weißer See", heimat: true },
   { name: "Mitte", href: "/kfz-sachverstaendiger-berlin-mitte", orte: "Alexanderplatz, Wedding, Moabit" },
   { name: "Friedrichshain", href: "/kfz-sachverstaendiger-berlin-friedrichshain", orte: "Frankfurter Allee, Warschauer Str." },
